@@ -1,6 +1,9 @@
 name = "ThomsonCombined"
-version = "0.1.0"
+version = "0.2.0"
 defaultTargets = ["Showcase", "Showcase_WithProofs"]
+# Settings of the build only; they change nothing in what is checked. Lake already runs the
+# modules in parallel, so every `lean` process gets one thread, and the linters are off.
+weakLeanArgs = ["-j1", "-Dlinter.all=false"]
 
 [[require]]
 name = "mathlib"
@@ -13,29 +16,45 @@ name = "Showcase"
 [[lean_lib]]
 name = "Showcase_WithProofs"
 
+# Global optimality for every s ≥ 0: the direct check of the 30 cells.
 [[lean_lib]]
-name = "LeanCode"
+name = "Direct8"
+roots = []
+globs = ["Direct8.+"]
 
-[[lean_lib]]
-name = "Lean_Code"
-srcDir = "LeanCode/LargeS"
-
-[[lean_lib]]
-name = "ThomsonCompact"
-srcDir = "LeanCode/AllS"
-
+# Root, cover, tail and analytic parts for s ≥ 0, trimmed copies from the published proof.
 [[lean_lib]]
 name = "AllS"
-srcDir = "LeanCode/AllS"
+roots = []
+globs = ["AllS.+"]
 
 [[lean_lib]]
 name = "Blueprint"
-srcDir = "LeanCode/AllS"
+roots = []
+globs = ["Blueprint.+"]
 
 [[lean_lib]]
-name = "Pilot"
-srcDir = "LeanCode/AllS"
+name = "ThomsonCompact"
+roots = []
+globs = ["ThomsonCompact.+"]
 
+[[lean_lib]]
+name = "Lean_Code"
+roots = []
+globs = ["Lean_Code.+"]
+
+# Global optimality for every -2 < s < 0.
 [[lean_lib]]
 name = "ThomsonNegative"
-srcDir = "LeanCode/Negative_s"
+roots = []
+globs = ["ThomsonNegative.+"]
+
+# The modules of Mathlib that the proof of global optimality uses.
+[[lean_lib]]
+name = "MathPart"
+
+# The counterexample for completely monotone potentials, unchanged from `main`.
+[[lean_lib]]
+name = "Monotonic"
+roots = []
+globs = ["LeanCode.Monotonic.+"]

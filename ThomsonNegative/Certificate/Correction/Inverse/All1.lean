@@ -1,0 +1,3099 @@
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftKernel
+import ThomsonNegative.Certificate.Bridges.All
+import ThomsonNegative.Certificate.Correction.Inverse.Kernel
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck00
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck00_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck00_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck00_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck00_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck00_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck00_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck00_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck00_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck00_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck00_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck00_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck00_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck00_3
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck00_4
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck00_5
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck00_6
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck01
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck01_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck01_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck01_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck01_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck01_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck01_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck01_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck01_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck01_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck01_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck01_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck01_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck01_3
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck02
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck02_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck02_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck02_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck02_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck02_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck02_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck02_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck02_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck02_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck02_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck02_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck02_2
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck03
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck03_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck03_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck03_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck03_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck03_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck03_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck03_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck03_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck03_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck03_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck03_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck03_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck03_3
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck04
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck04_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck04_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck04_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck04_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck04_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck04_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck04_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck04_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck04_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck04_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck04_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck04_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck04_3
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck04_4
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck04_5
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck04_6
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck05
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck05_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck05_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck05_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck05_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck05_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck05_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck05_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck05_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck05_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck05_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck05_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck05_2
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck06
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck06_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck06_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck06_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck06_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck06_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck06_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck06_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck06_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck06_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck06_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck06_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck06_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck06_3
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck07
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck07_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck07_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck07_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck07_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck07_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck07_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck07_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck07_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck07_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck07_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck07_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck07_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck07_3
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck08
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck08_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck08_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck08_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck08_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck08_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck08_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck08_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck08_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck08_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck08_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck08_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck08_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck08_3
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck08_4
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck08_5
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck08_6
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck09
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck09_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck09_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck09_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck09_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck09_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck09_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck09_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck09_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck09_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck09_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck09_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck09_2
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck10
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck10_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck10_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck10_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck10_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck10_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck10_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck10_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck10_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck10_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck10_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck10_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck10_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck10_3
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck11
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck11_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck11_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck11_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck11_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck11_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck11_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck11_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck11_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck11_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck11_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck11_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck11_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck11_3
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck12
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck12_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck12_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck12_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck12_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck12_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck12_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck12_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck12_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck12_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck12_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck12_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck12_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck12_3
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck12_4
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck13
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck13_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck13_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck13_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck13_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck13_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck13_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck13_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck13_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck13_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck13_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck13_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck13_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck13_3
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck13_4
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck13_5
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck13_6
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck13_7
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck14
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck14_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck14_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck14_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck14_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck14_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck14_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck14_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck14_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck14_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck14_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck14_1
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck15
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck15_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck15_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck15_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck15_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck15_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck15_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck15_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck15_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck15_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck15_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck15_1
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck16
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck16_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck16_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck16_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck16_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck16_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck16_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck16_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck16_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck16_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck16_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck16_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck16_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck16_3
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck17
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck17_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck17_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck17_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck17_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck17_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck17_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck17_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck17_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck17_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck17_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck17_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck17_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck17_3
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck18
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck18_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck18_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck18_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck18_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck18_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck18_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck18_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck18_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck18_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck18_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck18_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck18_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck18_3
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck19
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck19_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck19_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck19_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck19_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck19_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck19_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck19_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck19_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck19_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck19_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck19_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck19_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck19_3
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck19_4
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck20
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck20_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck20_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck20_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck20_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck20_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck20_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck20_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck20_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck20_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck20_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck20_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck20_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck20_3
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck20_4
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck20_5
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck20_6
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck20_7
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck21
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck21_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck21_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck21_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck21_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck21_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck21_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck21_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck21_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck21_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck21_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck21_1
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck22
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck22_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck22_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck22_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck22_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck22_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck22_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck22_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck22_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck22_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck22_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck22_1
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck23
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck23_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck23_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck23_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck23_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck23_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck23_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck23_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck23_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck23_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck23_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck24
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck24_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck24_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck24_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck24_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck24_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck24_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck24_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck24_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck24_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck24_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck24_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck24_2
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck25
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck25_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck25_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck25_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck25_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck25_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck25_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck25_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck25_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck25_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck25_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck25_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck25_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck25_3
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck26
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck26_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck26_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck26_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck26_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck26_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck26_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck26_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck26_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck26_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck26_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck26_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck26_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck26_3
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck27
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck27_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck27_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck27_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck27_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck27_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck27_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck27_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck27_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck27_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck27_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck27_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck27_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck27_3
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck28
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck28_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck28_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck28_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck28_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck28_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck28_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck28_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck28_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck28_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck28_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck28_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck28_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck28_3
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck28_4
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck28_5
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck28_6
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck29
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck29_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck29_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck29_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck29_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck29_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck29_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck29_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck29_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck29_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck29_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck30
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck30_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck30_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck30_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck30_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck30_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck30_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck30_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck30_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck30_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck30_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck31
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck31_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck31_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck31_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck31_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck31_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck31_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck31_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck31_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck31_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck31_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck31_1
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck32
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck32_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck32_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck32_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck32_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck32_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck32_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck32_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck32_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck32_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck32_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck33
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck33_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck33_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck33_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck33_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck33_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck33_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck33_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck33_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck33_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck33_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck34
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck34_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck34_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck34_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck34_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck34_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck34_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck34_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck34_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck34_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck34_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck34_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck34_2
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck35
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck35_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck35_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck35_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck35_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck35_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck35_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck35_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck35_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck35_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck35_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck35_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck35_2
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck36
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck36_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck36_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck36_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck36_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck36_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck36_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck36_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck36_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck36_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck36_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck36_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck36_2
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck37
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck37_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck37_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck37_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck37_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck37_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck37_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck37_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck37_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck37_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck37_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck37_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck37_2
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck38
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck38_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck38_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck38_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck38_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck38_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck38_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck38_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck38_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck38_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck38_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck38_1
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck38_2
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck38_3
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck38_4
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck38_5
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck38_6
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck39
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck39_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck39_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck39_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck39_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck39_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck39_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck39_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck39_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck39_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck39_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck40
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck40_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck40_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck40_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck40_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck40_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck40_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck40_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck40_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck40_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck40_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck41
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck41_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck41_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck41_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck41_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck41_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck41_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck41_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck41_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck41_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck41_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck42
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck42_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck42_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck42_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck42_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck42_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck42_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck42_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck42_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck42_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck42_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck43
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck43_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck43_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck43_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck43_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck43_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck43_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck43_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck43_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck43_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck43_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck44
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck44_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck44_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck44_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck44_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck44_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck44_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck44_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck44_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck44_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck44_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck45
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck45_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck45_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck45_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck45_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck45_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck45_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck45_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck45_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck45_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck45_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck46
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck46_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck46_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck46_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck46_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck46_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck46_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck46_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck46_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck46_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck46_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck46_1
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck47
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck47_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck47_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck47_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck47_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck47_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck47_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck47_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck47_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck47_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck47_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck47_1
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck48
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck48_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck48_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck48_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck48_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck48_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck48_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck48_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck48_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck48_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck48_0
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck48_1
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck49
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck49_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck49_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck49_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck49_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck49_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck49_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck49_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck49_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck49_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck49_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck50
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck50_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck50_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck50_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck50_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck50_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck50_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck50_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck50_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck50_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck50_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck51
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck51_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck51_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck51_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck51_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck51_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck51_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck51_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck51_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck51_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck51_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck52
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck52_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck52_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck52_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck52_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck52_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck52_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck52_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck52_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck52_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck52_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck53
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck53_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck53_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck53_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck53_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck53_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck53_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck53_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck53_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck53_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck53_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck54
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck54_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck54_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck54_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck54_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck54_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck54_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck54_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck54_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck54_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck54_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck55
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck55_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck55_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck55_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck55_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck55_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck55_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck55_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck55_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck55_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck55_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck56
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck56_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck56_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck56_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck56_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck56_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck56_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck56_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck56_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck56_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck56_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck57
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck57_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck57_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck57_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck57_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck57_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck57_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck57_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck57_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck57_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck57_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck58
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck58_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck58_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck58_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck58_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck58_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck58_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck58_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck58_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck58_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck58_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck59
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck59_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck59_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck59_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck59_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck59_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck59_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck59_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck59_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck59_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck59_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck60
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck60_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck60_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck60_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck60_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck60_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck60_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck60_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck60_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck60_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck60_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck61
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck61_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck61_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck61_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck61_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck61_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck61_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck61_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck61_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck61_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck61_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck62
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck62_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck62_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck62_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck62_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck62_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck62_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck62_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck62_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck62_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck62_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck63
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck63_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck63_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck63_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck63_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck63_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck63_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck63_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck63_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck63_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck63_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck64
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck64_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck64_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck64_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck64_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck64_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck64_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck64_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck64_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck64_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck64_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck65
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck65_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck65_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck65_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck65_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck65_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck65_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck65_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck65_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck65_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck65_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck66
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck66_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck66_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck66_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck66_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck66_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck66_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck66_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck66_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck66_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck66_0
+import ThomsonNegative.Certificate.Correction.Inverse.RowCheck67
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck67_0
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck67_1
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck67_2
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck67_3
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck67_4
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck67_5
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck67_6
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck67_7
+import ThomsonNegative.Certificate.Correction.Inverse.EntryCheck67_8
+import ThomsonNegative.Certificate.Correction.Inverse.ShiftCheck67_0
+import ThomsonNegative.Certificate.Correction.Inverse.CommonChecks
+
+/-! Amalgamation (`tools/pilot/merge.py`) of 12 modules, in this order:
+  ThomsonNegative.Certificate.Correction.Inverse.ShiftSound
+  ThomsonNegative.Certificate.Correction.Inverse.AggregateSound
+  ThomsonNegative.Certificate.Correction.Inverse.Aggregate00
+  ThomsonNegative.Certificate.Correction.Inverse.Aggregate01
+  ThomsonNegative.Certificate.Correction.Inverse.Aggregate02
+  ThomsonNegative.Certificate.Correction.Inverse.Aggregate03
+  ThomsonNegative.Certificate.Correction.Inverse.Aggregate04
+  ThomsonNegative.Certificate.Correction.Inverse.Aggregate05
+  ThomsonNegative.Certificate.Correction.Inverse.Aggregate06
+  ThomsonNegative.Certificate.Correction.Inverse.Aggregate07
+  ThomsonNegative.Certificate.Correction.Inverse.Aggregate08
+  ThomsonNegative.Certificate.Correction.Inverse.All
+-/
+
+-- ===================== ThomsonNegative.Certificate.Correction.Inverse.ShiftSound =====================
+section
+
+
+noncomputable section
+namespace ThomsonNegative.Certificate.Correction.Inverse
+open ThomsonNegative.Structure.Packed ThomsonNegative.Structure.Exact ThomsonNegative.Structure.PolynomialLift
+
+lemma recordInts_eq (x : ℕ) : recordInts x=recCoeffs x := by
+  unfold recordInts
+  dsimp only
+  unfold recCoeffs digitsN
+  rw [List.map_reverse]
+  simp only [List.map_map]
+  congr 1
+  apply List.map_congr_left
+  intro k hk
+  change ((fld (Nat.shiftRight x 32) (Nat.mul (hdrW x) k) (hdrW x):ℕ):ℤ)-
+      ((Nat.pow 2 (Nat.sub (hdrW x) 1):ℕ):ℤ) = _
+  rw [show fld (Nat.shiftRight x 32) (Nat.mul (hdrW x) k) (hdrW x)=
+      (Nat.shiftRight x 32)/2^(hdrW x*k)%2^(hdrW x) from by
+    unfold fld mask
+    rw [land_mask,nat_shiftRight]
+    rfl]
+  push_cast
+  rfl
+
+
+
+
+
+
+lemma scaleI_eq (c : ℤ) (a : List ℤ) : scaleI c a=scaleL c a := by
+  induction a with
+  | nil => rfl
+  | cons x xs ih => simp only [scaleI,scaleL,ih]; rfl
+
+lemma affineStep_eval (L : List ℤ) (c d carry : ℤ) (u : ℝ) :
+    evalZ (affineStep c d carry L) u=(carry:ℝ)+((c:ℝ)+(d:ℝ)*u)*evalZ L u := by
+  induction L generalizing carry with
+  | nil => simp [affineStep,evalZ,horner]
+  | cons x xs ih =>
+    simp only [affineStep,Bridges.evalZ_cons,ih,Int.add_def,Int.mul_def,Int.cast_add,Int.cast_mul]
+    ring
+
+lemma shiftI_eval (L : List ℤ) (c d : ℤ) (hd : d≠0) (u : ℝ) :
+    evalZ (shiftI L c d) u=(d:ℝ)^L.length*evalZ L (u+(c:ℝ)/d) := by
+  have hd' : (d:ℝ)≠0 := Int.cast_ne_zero.mpr hd
+  induction L with
+  | nil => simp [shiftI,evalZ,horner]
+  | cons x xs ih =>
+    rw [shiftI,affineStep_eval,ih,Bridges.evalZ_cons]
+    simp only [List.length_cons,Int.cast_mul,Int.cast_pow]
+    field_simp [hd']
+    ring
+
+/-- The checked translated record represents the same rational-function
+numerator at `u+83/256`, with one common positive scale `256^degree`. -/
+theorem shiftCheck_sound (degree source shifted : ℕ)
+    (h : shiftCheck degree source shifted=true) (u : ℝ) :
+    evalZ (recCoeffs shifted) u=(256:ℝ)^degree *
+      evalZ (recCoeffs source) (u+83/256) := by
+  simp only [shiftCheck,Bool.and_eq_true,Nat.ble_eq,beq_iff_eq] at h
+  rw [recordInts_eq,recordInts_eq,scaleI_eq] at h
+  rw [h.2,evalZ_scaleL,shiftI_eval _ 83 256 (by norm_num)]
+  have hl : (recCoeffs source).length=hdrL source := length_recCoeffs source
+  norm_num only [Int.cast_pow,Int.cast_ofNat]
+  rw [← mul_assoc,← pow_add,hl,hdrL,Nat.sub_add_cancel h.1]
+
+#print axioms shiftCheck_sound
+end ThomsonNegative.Certificate.Correction.Inverse
+end
+end
+
+-- ===================== ThomsonNegative.Certificate.Correction.Inverse.AggregateSound =====================
+section
+
+namespace ThomsonNegative.Certificate.Correction.Inverse
+open ThomsonNegative.Structure.Exact
+lemma segment_true (p : ℕ → Bool) (start count : ℕ)
+    (h : allBelow count (fun k => p (Nat.add start k))=true)
+    (j : ℕ) (hl : start≤j) (hr : j<start+count) : p j=true := by
+  have hh := allBelow_spec _ _ h (j-start) (by omega)
+  have he : Nat.add start (j-start)=j := by change start+(j-start)=j; omega
+  rwa [he] at hh
+end ThomsonNegative.Certificate.Correction.Inverse
+
+end
+
+-- ===================== ThomsonNegative.Certificate.Correction.Inverse.Aggregate00 =====================
+section
+
+
+namespace ThomsonNegative.Certificate.Correction.Inverse
+open ThomsonNegative.Structure.Exact
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+theorem shift_row_0 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 0 j) (shiftANumerator 0 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<19
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 0 k) (shiftANumerator 0 k)) 0 19 shift_checked_0_0 j (by omega) h0
+  by_cases h1 : j.val<27
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 0 k) (shiftANumerator 0 k)) 19 8 shift_checked_0_1 j (by omega) h1
+  by_cases h2 : j.val<35
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 0 k) (shiftANumerator 0 k)) 27 8 shift_checked_0_2 j (by omega) h2
+  by_cases h3 : j.val<43
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 0 k) (shiftANumerator 0 k)) 35 8 shift_checked_0_3 j (by omega) h3
+  by_cases h4 : j.val<51
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 0 k) (shiftANumerator 0 k)) 43 8 shift_checked_0_4 j (by omega) h4
+  by_cases h5 : j.val<59
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 0 k) (shiftANumerator 0 k)) 51 8 shift_checked_0_5 j (by omega) h5
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 0 k) (shiftANumerator 0 k)) 59 9 shift_checked_0_6 j (by omega) (by omega)
+theorem lift_row_0 (j : Fin 68) : (liftEquation 0 j).check=true := allBelow_spec _ _ lifts_checked_0 j j.isLt
+theorem inverse_row_0 (j : Fin 68) : (inverseEquation 0 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 0 k).check) 0 8 inverse_checked_0_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 0 k).check) 8 8 inverse_checked_0_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 0 k).check) 16 8 inverse_checked_0_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 0 k).check) 24 8 inverse_checked_0_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 0 k).check) 32 8 inverse_checked_0_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 0 k).check) 40 8 inverse_checked_0_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 0 k).check) 48 8 inverse_checked_0_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 0 k).check) 56 8 inverse_checked_0_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 0 k).check) 64 4 inverse_checked_0_8 j (by omega) (by omega)
+theorem shift_row_1 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 1 j) (shiftANumerator 1 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<18
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 1 k) (shiftANumerator 1 k)) 0 18 shift_checked_1_0 j (by omega) h0
+  by_cases h1 : j.val<26
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 1 k) (shiftANumerator 1 k)) 18 8 shift_checked_1_1 j (by omega) h1
+  by_cases h2 : j.val<67
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 1 k) (shiftANumerator 1 k)) 26 41 shift_checked_1_2 j (by omega) h2
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 1 k) (shiftANumerator 1 k)) 67 1 shift_checked_1_3 j (by omega) (by omega)
+theorem lift_row_1 (j : Fin 68) : (liftEquation 1 j).check=true := allBelow_spec _ _ lifts_checked_1 j j.isLt
+theorem inverse_row_1 (j : Fin 68) : (inverseEquation 1 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 1 k).check) 0 8 inverse_checked_1_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 1 k).check) 8 8 inverse_checked_1_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 1 k).check) 16 8 inverse_checked_1_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 1 k).check) 24 8 inverse_checked_1_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 1 k).check) 32 8 inverse_checked_1_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 1 k).check) 40 8 inverse_checked_1_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 1 k).check) 48 8 inverse_checked_1_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 1 k).check) 56 8 inverse_checked_1_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 1 k).check) 64 4 inverse_checked_1_8 j (by omega) (by omega)
+theorem shift_row_2 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 2 j) (shiftANumerator 2 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<32
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 2 k) (shiftANumerator 2 k)) 0 32 shift_checked_2_0 j (by omega) h0
+  by_cases h1 : j.val<64
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 2 k) (shiftANumerator 2 k)) 32 32 shift_checked_2_1 j (by omega) h1
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 2 k) (shiftANumerator 2 k)) 64 4 shift_checked_2_2 j (by omega) (by omega)
+theorem lift_row_2 (j : Fin 68) : (liftEquation 2 j).check=true := allBelow_spec _ _ lifts_checked_2 j j.isLt
+theorem inverse_row_2 (j : Fin 68) : (inverseEquation 2 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 2 k).check) 0 8 inverse_checked_2_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 2 k).check) 8 8 inverse_checked_2_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 2 k).check) 16 8 inverse_checked_2_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 2 k).check) 24 8 inverse_checked_2_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 2 k).check) 32 8 inverse_checked_2_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 2 k).check) 40 8 inverse_checked_2_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 2 k).check) 48 8 inverse_checked_2_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 2 k).check) 56 8 inverse_checked_2_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 2 k).check) 64 4 inverse_checked_2_8 j (by omega) (by omega)
+theorem shift_row_3 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 3 j) (shiftANumerator 3 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<23
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 3 k) (shiftANumerator 3 k)) 0 23 shift_checked_3_0 j (by omega) h0
+  by_cases h1 : j.val<39
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 3 k) (shiftANumerator 3 k)) 23 16 shift_checked_3_1 j (by omega) h1
+  by_cases h2 : j.val<66
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 3 k) (shiftANumerator 3 k)) 39 27 shift_checked_3_2 j (by omega) h2
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 3 k) (shiftANumerator 3 k)) 66 2 shift_checked_3_3 j (by omega) (by omega)
+theorem lift_row_3 (j : Fin 68) : (liftEquation 3 j).check=true := allBelow_spec _ _ lifts_checked_3 j j.isLt
+theorem inverse_row_3 (j : Fin 68) : (inverseEquation 3 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 3 k).check) 0 8 inverse_checked_3_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 3 k).check) 8 8 inverse_checked_3_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 3 k).check) 16 8 inverse_checked_3_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 3 k).check) 24 8 inverse_checked_3_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 3 k).check) 32 8 inverse_checked_3_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 3 k).check) 40 8 inverse_checked_3_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 3 k).check) 48 8 inverse_checked_3_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 3 k).check) 56 8 inverse_checked_3_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 3 k).check) 64 4 inverse_checked_3_8 j (by omega) (by omega)
+theorem shift_row_4 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 4 j) (shiftANumerator 4 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<22
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 4 k) (shiftANumerator 4 k)) 0 22 shift_checked_4_0 j (by omega) h0
+  by_cases h1 : j.val<30
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 4 k) (shiftANumerator 4 k)) 22 8 shift_checked_4_1 j (by omega) h1
+  by_cases h2 : j.val<38
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 4 k) (shiftANumerator 4 k)) 30 8 shift_checked_4_2 j (by omega) h2
+  by_cases h3 : j.val<46
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 4 k) (shiftANumerator 4 k)) 38 8 shift_checked_4_3 j (by omega) h3
+  by_cases h4 : j.val<54
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 4 k) (shiftANumerator 4 k)) 46 8 shift_checked_4_4 j (by omega) h4
+  by_cases h5 : j.val<62
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 4 k) (shiftANumerator 4 k)) 54 8 shift_checked_4_5 j (by omega) h5
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 4 k) (shiftANumerator 4 k)) 62 6 shift_checked_4_6 j (by omega) (by omega)
+theorem lift_row_4 (j : Fin 68) : (liftEquation 4 j).check=true := allBelow_spec _ _ lifts_checked_4 j j.isLt
+theorem inverse_row_4 (j : Fin 68) : (inverseEquation 4 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 4 k).check) 0 8 inverse_checked_4_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 4 k).check) 8 8 inverse_checked_4_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 4 k).check) 16 8 inverse_checked_4_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 4 k).check) 24 8 inverse_checked_4_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 4 k).check) 32 8 inverse_checked_4_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 4 k).check) 40 8 inverse_checked_4_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 4 k).check) 48 8 inverse_checked_4_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 4 k).check) 56 8 inverse_checked_4_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 4 k).check) 64 4 inverse_checked_4_8 j (by omega) (by omega)
+theorem shift_row_5 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 5 j) (shiftANumerator 5 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<39
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 5 k) (shiftANumerator 5 k)) 0 39 shift_checked_5_0 j (by omega) h0
+  by_cases h1 : j.val<64
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 5 k) (shiftANumerator 5 k)) 39 25 shift_checked_5_1 j (by omega) h1
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 5 k) (shiftANumerator 5 k)) 64 4 shift_checked_5_2 j (by omega) (by omega)
+theorem lift_row_5 (j : Fin 68) : (liftEquation 5 j).check=true := allBelow_spec _ _ lifts_checked_5 j j.isLt
+theorem inverse_row_5 (j : Fin 68) : (inverseEquation 5 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 5 k).check) 0 8 inverse_checked_5_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 5 k).check) 8 8 inverse_checked_5_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 5 k).check) 16 8 inverse_checked_5_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 5 k).check) 24 8 inverse_checked_5_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 5 k).check) 32 8 inverse_checked_5_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 5 k).check) 40 8 inverse_checked_5_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 5 k).check) 48 8 inverse_checked_5_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 5 k).check) 56 8 inverse_checked_5_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 5 k).check) 64 4 inverse_checked_5_8 j (by omega) (by omega)
+theorem shift_row_6 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 6 j) (shiftANumerator 6 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<29
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 6 k) (shiftANumerator 6 k)) 0 29 shift_checked_6_0 j (by omega) h0
+  by_cases h1 : j.val<37
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 6 k) (shiftANumerator 6 k)) 29 8 shift_checked_6_1 j (by omega) h1
+  by_cases h2 : j.val<67
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 6 k) (shiftANumerator 6 k)) 37 30 shift_checked_6_2 j (by omega) h2
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 6 k) (shiftANumerator 6 k)) 67 1 shift_checked_6_3 j (by omega) (by omega)
+theorem lift_row_6 (j : Fin 68) : (liftEquation 6 j).check=true := allBelow_spec _ _ lifts_checked_6 j j.isLt
+theorem inverse_row_6 (j : Fin 68) : (inverseEquation 6 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 6 k).check) 0 8 inverse_checked_6_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 6 k).check) 8 8 inverse_checked_6_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 6 k).check) 16 8 inverse_checked_6_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 6 k).check) 24 8 inverse_checked_6_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 6 k).check) 32 8 inverse_checked_6_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 6 k).check) 40 8 inverse_checked_6_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 6 k).check) 48 8 inverse_checked_6_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 6 k).check) 56 8 inverse_checked_6_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 6 k).check) 64 4 inverse_checked_6_8 j (by omega) (by omega)
+theorem shift_row_7 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 7 j) (shiftANumerator 7 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<21
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 7 k) (shiftANumerator 7 k)) 0 21 shift_checked_7_0 j (by omega) h0
+  by_cases h1 : j.val<30
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 7 k) (shiftANumerator 7 k)) 21 9 shift_checked_7_1 j (by omega) h1
+  by_cases h2 : j.val<63
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 7 k) (shiftANumerator 7 k)) 30 33 shift_checked_7_2 j (by omega) h2
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 7 k) (shiftANumerator 7 k)) 63 5 shift_checked_7_3 j (by omega) (by omega)
+theorem lift_row_7 (j : Fin 68) : (liftEquation 7 j).check=true := allBelow_spec _ _ lifts_checked_7 j j.isLt
+theorem inverse_row_7 (j : Fin 68) : (inverseEquation 7 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 7 k).check) 0 8 inverse_checked_7_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 7 k).check) 8 8 inverse_checked_7_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 7 k).check) 16 8 inverse_checked_7_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 7 k).check) 24 8 inverse_checked_7_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 7 k).check) 32 8 inverse_checked_7_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 7 k).check) 40 8 inverse_checked_7_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 7 k).check) 48 8 inverse_checked_7_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 7 k).check) 56 8 inverse_checked_7_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 7 k).check) 64 4 inverse_checked_7_8 j (by omega) (by omega)
+end ThomsonNegative.Certificate.Correction.Inverse
+
+end
+
+-- ===================== ThomsonNegative.Certificate.Correction.Inverse.Aggregate01 =====================
+section
+
+
+namespace ThomsonNegative.Certificate.Correction.Inverse
+open ThomsonNegative.Structure.Exact
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+theorem shift_row_8 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 8 j) (shiftANumerator 8 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<21
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 8 k) (shiftANumerator 8 k)) 0 21 shift_checked_8_0 j (by omega) h0
+  by_cases h1 : j.val<29
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 8 k) (shiftANumerator 8 k)) 21 8 shift_checked_8_1 j (by omega) h1
+  by_cases h2 : j.val<37
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 8 k) (shiftANumerator 8 k)) 29 8 shift_checked_8_2 j (by omega) h2
+  by_cases h3 : j.val<45
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 8 k) (shiftANumerator 8 k)) 37 8 shift_checked_8_3 j (by omega) h3
+  by_cases h4 : j.val<53
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 8 k) (shiftANumerator 8 k)) 45 8 shift_checked_8_4 j (by omega) h4
+  by_cases h5 : j.val<61
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 8 k) (shiftANumerator 8 k)) 53 8 shift_checked_8_5 j (by omega) h5
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 8 k) (shiftANumerator 8 k)) 61 7 shift_checked_8_6 j (by omega) (by omega)
+theorem lift_row_8 (j : Fin 68) : (liftEquation 8 j).check=true := allBelow_spec _ _ lifts_checked_8 j j.isLt
+theorem inverse_row_8 (j : Fin 68) : (inverseEquation 8 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 8 k).check) 0 8 inverse_checked_8_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 8 k).check) 8 8 inverse_checked_8_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 8 k).check) 16 8 inverse_checked_8_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 8 k).check) 24 8 inverse_checked_8_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 8 k).check) 32 8 inverse_checked_8_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 8 k).check) 40 8 inverse_checked_8_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 8 k).check) 48 8 inverse_checked_8_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 8 k).check) 56 8 inverse_checked_8_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 8 k).check) 64 4 inverse_checked_8_8 j (by omega) (by omega)
+theorem shift_row_9 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 9 j) (shiftANumerator 9 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<19
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 9 k) (shiftANumerator 9 k)) 0 19 shift_checked_9_0 j (by omega) h0
+  by_cases h1 : j.val<52
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 9 k) (shiftANumerator 9 k)) 19 33 shift_checked_9_1 j (by omega) h1
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 9 k) (shiftANumerator 9 k)) 52 16 shift_checked_9_2 j (by omega) (by omega)
+theorem lift_row_9 (j : Fin 68) : (liftEquation 9 j).check=true := allBelow_spec _ _ lifts_checked_9 j j.isLt
+theorem inverse_row_9 (j : Fin 68) : (inverseEquation 9 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 9 k).check) 0 8 inverse_checked_9_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 9 k).check) 8 8 inverse_checked_9_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 9 k).check) 16 8 inverse_checked_9_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 9 k).check) 24 8 inverse_checked_9_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 9 k).check) 32 8 inverse_checked_9_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 9 k).check) 40 8 inverse_checked_9_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 9 k).check) 48 8 inverse_checked_9_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 9 k).check) 56 8 inverse_checked_9_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 9 k).check) 64 4 inverse_checked_9_8 j (by omega) (by omega)
+theorem shift_row_10 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 10 j) (shiftANumerator 10 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<21
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 10 k) (shiftANumerator 10 k)) 0 21 shift_checked_10_0 j (by omega) h0
+  by_cases h1 : j.val<45
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 10 k) (shiftANumerator 10 k)) 21 24 shift_checked_10_1 j (by omega) h1
+  by_cases h2 : j.val<63
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 10 k) (shiftANumerator 10 k)) 45 18 shift_checked_10_2 j (by omega) h2
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 10 k) (shiftANumerator 10 k)) 63 5 shift_checked_10_3 j (by omega) (by omega)
+theorem lift_row_10 (j : Fin 68) : (liftEquation 10 j).check=true := allBelow_spec _ _ lifts_checked_10 j j.isLt
+theorem inverse_row_10 (j : Fin 68) : (inverseEquation 10 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 10 k).check) 0 8 inverse_checked_10_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 10 k).check) 8 8 inverse_checked_10_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 10 k).check) 16 8 inverse_checked_10_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 10 k).check) 24 8 inverse_checked_10_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 10 k).check) 32 8 inverse_checked_10_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 10 k).check) 40 8 inverse_checked_10_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 10 k).check) 48 8 inverse_checked_10_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 10 k).check) 56 8 inverse_checked_10_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 10 k).check) 64 4 inverse_checked_10_8 j (by omega) (by omega)
+theorem shift_row_11 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 11 j) (shiftANumerator 11 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<22
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 11 k) (shiftANumerator 11 k)) 0 22 shift_checked_11_0 j (by omega) h0
+  by_cases h1 : j.val<35
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 11 k) (shiftANumerator 11 k)) 22 13 shift_checked_11_1 j (by omega) h1
+  by_cases h2 : j.val<59
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 11 k) (shiftANumerator 11 k)) 35 24 shift_checked_11_2 j (by omega) h2
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 11 k) (shiftANumerator 11 k)) 59 9 shift_checked_11_3 j (by omega) (by omega)
+theorem lift_row_11 (j : Fin 68) : (liftEquation 11 j).check=true := allBelow_spec _ _ lifts_checked_11 j j.isLt
+theorem inverse_row_11 (j : Fin 68) : (inverseEquation 11 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 11 k).check) 0 8 inverse_checked_11_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 11 k).check) 8 8 inverse_checked_11_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 11 k).check) 16 8 inverse_checked_11_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 11 k).check) 24 8 inverse_checked_11_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 11 k).check) 32 8 inverse_checked_11_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 11 k).check) 40 8 inverse_checked_11_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 11 k).check) 48 8 inverse_checked_11_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 11 k).check) 56 8 inverse_checked_11_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 11 k).check) 64 4 inverse_checked_11_8 j (by omega) (by omega)
+theorem shift_row_12 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 12 j) (shiftANumerator 12 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<19
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 12 k) (shiftANumerator 12 k)) 0 19 shift_checked_12_0 j (by omega) h0
+  by_cases h1 : j.val<27
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 12 k) (shiftANumerator 12 k)) 19 8 shift_checked_12_1 j (by omega) h1
+  by_cases h2 : j.val<41
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 12 k) (shiftANumerator 12 k)) 27 14 shift_checked_12_2 j (by omega) h2
+  by_cases h3 : j.val<64
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 12 k) (shiftANumerator 12 k)) 41 23 shift_checked_12_3 j (by omega) h3
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 12 k) (shiftANumerator 12 k)) 64 4 shift_checked_12_4 j (by omega) (by omega)
+theorem lift_row_12 (j : Fin 68) : (liftEquation 12 j).check=true := allBelow_spec _ _ lifts_checked_12 j j.isLt
+theorem inverse_row_12 (j : Fin 68) : (inverseEquation 12 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 12 k).check) 0 8 inverse_checked_12_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 12 k).check) 8 8 inverse_checked_12_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 12 k).check) 16 8 inverse_checked_12_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 12 k).check) 24 8 inverse_checked_12_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 12 k).check) 32 8 inverse_checked_12_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 12 k).check) 40 8 inverse_checked_12_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 12 k).check) 48 8 inverse_checked_12_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 12 k).check) 56 8 inverse_checked_12_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 12 k).check) 64 4 inverse_checked_12_8 j (by omega) (by omega)
+theorem shift_row_13 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 13 j) (shiftANumerator 13 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<19
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 13 k) (shiftANumerator 13 k)) 0 19 shift_checked_13_0 j (by omega) h0
+  by_cases h1 : j.val<27
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 13 k) (shiftANumerator 13 k)) 19 8 shift_checked_13_1 j (by omega) h1
+  by_cases h2 : j.val<35
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 13 k) (shiftANumerator 13 k)) 27 8 shift_checked_13_2 j (by omega) h2
+  by_cases h3 : j.val<43
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 13 k) (shiftANumerator 13 k)) 35 8 shift_checked_13_3 j (by omega) h3
+  by_cases h4 : j.val<51
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 13 k) (shiftANumerator 13 k)) 43 8 shift_checked_13_4 j (by omega) h4
+  by_cases h5 : j.val<59
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 13 k) (shiftANumerator 13 k)) 51 8 shift_checked_13_5 j (by omega) h5
+  by_cases h6 : j.val<67
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 13 k) (shiftANumerator 13 k)) 59 8 shift_checked_13_6 j (by omega) h6
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 13 k) (shiftANumerator 13 k)) 67 1 shift_checked_13_7 j (by omega) (by omega)
+theorem lift_row_13 (j : Fin 68) : (liftEquation 13 j).check=true := allBelow_spec _ _ lifts_checked_13 j j.isLt
+theorem inverse_row_13 (j : Fin 68) : (inverseEquation 13 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 13 k).check) 0 8 inverse_checked_13_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 13 k).check) 8 8 inverse_checked_13_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 13 k).check) 16 8 inverse_checked_13_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 13 k).check) 24 8 inverse_checked_13_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 13 k).check) 32 8 inverse_checked_13_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 13 k).check) 40 8 inverse_checked_13_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 13 k).check) 48 8 inverse_checked_13_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 13 k).check) 56 8 inverse_checked_13_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 13 k).check) 64 4 inverse_checked_13_8 j (by omega) (by omega)
+theorem shift_row_14 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 14 j) (shiftANumerator 14 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<16
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 14 k) (shiftANumerator 14 k)) 0 16 shift_checked_14_0 j (by omega) h0
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 14 k) (shiftANumerator 14 k)) 16 52 shift_checked_14_1 j (by omega) (by omega)
+theorem lift_row_14 (j : Fin 68) : (liftEquation 14 j).check=true := allBelow_spec _ _ lifts_checked_14 j j.isLt
+theorem inverse_row_14 (j : Fin 68) : (inverseEquation 14 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 14 k).check) 0 8 inverse_checked_14_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 14 k).check) 8 8 inverse_checked_14_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 14 k).check) 16 8 inverse_checked_14_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 14 k).check) 24 8 inverse_checked_14_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 14 k).check) 32 8 inverse_checked_14_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 14 k).check) 40 8 inverse_checked_14_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 14 k).check) 48 8 inverse_checked_14_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 14 k).check) 56 8 inverse_checked_14_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 14 k).check) 64 4 inverse_checked_14_8 j (by omega) (by omega)
+theorem shift_row_15 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 15 j) (shiftANumerator 15 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<17
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 15 k) (shiftANumerator 15 k)) 0 17 shift_checked_15_0 j (by omega) h0
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 15 k) (shiftANumerator 15 k)) 17 51 shift_checked_15_1 j (by omega) (by omega)
+theorem lift_row_15 (j : Fin 68) : (liftEquation 15 j).check=true := allBelow_spec _ _ lifts_checked_15 j j.isLt
+theorem inverse_row_15 (j : Fin 68) : (inverseEquation 15 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 15 k).check) 0 8 inverse_checked_15_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 15 k).check) 8 8 inverse_checked_15_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 15 k).check) 16 8 inverse_checked_15_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 15 k).check) 24 8 inverse_checked_15_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 15 k).check) 32 8 inverse_checked_15_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 15 k).check) 40 8 inverse_checked_15_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 15 k).check) 48 8 inverse_checked_15_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 15 k).check) 56 8 inverse_checked_15_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 15 k).check) 64 4 inverse_checked_15_8 j (by omega) (by omega)
+end ThomsonNegative.Certificate.Correction.Inverse
+
+end
+
+-- ===================== ThomsonNegative.Certificate.Correction.Inverse.Aggregate02 =====================
+section
+
+
+namespace ThomsonNegative.Certificate.Correction.Inverse
+open ThomsonNegative.Structure.Exact
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+theorem shift_row_16 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 16 j) (shiftANumerator 16 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<17
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 16 k) (shiftANumerator 16 k)) 0 17 shift_checked_16_0 j (by omega) h0
+  by_cases h1 : j.val<50
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 16 k) (shiftANumerator 16 k)) 17 33 shift_checked_16_1 j (by omega) h1
+  by_cases h2 : j.val<65
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 16 k) (shiftANumerator 16 k)) 50 15 shift_checked_16_2 j (by omega) h2
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 16 k) (shiftANumerator 16 k)) 65 3 shift_checked_16_3 j (by omega) (by omega)
+theorem lift_row_16 (j : Fin 68) : (liftEquation 16 j).check=true := allBelow_spec _ _ lifts_checked_16 j j.isLt
+theorem inverse_row_16 (j : Fin 68) : (inverseEquation 16 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 16 k).check) 0 8 inverse_checked_16_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 16 k).check) 8 8 inverse_checked_16_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 16 k).check) 16 8 inverse_checked_16_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 16 k).check) 24 8 inverse_checked_16_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 16 k).check) 32 8 inverse_checked_16_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 16 k).check) 40 8 inverse_checked_16_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 16 k).check) 48 8 inverse_checked_16_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 16 k).check) 56 8 inverse_checked_16_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 16 k).check) 64 4 inverse_checked_16_8 j (by omega) (by omega)
+theorem shift_row_17 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 17 j) (shiftANumerator 17 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<17
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 17 k) (shiftANumerator 17 k)) 0 17 shift_checked_17_0 j (by omega) h0
+  by_cases h1 : j.val<42
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 17 k) (shiftANumerator 17 k)) 17 25 shift_checked_17_1 j (by omega) h1
+  by_cases h2 : j.val<56
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 17 k) (shiftANumerator 17 k)) 42 14 shift_checked_17_2 j (by omega) h2
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 17 k) (shiftANumerator 17 k)) 56 12 shift_checked_17_3 j (by omega) (by omega)
+theorem lift_row_17 (j : Fin 68) : (liftEquation 17 j).check=true := allBelow_spec _ _ lifts_checked_17 j j.isLt
+theorem inverse_row_17 (j : Fin 68) : (inverseEquation 17 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 17 k).check) 0 8 inverse_checked_17_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 17 k).check) 8 8 inverse_checked_17_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 17 k).check) 16 8 inverse_checked_17_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 17 k).check) 24 8 inverse_checked_17_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 17 k).check) 32 8 inverse_checked_17_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 17 k).check) 40 8 inverse_checked_17_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 17 k).check) 48 8 inverse_checked_17_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 17 k).check) 56 8 inverse_checked_17_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 17 k).check) 64 4 inverse_checked_17_8 j (by omega) (by omega)
+theorem shift_row_18 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 18 j) (shiftANumerator 18 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<19
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 18 k) (shiftANumerator 18 k)) 0 19 shift_checked_18_0 j (by omega) h0
+  by_cases h1 : j.val<34
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 18 k) (shiftANumerator 18 k)) 19 15 shift_checked_18_1 j (by omega) h1
+  by_cases h2 : j.val<58
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 18 k) (shiftANumerator 18 k)) 34 24 shift_checked_18_2 j (by omega) h2
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 18 k) (shiftANumerator 18 k)) 58 10 shift_checked_18_3 j (by omega) (by omega)
+theorem lift_row_18 (j : Fin 68) : (liftEquation 18 j).check=true := allBelow_spec _ _ lifts_checked_18 j j.isLt
+theorem inverse_row_18 (j : Fin 68) : (inverseEquation 18 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 18 k).check) 0 8 inverse_checked_18_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 18 k).check) 8 8 inverse_checked_18_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 18 k).check) 16 8 inverse_checked_18_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 18 k).check) 24 8 inverse_checked_18_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 18 k).check) 32 8 inverse_checked_18_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 18 k).check) 40 8 inverse_checked_18_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 18 k).check) 48 8 inverse_checked_18_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 18 k).check) 56 8 inverse_checked_18_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 18 k).check) 64 4 inverse_checked_18_8 j (by omega) (by omega)
+theorem shift_row_19 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 19 j) (shiftANumerator 19 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<17
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 19 k) (shiftANumerator 19 k)) 0 17 shift_checked_19_0 j (by omega) h0
+  by_cases h1 : j.val<25
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 19 k) (shiftANumerator 19 k)) 17 8 shift_checked_19_1 j (by omega) h1
+  by_cases h2 : j.val<39
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 19 k) (shiftANumerator 19 k)) 25 14 shift_checked_19_2 j (by omega) h2
+  by_cases h3 : j.val<62
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 19 k) (shiftANumerator 19 k)) 39 23 shift_checked_19_3 j (by omega) h3
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 19 k) (shiftANumerator 19 k)) 62 6 shift_checked_19_4 j (by omega) (by omega)
+theorem lift_row_19 (j : Fin 68) : (liftEquation 19 j).check=true := allBelow_spec _ _ lifts_checked_19 j j.isLt
+theorem inverse_row_19 (j : Fin 68) : (inverseEquation 19 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 19 k).check) 0 8 inverse_checked_19_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 19 k).check) 8 8 inverse_checked_19_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 19 k).check) 16 8 inverse_checked_19_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 19 k).check) 24 8 inverse_checked_19_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 19 k).check) 32 8 inverse_checked_19_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 19 k).check) 40 8 inverse_checked_19_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 19 k).check) 48 8 inverse_checked_19_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 19 k).check) 56 8 inverse_checked_19_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 19 k).check) 64 4 inverse_checked_19_8 j (by omega) (by omega)
+theorem shift_row_20 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 20 j) (shiftANumerator 20 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<17
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 20 k) (shiftANumerator 20 k)) 0 17 shift_checked_20_0 j (by omega) h0
+  by_cases h1 : j.val<25
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 20 k) (shiftANumerator 20 k)) 17 8 shift_checked_20_1 j (by omega) h1
+  by_cases h2 : j.val<33
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 20 k) (shiftANumerator 20 k)) 25 8 shift_checked_20_2 j (by omega) h2
+  by_cases h3 : j.val<41
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 20 k) (shiftANumerator 20 k)) 33 8 shift_checked_20_3 j (by omega) h3
+  by_cases h4 : j.val<49
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 20 k) (shiftANumerator 20 k)) 41 8 shift_checked_20_4 j (by omega) h4
+  by_cases h5 : j.val<57
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 20 k) (shiftANumerator 20 k)) 49 8 shift_checked_20_5 j (by omega) h5
+  by_cases h6 : j.val<65
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 20 k) (shiftANumerator 20 k)) 57 8 shift_checked_20_6 j (by omega) h6
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 20 k) (shiftANumerator 20 k)) 65 3 shift_checked_20_7 j (by omega) (by omega)
+theorem lift_row_20 (j : Fin 68) : (liftEquation 20 j).check=true := allBelow_spec _ _ lifts_checked_20 j j.isLt
+theorem inverse_row_20 (j : Fin 68) : (inverseEquation 20 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 20 k).check) 0 8 inverse_checked_20_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 20 k).check) 8 8 inverse_checked_20_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 20 k).check) 16 8 inverse_checked_20_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 20 k).check) 24 8 inverse_checked_20_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 20 k).check) 32 8 inverse_checked_20_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 20 k).check) 40 8 inverse_checked_20_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 20 k).check) 48 8 inverse_checked_20_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 20 k).check) 56 8 inverse_checked_20_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 20 k).check) 64 4 inverse_checked_20_8 j (by omega) (by omega)
+theorem shift_row_21 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 21 j) (shiftANumerator 21 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<64
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 21 k) (shiftANumerator 21 k)) 0 64 shift_checked_21_0 j (by omega) h0
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 21 k) (shiftANumerator 21 k)) 64 4 shift_checked_21_1 j (by omega) (by omega)
+theorem lift_row_21 (j : Fin 68) : (liftEquation 21 j).check=true := allBelow_spec _ _ lifts_checked_21 j j.isLt
+theorem inverse_row_21 (j : Fin 68) : (inverseEquation 21 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 21 k).check) 0 8 inverse_checked_21_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 21 k).check) 8 8 inverse_checked_21_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 21 k).check) 16 8 inverse_checked_21_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 21 k).check) 24 8 inverse_checked_21_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 21 k).check) 32 8 inverse_checked_21_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 21 k).check) 40 8 inverse_checked_21_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 21 k).check) 48 8 inverse_checked_21_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 21 k).check) 56 8 inverse_checked_21_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 21 k).check) 64 4 inverse_checked_21_8 j (by omega) (by omega)
+theorem shift_row_22 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 22 j) (shiftANumerator 22 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<67
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 22 k) (shiftANumerator 22 k)) 0 67 shift_checked_22_0 j (by omega) h0
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 22 k) (shiftANumerator 22 k)) 67 1 shift_checked_22_1 j (by omega) (by omega)
+theorem lift_row_22 (j : Fin 68) : (liftEquation 22 j).check=true := allBelow_spec _ _ lifts_checked_22 j j.isLt
+theorem inverse_row_22 (j : Fin 68) : (inverseEquation 22 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 22 k).check) 0 8 inverse_checked_22_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 22 k).check) 8 8 inverse_checked_22_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 22 k).check) 16 8 inverse_checked_22_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 22 k).check) 24 8 inverse_checked_22_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 22 k).check) 32 8 inverse_checked_22_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 22 k).check) 40 8 inverse_checked_22_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 22 k).check) 48 8 inverse_checked_22_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 22 k).check) 56 8 inverse_checked_22_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 22 k).check) 64 4 inverse_checked_22_8 j (by omega) (by omega)
+theorem shift_row_23 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 23 j) (shiftANumerator 23 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 23 k) (shiftANumerator 23 k)) 0 68 shift_checked_23_0 j (by omega) (by omega)
+theorem lift_row_23 (j : Fin 68) : (liftEquation 23 j).check=true := allBelow_spec _ _ lifts_checked_23 j j.isLt
+theorem inverse_row_23 (j : Fin 68) : (inverseEquation 23 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 23 k).check) 0 8 inverse_checked_23_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 23 k).check) 8 8 inverse_checked_23_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 23 k).check) 16 8 inverse_checked_23_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 23 k).check) 24 8 inverse_checked_23_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 23 k).check) 32 8 inverse_checked_23_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 23 k).check) 40 8 inverse_checked_23_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 23 k).check) 48 8 inverse_checked_23_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 23 k).check) 56 8 inverse_checked_23_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 23 k).check) 64 4 inverse_checked_23_8 j (by omega) (by omega)
+end ThomsonNegative.Certificate.Correction.Inverse
+
+end
+
+-- ===================== ThomsonNegative.Certificate.Correction.Inverse.Aggregate03 =====================
+section
+
+
+namespace ThomsonNegative.Certificate.Correction.Inverse
+open ThomsonNegative.Structure.Exact
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+theorem shift_row_24 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 24 j) (shiftANumerator 24 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<41
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 24 k) (shiftANumerator 24 k)) 0 41 shift_checked_24_0 j (by omega) h0
+  by_cases h1 : j.val<62
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 24 k) (shiftANumerator 24 k)) 41 21 shift_checked_24_1 j (by omega) h1
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 24 k) (shiftANumerator 24 k)) 62 6 shift_checked_24_2 j (by omega) (by omega)
+theorem lift_row_24 (j : Fin 68) : (liftEquation 24 j).check=true := allBelow_spec _ _ lifts_checked_24 j j.isLt
+theorem inverse_row_24 (j : Fin 68) : (inverseEquation 24 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 24 k).check) 0 8 inverse_checked_24_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 24 k).check) 8 8 inverse_checked_24_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 24 k).check) 16 8 inverse_checked_24_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 24 k).check) 24 8 inverse_checked_24_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 24 k).check) 32 8 inverse_checked_24_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 24 k).check) 40 8 inverse_checked_24_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 24 k).check) 48 8 inverse_checked_24_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 24 k).check) 56 8 inverse_checked_24_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 24 k).check) 64 4 inverse_checked_24_8 j (by omega) (by omega)
+theorem shift_row_25 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 25 j) (shiftANumerator 25 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<35
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 25 k) (shiftANumerator 25 k)) 0 35 shift_checked_25_0 j (by omega) h0
+  by_cases h1 : j.val<47
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 25 k) (shiftANumerator 25 k)) 35 12 shift_checked_25_1 j (by omega) h1
+  by_cases h2 : j.val<65
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 25 k) (shiftANumerator 25 k)) 47 18 shift_checked_25_2 j (by omega) h2
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 25 k) (shiftANumerator 25 k)) 65 3 shift_checked_25_3 j (by omega) (by omega)
+theorem lift_row_25 (j : Fin 68) : (liftEquation 25 j).check=true := allBelow_spec _ _ lifts_checked_25 j j.isLt
+theorem inverse_row_25 (j : Fin 68) : (inverseEquation 25 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 25 k).check) 0 8 inverse_checked_25_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 25 k).check) 8 8 inverse_checked_25_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 25 k).check) 16 8 inverse_checked_25_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 25 k).check) 24 8 inverse_checked_25_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 25 k).check) 32 8 inverse_checked_25_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 25 k).check) 40 8 inverse_checked_25_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 25 k).check) 48 8 inverse_checked_25_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 25 k).check) 56 8 inverse_checked_25_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 25 k).check) 64 4 inverse_checked_25_8 j (by omega) (by omega)
+theorem shift_row_26 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 26 j) (shiftANumerator 26 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<30
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 26 k) (shiftANumerator 26 k)) 0 30 shift_checked_26_0 j (by omega) h0
+  by_cases h1 : j.val<46
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 26 k) (shiftANumerator 26 k)) 30 16 shift_checked_26_1 j (by omega) h1
+  by_cases h2 : j.val<64
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 26 k) (shiftANumerator 26 k)) 46 18 shift_checked_26_2 j (by omega) h2
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 26 k) (shiftANumerator 26 k)) 64 4 shift_checked_26_3 j (by omega) (by omega)
+theorem lift_row_26 (j : Fin 68) : (liftEquation 26 j).check=true := allBelow_spec _ _ lifts_checked_26 j j.isLt
+theorem inverse_row_26 (j : Fin 68) : (inverseEquation 26 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 26 k).check) 0 8 inverse_checked_26_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 26 k).check) 8 8 inverse_checked_26_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 26 k).check) 16 8 inverse_checked_26_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 26 k).check) 24 8 inverse_checked_26_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 26 k).check) 32 8 inverse_checked_26_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 26 k).check) 40 8 inverse_checked_26_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 26 k).check) 48 8 inverse_checked_26_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 26 k).check) 56 8 inverse_checked_26_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 26 k).check) 64 4 inverse_checked_26_8 j (by omega) (by omega)
+theorem shift_row_27 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 27 j) (shiftANumerator 27 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<30
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 27 k) (shiftANumerator 27 k)) 0 30 shift_checked_27_0 j (by omega) h0
+  by_cases h1 : j.val<47
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 27 k) (shiftANumerator 27 k)) 30 17 shift_checked_27_1 j (by omega) h1
+  by_cases h2 : j.val<66
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 27 k) (shiftANumerator 27 k)) 47 19 shift_checked_27_2 j (by omega) h2
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 27 k) (shiftANumerator 27 k)) 66 2 shift_checked_27_3 j (by omega) (by omega)
+theorem lift_row_27 (j : Fin 68) : (liftEquation 27 j).check=true := allBelow_spec _ _ lifts_checked_27 j j.isLt
+theorem inverse_row_27 (j : Fin 68) : (inverseEquation 27 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 27 k).check) 0 8 inverse_checked_27_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 27 k).check) 8 8 inverse_checked_27_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 27 k).check) 16 8 inverse_checked_27_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 27 k).check) 24 8 inverse_checked_27_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 27 k).check) 32 8 inverse_checked_27_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 27 k).check) 40 8 inverse_checked_27_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 27 k).check) 48 8 inverse_checked_27_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 27 k).check) 56 8 inverse_checked_27_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 27 k).check) 64 4 inverse_checked_27_8 j (by omega) (by omega)
+theorem shift_row_28 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 28 j) (shiftANumerator 28 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<22
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 28 k) (shiftANumerator 28 k)) 0 22 shift_checked_28_0 j (by omega) h0
+  by_cases h1 : j.val<30
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 28 k) (shiftANumerator 28 k)) 22 8 shift_checked_28_1 j (by omega) h1
+  by_cases h2 : j.val<38
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 28 k) (shiftANumerator 28 k)) 30 8 shift_checked_28_2 j (by omega) h2
+  by_cases h3 : j.val<46
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 28 k) (shiftANumerator 28 k)) 38 8 shift_checked_28_3 j (by omega) h3
+  by_cases h4 : j.val<54
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 28 k) (shiftANumerator 28 k)) 46 8 shift_checked_28_4 j (by omega) h4
+  by_cases h5 : j.val<62
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 28 k) (shiftANumerator 28 k)) 54 8 shift_checked_28_5 j (by omega) h5
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 28 k) (shiftANumerator 28 k)) 62 6 shift_checked_28_6 j (by omega) (by omega)
+theorem lift_row_28 (j : Fin 68) : (liftEquation 28 j).check=true := allBelow_spec _ _ lifts_checked_28 j j.isLt
+theorem inverse_row_28 (j : Fin 68) : (inverseEquation 28 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 28 k).check) 0 8 inverse_checked_28_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 28 k).check) 8 8 inverse_checked_28_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 28 k).check) 16 8 inverse_checked_28_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 28 k).check) 24 8 inverse_checked_28_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 28 k).check) 32 8 inverse_checked_28_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 28 k).check) 40 8 inverse_checked_28_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 28 k).check) 48 8 inverse_checked_28_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 28 k).check) 56 8 inverse_checked_28_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 28 k).check) 64 4 inverse_checked_28_8 j (by omega) (by omega)
+theorem shift_row_29 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 29 j) (shiftANumerator 29 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 29 k) (shiftANumerator 29 k)) 0 68 shift_checked_29_0 j (by omega) (by omega)
+theorem lift_row_29 (j : Fin 68) : (liftEquation 29 j).check=true := allBelow_spec _ _ lifts_checked_29 j j.isLt
+theorem inverse_row_29 (j : Fin 68) : (inverseEquation 29 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 29 k).check) 0 8 inverse_checked_29_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 29 k).check) 8 8 inverse_checked_29_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 29 k).check) 16 8 inverse_checked_29_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 29 k).check) 24 8 inverse_checked_29_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 29 k).check) 32 8 inverse_checked_29_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 29 k).check) 40 8 inverse_checked_29_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 29 k).check) 48 8 inverse_checked_29_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 29 k).check) 56 8 inverse_checked_29_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 29 k).check) 64 4 inverse_checked_29_8 j (by omega) (by omega)
+theorem shift_row_30 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 30 j) (shiftANumerator 30 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 30 k) (shiftANumerator 30 k)) 0 68 shift_checked_30_0 j (by omega) (by omega)
+theorem lift_row_30 (j : Fin 68) : (liftEquation 30 j).check=true := allBelow_spec _ _ lifts_checked_30 j j.isLt
+theorem inverse_row_30 (j : Fin 68) : (inverseEquation 30 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 30 k).check) 0 8 inverse_checked_30_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 30 k).check) 8 8 inverse_checked_30_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 30 k).check) 16 8 inverse_checked_30_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 30 k).check) 24 8 inverse_checked_30_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 30 k).check) 32 8 inverse_checked_30_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 30 k).check) 40 8 inverse_checked_30_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 30 k).check) 48 8 inverse_checked_30_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 30 k).check) 56 8 inverse_checked_30_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 30 k).check) 64 4 inverse_checked_30_8 j (by omega) (by omega)
+theorem shift_row_31 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 31 j) (shiftANumerator 31 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<67
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 31 k) (shiftANumerator 31 k)) 0 67 shift_checked_31_0 j (by omega) h0
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 31 k) (shiftANumerator 31 k)) 67 1 shift_checked_31_1 j (by omega) (by omega)
+theorem lift_row_31 (j : Fin 68) : (liftEquation 31 j).check=true := allBelow_spec _ _ lifts_checked_31 j j.isLt
+theorem inverse_row_31 (j : Fin 68) : (inverseEquation 31 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 31 k).check) 0 8 inverse_checked_31_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 31 k).check) 8 8 inverse_checked_31_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 31 k).check) 16 8 inverse_checked_31_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 31 k).check) 24 8 inverse_checked_31_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 31 k).check) 32 8 inverse_checked_31_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 31 k).check) 40 8 inverse_checked_31_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 31 k).check) 48 8 inverse_checked_31_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 31 k).check) 56 8 inverse_checked_31_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 31 k).check) 64 4 inverse_checked_31_8 j (by omega) (by omega)
+end ThomsonNegative.Certificate.Correction.Inverse
+
+end
+
+-- ===================== ThomsonNegative.Certificate.Correction.Inverse.Aggregate04 =====================
+section
+
+
+namespace ThomsonNegative.Certificate.Correction.Inverse
+open ThomsonNegative.Structure.Exact
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+theorem shift_row_32 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 32 j) (shiftANumerator 32 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 32 k) (shiftANumerator 32 k)) 0 68 shift_checked_32_0 j (by omega) (by omega)
+theorem lift_row_32 (j : Fin 68) : (liftEquation 32 j).check=true := allBelow_spec _ _ lifts_checked_32 j j.isLt
+theorem inverse_row_32 (j : Fin 68) : (inverseEquation 32 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 32 k).check) 0 8 inverse_checked_32_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 32 k).check) 8 8 inverse_checked_32_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 32 k).check) 16 8 inverse_checked_32_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 32 k).check) 24 8 inverse_checked_32_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 32 k).check) 32 8 inverse_checked_32_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 32 k).check) 40 8 inverse_checked_32_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 32 k).check) 48 8 inverse_checked_32_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 32 k).check) 56 8 inverse_checked_32_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 32 k).check) 64 4 inverse_checked_32_8 j (by omega) (by omega)
+theorem shift_row_33 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 33 j) (shiftANumerator 33 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 33 k) (shiftANumerator 33 k)) 0 68 shift_checked_33_0 j (by omega) (by omega)
+theorem lift_row_33 (j : Fin 68) : (liftEquation 33 j).check=true := allBelow_spec _ _ lifts_checked_33 j j.isLt
+theorem inverse_row_33 (j : Fin 68) : (inverseEquation 33 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 33 k).check) 0 8 inverse_checked_33_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 33 k).check) 8 8 inverse_checked_33_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 33 k).check) 16 8 inverse_checked_33_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 33 k).check) 24 8 inverse_checked_33_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 33 k).check) 32 8 inverse_checked_33_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 33 k).check) 40 8 inverse_checked_33_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 33 k).check) 48 8 inverse_checked_33_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 33 k).check) 56 8 inverse_checked_33_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 33 k).check) 64 4 inverse_checked_33_8 j (by omega) (by omega)
+theorem shift_row_34 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 34 j) (shiftANumerator 34 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<48
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 34 k) (shiftANumerator 34 k)) 0 48 shift_checked_34_0 j (by omega) h0
+  by_cases h1 : j.val<65
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 34 k) (shiftANumerator 34 k)) 48 17 shift_checked_34_1 j (by omega) h1
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 34 k) (shiftANumerator 34 k)) 65 3 shift_checked_34_2 j (by omega) (by omega)
+theorem lift_row_34 (j : Fin 68) : (liftEquation 34 j).check=true := allBelow_spec _ _ lifts_checked_34 j j.isLt
+theorem inverse_row_34 (j : Fin 68) : (inverseEquation 34 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 34 k).check) 0 8 inverse_checked_34_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 34 k).check) 8 8 inverse_checked_34_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 34 k).check) 16 8 inverse_checked_34_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 34 k).check) 24 8 inverse_checked_34_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 34 k).check) 32 8 inverse_checked_34_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 34 k).check) 40 8 inverse_checked_34_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 34 k).check) 48 8 inverse_checked_34_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 34 k).check) 56 8 inverse_checked_34_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 34 k).check) 64 4 inverse_checked_34_8 j (by omega) (by omega)
+theorem shift_row_35 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 35 j) (shiftANumerator 35 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<42
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 35 k) (shiftANumerator 35 k)) 0 42 shift_checked_35_0 j (by omega) h0
+  by_cases h1 : j.val<56
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 35 k) (shiftANumerator 35 k)) 42 14 shift_checked_35_1 j (by omega) h1
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 35 k) (shiftANumerator 35 k)) 56 12 shift_checked_35_2 j (by omega) (by omega)
+theorem lift_row_35 (j : Fin 68) : (liftEquation 35 j).check=true := allBelow_spec _ _ lifts_checked_35 j j.isLt
+theorem inverse_row_35 (j : Fin 68) : (inverseEquation 35 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 35 k).check) 0 8 inverse_checked_35_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 35 k).check) 8 8 inverse_checked_35_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 35 k).check) 16 8 inverse_checked_35_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 35 k).check) 24 8 inverse_checked_35_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 35 k).check) 32 8 inverse_checked_35_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 35 k).check) 40 8 inverse_checked_35_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 35 k).check) 48 8 inverse_checked_35_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 35 k).check) 56 8 inverse_checked_35_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 35 k).check) 64 4 inverse_checked_35_8 j (by omega) (by omega)
+theorem shift_row_36 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 36 j) (shiftANumerator 36 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<48
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 36 k) (shiftANumerator 36 k)) 0 48 shift_checked_36_0 j (by omega) h0
+  by_cases h1 : j.val<65
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 36 k) (shiftANumerator 36 k)) 48 17 shift_checked_36_1 j (by omega) h1
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 36 k) (shiftANumerator 36 k)) 65 3 shift_checked_36_2 j (by omega) (by omega)
+theorem lift_row_36 (j : Fin 68) : (liftEquation 36 j).check=true := allBelow_spec _ _ lifts_checked_36 j j.isLt
+theorem inverse_row_36 (j : Fin 68) : (inverseEquation 36 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 36 k).check) 0 8 inverse_checked_36_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 36 k).check) 8 8 inverse_checked_36_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 36 k).check) 16 8 inverse_checked_36_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 36 k).check) 24 8 inverse_checked_36_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 36 k).check) 32 8 inverse_checked_36_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 36 k).check) 40 8 inverse_checked_36_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 36 k).check) 48 8 inverse_checked_36_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 36 k).check) 56 8 inverse_checked_36_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 36 k).check) 64 4 inverse_checked_36_8 j (by omega) (by omega)
+theorem shift_row_37 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 37 j) (shiftANumerator 37 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<47
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 37 k) (shiftANumerator 37 k)) 0 47 shift_checked_37_0 j (by omega) h0
+  by_cases h1 : j.val<66
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 37 k) (shiftANumerator 37 k)) 47 19 shift_checked_37_1 j (by omega) h1
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 37 k) (shiftANumerator 37 k)) 66 2 shift_checked_37_2 j (by omega) (by omega)
+theorem lift_row_37 (j : Fin 68) : (liftEquation 37 j).check=true := allBelow_spec _ _ lifts_checked_37 j j.isLt
+theorem inverse_row_37 (j : Fin 68) : (inverseEquation 37 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 37 k).check) 0 8 inverse_checked_37_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 37 k).check) 8 8 inverse_checked_37_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 37 k).check) 16 8 inverse_checked_37_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 37 k).check) 24 8 inverse_checked_37_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 37 k).check) 32 8 inverse_checked_37_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 37 k).check) 40 8 inverse_checked_37_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 37 k).check) 48 8 inverse_checked_37_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 37 k).check) 56 8 inverse_checked_37_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 37 k).check) 64 4 inverse_checked_37_8 j (by omega) (by omega)
+theorem shift_row_38 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 38 j) (shiftANumerator 38 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<23
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 38 k) (shiftANumerator 38 k)) 0 23 shift_checked_38_0 j (by omega) h0
+  by_cases h1 : j.val<31
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 38 k) (shiftANumerator 38 k)) 23 8 shift_checked_38_1 j (by omega) h1
+  by_cases h2 : j.val<39
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 38 k) (shiftANumerator 38 k)) 31 8 shift_checked_38_2 j (by omega) h2
+  by_cases h3 : j.val<47
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 38 k) (shiftANumerator 38 k)) 39 8 shift_checked_38_3 j (by omega) h3
+  by_cases h4 : j.val<55
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 38 k) (shiftANumerator 38 k)) 47 8 shift_checked_38_4 j (by omega) h4
+  by_cases h5 : j.val<63
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 38 k) (shiftANumerator 38 k)) 55 8 shift_checked_38_5 j (by omega) h5
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 38 k) (shiftANumerator 38 k)) 63 5 shift_checked_38_6 j (by omega) (by omega)
+theorem lift_row_38 (j : Fin 68) : (liftEquation 38 j).check=true := allBelow_spec _ _ lifts_checked_38 j j.isLt
+theorem inverse_row_38 (j : Fin 68) : (inverseEquation 38 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 38 k).check) 0 8 inverse_checked_38_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 38 k).check) 8 8 inverse_checked_38_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 38 k).check) 16 8 inverse_checked_38_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 38 k).check) 24 8 inverse_checked_38_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 38 k).check) 32 8 inverse_checked_38_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 38 k).check) 40 8 inverse_checked_38_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 38 k).check) 48 8 inverse_checked_38_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 38 k).check) 56 8 inverse_checked_38_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 38 k).check) 64 4 inverse_checked_38_8 j (by omega) (by omega)
+theorem shift_row_39 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 39 j) (shiftANumerator 39 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 39 k) (shiftANumerator 39 k)) 0 68 shift_checked_39_0 j (by omega) (by omega)
+theorem lift_row_39 (j : Fin 68) : (liftEquation 39 j).check=true := allBelow_spec _ _ lifts_checked_39 j j.isLt
+theorem inverse_row_39 (j : Fin 68) : (inverseEquation 39 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 39 k).check) 0 8 inverse_checked_39_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 39 k).check) 8 8 inverse_checked_39_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 39 k).check) 16 8 inverse_checked_39_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 39 k).check) 24 8 inverse_checked_39_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 39 k).check) 32 8 inverse_checked_39_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 39 k).check) 40 8 inverse_checked_39_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 39 k).check) 48 8 inverse_checked_39_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 39 k).check) 56 8 inverse_checked_39_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 39 k).check) 64 4 inverse_checked_39_8 j (by omega) (by omega)
+end ThomsonNegative.Certificate.Correction.Inverse
+
+end
+
+-- ===================== ThomsonNegative.Certificate.Correction.Inverse.Aggregate05 =====================
+section
+
+
+namespace ThomsonNegative.Certificate.Correction.Inverse
+open ThomsonNegative.Structure.Exact
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+theorem shift_row_40 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 40 j) (shiftANumerator 40 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 40 k) (shiftANumerator 40 k)) 0 68 shift_checked_40_0 j (by omega) (by omega)
+theorem lift_row_40 (j : Fin 68) : (liftEquation 40 j).check=true := allBelow_spec _ _ lifts_checked_40 j j.isLt
+theorem inverse_row_40 (j : Fin 68) : (inverseEquation 40 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 40 k).check) 0 8 inverse_checked_40_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 40 k).check) 8 8 inverse_checked_40_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 40 k).check) 16 8 inverse_checked_40_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 40 k).check) 24 8 inverse_checked_40_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 40 k).check) 32 8 inverse_checked_40_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 40 k).check) 40 8 inverse_checked_40_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 40 k).check) 48 8 inverse_checked_40_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 40 k).check) 56 8 inverse_checked_40_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 40 k).check) 64 4 inverse_checked_40_8 j (by omega) (by omega)
+theorem shift_row_41 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 41 j) (shiftANumerator 41 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 41 k) (shiftANumerator 41 k)) 0 68 shift_checked_41_0 j (by omega) (by omega)
+theorem lift_row_41 (j : Fin 68) : (liftEquation 41 j).check=true := allBelow_spec _ _ lifts_checked_41 j j.isLt
+theorem inverse_row_41 (j : Fin 68) : (inverseEquation 41 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 41 k).check) 0 8 inverse_checked_41_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 41 k).check) 8 8 inverse_checked_41_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 41 k).check) 16 8 inverse_checked_41_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 41 k).check) 24 8 inverse_checked_41_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 41 k).check) 32 8 inverse_checked_41_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 41 k).check) 40 8 inverse_checked_41_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 41 k).check) 48 8 inverse_checked_41_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 41 k).check) 56 8 inverse_checked_41_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 41 k).check) 64 4 inverse_checked_41_8 j (by omega) (by omega)
+theorem shift_row_42 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 42 j) (shiftANumerator 42 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 42 k) (shiftANumerator 42 k)) 0 68 shift_checked_42_0 j (by omega) (by omega)
+theorem lift_row_42 (j : Fin 68) : (liftEquation 42 j).check=true := allBelow_spec _ _ lifts_checked_42 j j.isLt
+theorem inverse_row_42 (j : Fin 68) : (inverseEquation 42 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 42 k).check) 0 8 inverse_checked_42_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 42 k).check) 8 8 inverse_checked_42_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 42 k).check) 16 8 inverse_checked_42_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 42 k).check) 24 8 inverse_checked_42_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 42 k).check) 32 8 inverse_checked_42_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 42 k).check) 40 8 inverse_checked_42_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 42 k).check) 48 8 inverse_checked_42_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 42 k).check) 56 8 inverse_checked_42_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 42 k).check) 64 4 inverse_checked_42_8 j (by omega) (by omega)
+theorem shift_row_43 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 43 j) (shiftANumerator 43 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 43 k) (shiftANumerator 43 k)) 0 68 shift_checked_43_0 j (by omega) (by omega)
+theorem lift_row_43 (j : Fin 68) : (liftEquation 43 j).check=true := allBelow_spec _ _ lifts_checked_43 j j.isLt
+theorem inverse_row_43 (j : Fin 68) : (inverseEquation 43 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 43 k).check) 0 8 inverse_checked_43_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 43 k).check) 8 8 inverse_checked_43_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 43 k).check) 16 8 inverse_checked_43_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 43 k).check) 24 8 inverse_checked_43_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 43 k).check) 32 8 inverse_checked_43_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 43 k).check) 40 8 inverse_checked_43_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 43 k).check) 48 8 inverse_checked_43_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 43 k).check) 56 8 inverse_checked_43_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 43 k).check) 64 4 inverse_checked_43_8 j (by omega) (by omega)
+theorem shift_row_44 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 44 j) (shiftANumerator 44 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 44 k) (shiftANumerator 44 k)) 0 68 shift_checked_44_0 j (by omega) (by omega)
+theorem lift_row_44 (j : Fin 68) : (liftEquation 44 j).check=true := allBelow_spec _ _ lifts_checked_44 j j.isLt
+theorem inverse_row_44 (j : Fin 68) : (inverseEquation 44 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 44 k).check) 0 8 inverse_checked_44_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 44 k).check) 8 8 inverse_checked_44_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 44 k).check) 16 8 inverse_checked_44_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 44 k).check) 24 8 inverse_checked_44_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 44 k).check) 32 8 inverse_checked_44_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 44 k).check) 40 8 inverse_checked_44_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 44 k).check) 48 8 inverse_checked_44_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 44 k).check) 56 8 inverse_checked_44_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 44 k).check) 64 4 inverse_checked_44_8 j (by omega) (by omega)
+theorem shift_row_45 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 45 j) (shiftANumerator 45 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 45 k) (shiftANumerator 45 k)) 0 68 shift_checked_45_0 j (by omega) (by omega)
+theorem lift_row_45 (j : Fin 68) : (liftEquation 45 j).check=true := allBelow_spec _ _ lifts_checked_45 j j.isLt
+theorem inverse_row_45 (j : Fin 68) : (inverseEquation 45 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 45 k).check) 0 8 inverse_checked_45_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 45 k).check) 8 8 inverse_checked_45_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 45 k).check) 16 8 inverse_checked_45_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 45 k).check) 24 8 inverse_checked_45_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 45 k).check) 32 8 inverse_checked_45_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 45 k).check) 40 8 inverse_checked_45_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 45 k).check) 48 8 inverse_checked_45_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 45 k).check) 56 8 inverse_checked_45_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 45 k).check) 64 4 inverse_checked_45_8 j (by omega) (by omega)
+theorem shift_row_46 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 46 j) (shiftANumerator 46 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<53
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 46 k) (shiftANumerator 46 k)) 0 53 shift_checked_46_0 j (by omega) h0
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 46 k) (shiftANumerator 46 k)) 53 15 shift_checked_46_1 j (by omega) (by omega)
+theorem lift_row_46 (j : Fin 68) : (liftEquation 46 j).check=true := allBelow_spec _ _ lifts_checked_46 j j.isLt
+theorem inverse_row_46 (j : Fin 68) : (inverseEquation 46 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 46 k).check) 0 8 inverse_checked_46_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 46 k).check) 8 8 inverse_checked_46_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 46 k).check) 16 8 inverse_checked_46_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 46 k).check) 24 8 inverse_checked_46_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 46 k).check) 32 8 inverse_checked_46_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 46 k).check) 40 8 inverse_checked_46_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 46 k).check) 48 8 inverse_checked_46_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 46 k).check) 56 8 inverse_checked_46_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 46 k).check) 64 4 inverse_checked_46_8 j (by omega) (by omega)
+theorem shift_row_47 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 47 j) (shiftANumerator 47 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<66
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 47 k) (shiftANumerator 47 k)) 0 66 shift_checked_47_0 j (by omega) h0
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 47 k) (shiftANumerator 47 k)) 66 2 shift_checked_47_1 j (by omega) (by omega)
+theorem lift_row_47 (j : Fin 68) : (liftEquation 47 j).check=true := allBelow_spec _ _ lifts_checked_47 j j.isLt
+theorem inverse_row_47 (j : Fin 68) : (inverseEquation 47 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 47 k).check) 0 8 inverse_checked_47_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 47 k).check) 8 8 inverse_checked_47_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 47 k).check) 16 8 inverse_checked_47_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 47 k).check) 24 8 inverse_checked_47_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 47 k).check) 32 8 inverse_checked_47_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 47 k).check) 40 8 inverse_checked_47_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 47 k).check) 48 8 inverse_checked_47_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 47 k).check) 56 8 inverse_checked_47_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 47 k).check) 64 4 inverse_checked_47_8 j (by omega) (by omega)
+end ThomsonNegative.Certificate.Correction.Inverse
+
+end
+
+-- ===================== ThomsonNegative.Certificate.Correction.Inverse.Aggregate06 =====================
+section
+
+
+namespace ThomsonNegative.Certificate.Correction.Inverse
+open ThomsonNegative.Structure.Exact
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+theorem shift_row_48 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 48 j) (shiftANumerator 48 j)=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<65
+  · exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 48 k) (shiftANumerator 48 k)) 0 65 shift_checked_48_0 j (by omega) h0
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 48 k) (shiftANumerator 48 k)) 65 3 shift_checked_48_1 j (by omega) (by omega)
+theorem lift_row_48 (j : Fin 68) : (liftEquation 48 j).check=true := allBelow_spec _ _ lifts_checked_48 j j.isLt
+theorem inverse_row_48 (j : Fin 68) : (inverseEquation 48 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 48 k).check) 0 8 inverse_checked_48_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 48 k).check) 8 8 inverse_checked_48_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 48 k).check) 16 8 inverse_checked_48_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 48 k).check) 24 8 inverse_checked_48_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 48 k).check) 32 8 inverse_checked_48_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 48 k).check) 40 8 inverse_checked_48_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 48 k).check) 48 8 inverse_checked_48_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 48 k).check) 56 8 inverse_checked_48_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 48 k).check) 64 4 inverse_checked_48_8 j (by omega) (by omega)
+theorem shift_row_49 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 49 j) (shiftANumerator 49 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 49 k) (shiftANumerator 49 k)) 0 68 shift_checked_49_0 j (by omega) (by omega)
+theorem lift_row_49 (j : Fin 68) : (liftEquation 49 j).check=true := allBelow_spec _ _ lifts_checked_49 j j.isLt
+theorem inverse_row_49 (j : Fin 68) : (inverseEquation 49 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 49 k).check) 0 8 inverse_checked_49_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 49 k).check) 8 8 inverse_checked_49_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 49 k).check) 16 8 inverse_checked_49_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 49 k).check) 24 8 inverse_checked_49_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 49 k).check) 32 8 inverse_checked_49_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 49 k).check) 40 8 inverse_checked_49_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 49 k).check) 48 8 inverse_checked_49_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 49 k).check) 56 8 inverse_checked_49_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 49 k).check) 64 4 inverse_checked_49_8 j (by omega) (by omega)
+theorem shift_row_50 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 50 j) (shiftANumerator 50 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 50 k) (shiftANumerator 50 k)) 0 68 shift_checked_50_0 j (by omega) (by omega)
+theorem lift_row_50 (j : Fin 68) : (liftEquation 50 j).check=true := allBelow_spec _ _ lifts_checked_50 j j.isLt
+theorem inverse_row_50 (j : Fin 68) : (inverseEquation 50 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 50 k).check) 0 8 inverse_checked_50_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 50 k).check) 8 8 inverse_checked_50_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 50 k).check) 16 8 inverse_checked_50_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 50 k).check) 24 8 inverse_checked_50_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 50 k).check) 32 8 inverse_checked_50_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 50 k).check) 40 8 inverse_checked_50_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 50 k).check) 48 8 inverse_checked_50_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 50 k).check) 56 8 inverse_checked_50_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 50 k).check) 64 4 inverse_checked_50_8 j (by omega) (by omega)
+theorem shift_row_51 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 51 j) (shiftANumerator 51 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 51 k) (shiftANumerator 51 k)) 0 68 shift_checked_51_0 j (by omega) (by omega)
+theorem lift_row_51 (j : Fin 68) : (liftEquation 51 j).check=true := allBelow_spec _ _ lifts_checked_51 j j.isLt
+theorem inverse_row_51 (j : Fin 68) : (inverseEquation 51 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 51 k).check) 0 8 inverse_checked_51_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 51 k).check) 8 8 inverse_checked_51_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 51 k).check) 16 8 inverse_checked_51_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 51 k).check) 24 8 inverse_checked_51_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 51 k).check) 32 8 inverse_checked_51_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 51 k).check) 40 8 inverse_checked_51_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 51 k).check) 48 8 inverse_checked_51_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 51 k).check) 56 8 inverse_checked_51_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 51 k).check) 64 4 inverse_checked_51_8 j (by omega) (by omega)
+theorem shift_row_52 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 52 j) (shiftANumerator 52 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 52 k) (shiftANumerator 52 k)) 0 68 shift_checked_52_0 j (by omega) (by omega)
+theorem lift_row_52 (j : Fin 68) : (liftEquation 52 j).check=true := allBelow_spec _ _ lifts_checked_52 j j.isLt
+theorem inverse_row_52 (j : Fin 68) : (inverseEquation 52 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 52 k).check) 0 8 inverse_checked_52_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 52 k).check) 8 8 inverse_checked_52_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 52 k).check) 16 8 inverse_checked_52_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 52 k).check) 24 8 inverse_checked_52_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 52 k).check) 32 8 inverse_checked_52_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 52 k).check) 40 8 inverse_checked_52_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 52 k).check) 48 8 inverse_checked_52_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 52 k).check) 56 8 inverse_checked_52_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 52 k).check) 64 4 inverse_checked_52_8 j (by omega) (by omega)
+theorem shift_row_53 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 53 j) (shiftANumerator 53 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 53 k) (shiftANumerator 53 k)) 0 68 shift_checked_53_0 j (by omega) (by omega)
+theorem lift_row_53 (j : Fin 68) : (liftEquation 53 j).check=true := allBelow_spec _ _ lifts_checked_53 j j.isLt
+theorem inverse_row_53 (j : Fin 68) : (inverseEquation 53 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 53 k).check) 0 8 inverse_checked_53_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 53 k).check) 8 8 inverse_checked_53_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 53 k).check) 16 8 inverse_checked_53_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 53 k).check) 24 8 inverse_checked_53_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 53 k).check) 32 8 inverse_checked_53_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 53 k).check) 40 8 inverse_checked_53_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 53 k).check) 48 8 inverse_checked_53_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 53 k).check) 56 8 inverse_checked_53_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 53 k).check) 64 4 inverse_checked_53_8 j (by omega) (by omega)
+theorem shift_row_54 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 54 j) (shiftANumerator 54 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 54 k) (shiftANumerator 54 k)) 0 68 shift_checked_54_0 j (by omega) (by omega)
+theorem lift_row_54 (j : Fin 68) : (liftEquation 54 j).check=true := allBelow_spec _ _ lifts_checked_54 j j.isLt
+theorem inverse_row_54 (j : Fin 68) : (inverseEquation 54 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 54 k).check) 0 8 inverse_checked_54_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 54 k).check) 8 8 inverse_checked_54_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 54 k).check) 16 8 inverse_checked_54_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 54 k).check) 24 8 inverse_checked_54_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 54 k).check) 32 8 inverse_checked_54_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 54 k).check) 40 8 inverse_checked_54_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 54 k).check) 48 8 inverse_checked_54_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 54 k).check) 56 8 inverse_checked_54_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 54 k).check) 64 4 inverse_checked_54_8 j (by omega) (by omega)
+theorem shift_row_55 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 55 j) (shiftANumerator 55 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 55 k) (shiftANumerator 55 k)) 0 68 shift_checked_55_0 j (by omega) (by omega)
+theorem lift_row_55 (j : Fin 68) : (liftEquation 55 j).check=true := allBelow_spec _ _ lifts_checked_55 j j.isLt
+theorem inverse_row_55 (j : Fin 68) : (inverseEquation 55 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 55 k).check) 0 8 inverse_checked_55_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 55 k).check) 8 8 inverse_checked_55_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 55 k).check) 16 8 inverse_checked_55_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 55 k).check) 24 8 inverse_checked_55_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 55 k).check) 32 8 inverse_checked_55_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 55 k).check) 40 8 inverse_checked_55_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 55 k).check) 48 8 inverse_checked_55_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 55 k).check) 56 8 inverse_checked_55_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 55 k).check) 64 4 inverse_checked_55_8 j (by omega) (by omega)
+end ThomsonNegative.Certificate.Correction.Inverse
+
+end
+
+-- ===================== ThomsonNegative.Certificate.Correction.Inverse.Aggregate07 =====================
+section
+
+
+namespace ThomsonNegative.Certificate.Correction.Inverse
+open ThomsonNegative.Structure.Exact
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+theorem shift_row_56 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 56 j) (shiftANumerator 56 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 56 k) (shiftANumerator 56 k)) 0 68 shift_checked_56_0 j (by omega) (by omega)
+theorem lift_row_56 (j : Fin 68) : (liftEquation 56 j).check=true := allBelow_spec _ _ lifts_checked_56 j j.isLt
+theorem inverse_row_56 (j : Fin 68) : (inverseEquation 56 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 56 k).check) 0 8 inverse_checked_56_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 56 k).check) 8 8 inverse_checked_56_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 56 k).check) 16 8 inverse_checked_56_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 56 k).check) 24 8 inverse_checked_56_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 56 k).check) 32 8 inverse_checked_56_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 56 k).check) 40 8 inverse_checked_56_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 56 k).check) 48 8 inverse_checked_56_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 56 k).check) 56 8 inverse_checked_56_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 56 k).check) 64 4 inverse_checked_56_8 j (by omega) (by omega)
+theorem shift_row_57 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 57 j) (shiftANumerator 57 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 57 k) (shiftANumerator 57 k)) 0 68 shift_checked_57_0 j (by omega) (by omega)
+theorem lift_row_57 (j : Fin 68) : (liftEquation 57 j).check=true := allBelow_spec _ _ lifts_checked_57 j j.isLt
+theorem inverse_row_57 (j : Fin 68) : (inverseEquation 57 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 57 k).check) 0 8 inverse_checked_57_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 57 k).check) 8 8 inverse_checked_57_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 57 k).check) 16 8 inverse_checked_57_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 57 k).check) 24 8 inverse_checked_57_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 57 k).check) 32 8 inverse_checked_57_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 57 k).check) 40 8 inverse_checked_57_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 57 k).check) 48 8 inverse_checked_57_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 57 k).check) 56 8 inverse_checked_57_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 57 k).check) 64 4 inverse_checked_57_8 j (by omega) (by omega)
+theorem shift_row_58 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 58 j) (shiftANumerator 58 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 58 k) (shiftANumerator 58 k)) 0 68 shift_checked_58_0 j (by omega) (by omega)
+theorem lift_row_58 (j : Fin 68) : (liftEquation 58 j).check=true := allBelow_spec _ _ lifts_checked_58 j j.isLt
+theorem inverse_row_58 (j : Fin 68) : (inverseEquation 58 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 58 k).check) 0 8 inverse_checked_58_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 58 k).check) 8 8 inverse_checked_58_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 58 k).check) 16 8 inverse_checked_58_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 58 k).check) 24 8 inverse_checked_58_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 58 k).check) 32 8 inverse_checked_58_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 58 k).check) 40 8 inverse_checked_58_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 58 k).check) 48 8 inverse_checked_58_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 58 k).check) 56 8 inverse_checked_58_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 58 k).check) 64 4 inverse_checked_58_8 j (by omega) (by omega)
+theorem shift_row_59 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 59 j) (shiftANumerator 59 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 59 k) (shiftANumerator 59 k)) 0 68 shift_checked_59_0 j (by omega) (by omega)
+theorem lift_row_59 (j : Fin 68) : (liftEquation 59 j).check=true := allBelow_spec _ _ lifts_checked_59 j j.isLt
+theorem inverse_row_59 (j : Fin 68) : (inverseEquation 59 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 59 k).check) 0 8 inverse_checked_59_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 59 k).check) 8 8 inverse_checked_59_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 59 k).check) 16 8 inverse_checked_59_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 59 k).check) 24 8 inverse_checked_59_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 59 k).check) 32 8 inverse_checked_59_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 59 k).check) 40 8 inverse_checked_59_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 59 k).check) 48 8 inverse_checked_59_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 59 k).check) 56 8 inverse_checked_59_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 59 k).check) 64 4 inverse_checked_59_8 j (by omega) (by omega)
+theorem shift_row_60 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 60 j) (shiftANumerator 60 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 60 k) (shiftANumerator 60 k)) 0 68 shift_checked_60_0 j (by omega) (by omega)
+theorem lift_row_60 (j : Fin 68) : (liftEquation 60 j).check=true := allBelow_spec _ _ lifts_checked_60 j j.isLt
+theorem inverse_row_60 (j : Fin 68) : (inverseEquation 60 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 60 k).check) 0 8 inverse_checked_60_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 60 k).check) 8 8 inverse_checked_60_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 60 k).check) 16 8 inverse_checked_60_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 60 k).check) 24 8 inverse_checked_60_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 60 k).check) 32 8 inverse_checked_60_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 60 k).check) 40 8 inverse_checked_60_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 60 k).check) 48 8 inverse_checked_60_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 60 k).check) 56 8 inverse_checked_60_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 60 k).check) 64 4 inverse_checked_60_8 j (by omega) (by omega)
+theorem shift_row_61 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 61 j) (shiftANumerator 61 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 61 k) (shiftANumerator 61 k)) 0 68 shift_checked_61_0 j (by omega) (by omega)
+theorem lift_row_61 (j : Fin 68) : (liftEquation 61 j).check=true := allBelow_spec _ _ lifts_checked_61 j j.isLt
+theorem inverse_row_61 (j : Fin 68) : (inverseEquation 61 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 61 k).check) 0 8 inverse_checked_61_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 61 k).check) 8 8 inverse_checked_61_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 61 k).check) 16 8 inverse_checked_61_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 61 k).check) 24 8 inverse_checked_61_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 61 k).check) 32 8 inverse_checked_61_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 61 k).check) 40 8 inverse_checked_61_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 61 k).check) 48 8 inverse_checked_61_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 61 k).check) 56 8 inverse_checked_61_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 61 k).check) 64 4 inverse_checked_61_8 j (by omega) (by omega)
+theorem shift_row_62 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 62 j) (shiftANumerator 62 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 62 k) (shiftANumerator 62 k)) 0 68 shift_checked_62_0 j (by omega) (by omega)
+theorem lift_row_62 (j : Fin 68) : (liftEquation 62 j).check=true := allBelow_spec _ _ lifts_checked_62 j j.isLt
+theorem inverse_row_62 (j : Fin 68) : (inverseEquation 62 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 62 k).check) 0 8 inverse_checked_62_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 62 k).check) 8 8 inverse_checked_62_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 62 k).check) 16 8 inverse_checked_62_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 62 k).check) 24 8 inverse_checked_62_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 62 k).check) 32 8 inverse_checked_62_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 62 k).check) 40 8 inverse_checked_62_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 62 k).check) 48 8 inverse_checked_62_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 62 k).check) 56 8 inverse_checked_62_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 62 k).check) 64 4 inverse_checked_62_8 j (by omega) (by omega)
+theorem shift_row_63 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 63 j) (shiftANumerator 63 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 63 k) (shiftANumerator 63 k)) 0 68 shift_checked_63_0 j (by omega) (by omega)
+theorem lift_row_63 (j : Fin 68) : (liftEquation 63 j).check=true := allBelow_spec _ _ lifts_checked_63 j j.isLt
+theorem inverse_row_63 (j : Fin 68) : (inverseEquation 63 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 63 k).check) 0 8 inverse_checked_63_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 63 k).check) 8 8 inverse_checked_63_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 63 k).check) 16 8 inverse_checked_63_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 63 k).check) 24 8 inverse_checked_63_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 63 k).check) 32 8 inverse_checked_63_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 63 k).check) 40 8 inverse_checked_63_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 63 k).check) 48 8 inverse_checked_63_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 63 k).check) 56 8 inverse_checked_63_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 63 k).check) 64 4 inverse_checked_63_8 j (by omega) (by omega)
+end ThomsonNegative.Certificate.Correction.Inverse
+
+end
+
+-- ===================== ThomsonNegative.Certificate.Correction.Inverse.Aggregate08 =====================
+section
+
+
+namespace ThomsonNegative.Certificate.Correction.Inverse
+open ThomsonNegative.Structure.Exact
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+theorem shift_row_64 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 64 j) (shiftANumerator 64 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 64 k) (shiftANumerator 64 k)) 0 68 shift_checked_64_0 j (by omega) (by omega)
+theorem lift_row_64 (j : Fin 68) : (liftEquation 64 j).check=true := allBelow_spec _ _ lifts_checked_64 j j.isLt
+theorem inverse_row_64 (j : Fin 68) : (inverseEquation 64 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 64 k).check) 0 8 inverse_checked_64_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 64 k).check) 8 8 inverse_checked_64_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 64 k).check) 16 8 inverse_checked_64_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 64 k).check) 24 8 inverse_checked_64_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 64 k).check) 32 8 inverse_checked_64_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 64 k).check) 40 8 inverse_checked_64_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 64 k).check) 48 8 inverse_checked_64_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 64 k).check) 56 8 inverse_checked_64_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 64 k).check) 64 4 inverse_checked_64_8 j (by omega) (by omega)
+theorem shift_row_65 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 65 j) (shiftANumerator 65 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 65 k) (shiftANumerator 65 k)) 0 68 shift_checked_65_0 j (by omega) (by omega)
+theorem lift_row_65 (j : Fin 68) : (liftEquation 65 j).check=true := allBelow_spec _ _ lifts_checked_65 j j.isLt
+theorem inverse_row_65 (j : Fin 68) : (inverseEquation 65 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 65 k).check) 0 8 inverse_checked_65_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 65 k).check) 8 8 inverse_checked_65_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 65 k).check) 16 8 inverse_checked_65_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 65 k).check) 24 8 inverse_checked_65_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 65 k).check) 32 8 inverse_checked_65_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 65 k).check) 40 8 inverse_checked_65_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 65 k).check) 48 8 inverse_checked_65_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 65 k).check) 56 8 inverse_checked_65_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 65 k).check) 64 4 inverse_checked_65_8 j (by omega) (by omega)
+theorem shift_row_66 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 66 j) (shiftANumerator 66 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 66 k) (shiftANumerator 66 k)) 0 68 shift_checked_66_0 j (by omega) (by omega)
+theorem lift_row_66 (j : Fin 68) : (liftEquation 66 j).check=true := allBelow_spec _ _ lifts_checked_66 j j.isLt
+theorem inverse_row_66 (j : Fin 68) : (inverseEquation 66 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 66 k).check) 0 8 inverse_checked_66_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 66 k).check) 8 8 inverse_checked_66_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 66 k).check) 16 8 inverse_checked_66_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 66 k).check) 24 8 inverse_checked_66_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 66 k).check) 32 8 inverse_checked_66_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 66 k).check) 40 8 inverse_checked_66_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 66 k).check) 48 8 inverse_checked_66_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 66 k).check) 56 8 inverse_checked_66_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 66 k).check) 64 4 inverse_checked_66_8 j (by omega) (by omega)
+theorem shift_row_67 (j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 67 j) (shiftANumerator 67 j)=true := by
+  have hj := j.isLt
+  exact segment_true (fun k => shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator 67 k) (shiftANumerator 67 k)) 0 68 shift_checked_67_0 j (by omega) (by omega)
+theorem lift_row_67 (j : Fin 68) : (liftEquation 67 j).check=true := allBelow_spec _ _ lifts_checked_67 j j.isLt
+theorem inverse_row_67 (j : Fin 68) : (inverseEquation 67 j).check=true := by
+  have hj := j.isLt
+  by_cases h0 : j.val<8
+  · exact segment_true (fun k => (inverseEquation 67 k).check) 0 8 inverse_checked_67_0 j (by omega) h0
+  by_cases h1 : j.val<16
+  · exact segment_true (fun k => (inverseEquation 67 k).check) 8 8 inverse_checked_67_1 j (by omega) h1
+  by_cases h2 : j.val<24
+  · exact segment_true (fun k => (inverseEquation 67 k).check) 16 8 inverse_checked_67_2 j (by omega) h2
+  by_cases h3 : j.val<32
+  · exact segment_true (fun k => (inverseEquation 67 k).check) 24 8 inverse_checked_67_3 j (by omega) h3
+  by_cases h4 : j.val<40
+  · exact segment_true (fun k => (inverseEquation 67 k).check) 32 8 inverse_checked_67_4 j (by omega) h4
+  by_cases h5 : j.val<48
+  · exact segment_true (fun k => (inverseEquation 67 k).check) 40 8 inverse_checked_67_5 j (by omega) h5
+  by_cases h6 : j.val<56
+  · exact segment_true (fun k => (inverseEquation 67 k).check) 48 8 inverse_checked_67_6 j (by omega) h6
+  by_cases h7 : j.val<64
+  · exact segment_true (fun k => (inverseEquation 67 k).check) 56 8 inverse_checked_67_7 j (by omega) h7
+  exact segment_true (fun k => (inverseEquation 67 k).check) 64 4 inverse_checked_67_8 j (by omega) (by omega)
+end ThomsonNegative.Certificate.Correction.Inverse
+
+end
+
+-- ===================== ThomsonNegative.Certificate.Correction.Inverse.All =====================
+section
+
+
+namespace ThomsonNegative.Certificate.Correction.Inverse
+open ThomsonNegative.Structure.Exact
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+theorem denominator_checks (j : Fin 68) : (denominatorEquation j).check=true := allBelow_spec _ _ denominators_checked j j.isLt
+theorem lift_checks (i j : Fin 68) : (liftEquation i j).check=true := by
+  fin_cases i
+  · exact lift_row_0 j
+  · exact lift_row_1 j
+  · exact lift_row_2 j
+  · exact lift_row_3 j
+  · exact lift_row_4 j
+  · exact lift_row_5 j
+  · exact lift_row_6 j
+  · exact lift_row_7 j
+  · exact lift_row_8 j
+  · exact lift_row_9 j
+  · exact lift_row_10 j
+  · exact lift_row_11 j
+  · exact lift_row_12 j
+  · exact lift_row_13 j
+  · exact lift_row_14 j
+  · exact lift_row_15 j
+  · exact lift_row_16 j
+  · exact lift_row_17 j
+  · exact lift_row_18 j
+  · exact lift_row_19 j
+  · exact lift_row_20 j
+  · exact lift_row_21 j
+  · exact lift_row_22 j
+  · exact lift_row_23 j
+  · exact lift_row_24 j
+  · exact lift_row_25 j
+  · exact lift_row_26 j
+  · exact lift_row_27 j
+  · exact lift_row_28 j
+  · exact lift_row_29 j
+  · exact lift_row_30 j
+  · exact lift_row_31 j
+  · exact lift_row_32 j
+  · exact lift_row_33 j
+  · exact lift_row_34 j
+  · exact lift_row_35 j
+  · exact lift_row_36 j
+  · exact lift_row_37 j
+  · exact lift_row_38 j
+  · exact lift_row_39 j
+  · exact lift_row_40 j
+  · exact lift_row_41 j
+  · exact lift_row_42 j
+  · exact lift_row_43 j
+  · exact lift_row_44 j
+  · exact lift_row_45 j
+  · exact lift_row_46 j
+  · exact lift_row_47 j
+  · exact lift_row_48 j
+  · exact lift_row_49 j
+  · exact lift_row_50 j
+  · exact lift_row_51 j
+  · exact lift_row_52 j
+  · exact lift_row_53 j
+  · exact lift_row_54 j
+  · exact lift_row_55 j
+  · exact lift_row_56 j
+  · exact lift_row_57 j
+  · exact lift_row_58 j
+  · exact lift_row_59 j
+  · exact lift_row_60 j
+  · exact lift_row_61 j
+  · exact lift_row_62 j
+  · exact lift_row_63 j
+  · exact lift_row_64 j
+  · exact lift_row_65 j
+  · exact lift_row_66 j
+  · exact lift_row_67 j
+theorem inverse_checks (i j : Fin 68) : (inverseEquation i j).check=true := by
+  fin_cases i
+  · exact inverse_row_0 j
+  · exact inverse_row_1 j
+  · exact inverse_row_2 j
+  · exact inverse_row_3 j
+  · exact inverse_row_4 j
+  · exact inverse_row_5 j
+  · exact inverse_row_6 j
+  · exact inverse_row_7 j
+  · exact inverse_row_8 j
+  · exact inverse_row_9 j
+  · exact inverse_row_10 j
+  · exact inverse_row_11 j
+  · exact inverse_row_12 j
+  · exact inverse_row_13 j
+  · exact inverse_row_14 j
+  · exact inverse_row_15 j
+  · exact inverse_row_16 j
+  · exact inverse_row_17 j
+  · exact inverse_row_18 j
+  · exact inverse_row_19 j
+  · exact inverse_row_20 j
+  · exact inverse_row_21 j
+  · exact inverse_row_22 j
+  · exact inverse_row_23 j
+  · exact inverse_row_24 j
+  · exact inverse_row_25 j
+  · exact inverse_row_26 j
+  · exact inverse_row_27 j
+  · exact inverse_row_28 j
+  · exact inverse_row_29 j
+  · exact inverse_row_30 j
+  · exact inverse_row_31 j
+  · exact inverse_row_32 j
+  · exact inverse_row_33 j
+  · exact inverse_row_34 j
+  · exact inverse_row_35 j
+  · exact inverse_row_36 j
+  · exact inverse_row_37 j
+  · exact inverse_row_38 j
+  · exact inverse_row_39 j
+  · exact inverse_row_40 j
+  · exact inverse_row_41 j
+  · exact inverse_row_42 j
+  · exact inverse_row_43 j
+  · exact inverse_row_44 j
+  · exact inverse_row_45 j
+  · exact inverse_row_46 j
+  · exact inverse_row_47 j
+  · exact inverse_row_48 j
+  · exact inverse_row_49 j
+  · exact inverse_row_50 j
+  · exact inverse_row_51 j
+  · exact inverse_row_52 j
+  · exact inverse_row_53 j
+  · exact inverse_row_54 j
+  · exact inverse_row_55 j
+  · exact inverse_row_56 j
+  · exact inverse_row_57 j
+  · exact inverse_row_58 j
+  · exact inverse_row_59 j
+  · exact inverse_row_60 j
+  · exact inverse_row_61 j
+  · exact inverse_row_62 j
+  · exact inverse_row_63 j
+  · exact inverse_row_64 j
+  · exact inverse_row_65 j
+  · exact inverse_row_66 j
+  · exact inverse_row_67 j
+theorem shift_numerator_checks (i j : Fin 68) : shiftCheck shiftDegree (Structure.Factored.HighData.A.numerator i j) (shiftANumerator i j)=true := by
+  fin_cases i
+  · exact shift_row_0 j
+  · exact shift_row_1 j
+  · exact shift_row_2 j
+  · exact shift_row_3 j
+  · exact shift_row_4 j
+  · exact shift_row_5 j
+  · exact shift_row_6 j
+  · exact shift_row_7 j
+  · exact shift_row_8 j
+  · exact shift_row_9 j
+  · exact shift_row_10 j
+  · exact shift_row_11 j
+  · exact shift_row_12 j
+  · exact shift_row_13 j
+  · exact shift_row_14 j
+  · exact shift_row_15 j
+  · exact shift_row_16 j
+  · exact shift_row_17 j
+  · exact shift_row_18 j
+  · exact shift_row_19 j
+  · exact shift_row_20 j
+  · exact shift_row_21 j
+  · exact shift_row_22 j
+  · exact shift_row_23 j
+  · exact shift_row_24 j
+  · exact shift_row_25 j
+  · exact shift_row_26 j
+  · exact shift_row_27 j
+  · exact shift_row_28 j
+  · exact shift_row_29 j
+  · exact shift_row_30 j
+  · exact shift_row_31 j
+  · exact shift_row_32 j
+  · exact shift_row_33 j
+  · exact shift_row_34 j
+  · exact shift_row_35 j
+  · exact shift_row_36 j
+  · exact shift_row_37 j
+  · exact shift_row_38 j
+  · exact shift_row_39 j
+  · exact shift_row_40 j
+  · exact shift_row_41 j
+  · exact shift_row_42 j
+  · exact shift_row_43 j
+  · exact shift_row_44 j
+  · exact shift_row_45 j
+  · exact shift_row_46 j
+  · exact shift_row_47 j
+  · exact shift_row_48 j
+  · exact shift_row_49 j
+  · exact shift_row_50 j
+  · exact shift_row_51 j
+  · exact shift_row_52 j
+  · exact shift_row_53 j
+  · exact shift_row_54 j
+  · exact shift_row_55 j
+  · exact shift_row_56 j
+  · exact shift_row_57 j
+  · exact shift_row_58 j
+  · exact shift_row_59 j
+  · exact shift_row_60 j
+  · exact shift_row_61 j
+  · exact shift_row_62 j
+  · exact shift_row_63 j
+  · exact shift_row_64 j
+  · exact shift_row_65 j
+  · exact shift_row_66 j
+  · exact shift_row_67 j
+#print axioms inverse_checks
+#print axioms shift_numerator_checks
+end ThomsonNegative.Certificate.Correction.Inverse
+
+end

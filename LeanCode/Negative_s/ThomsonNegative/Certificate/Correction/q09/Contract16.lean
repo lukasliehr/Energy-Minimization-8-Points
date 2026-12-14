@@ -1,2 +1,0 @@
-import ThomsonNegative.Certificate.Correction.q09.Contract16_0
-import ThomsonNegative.Certificate.Correction.q09.Contract16_1

@@ -1,0 +1,2418 @@
+import ThomsonNegative.Structure.Concrete.HighBlock0
+import ThomsonNegative.Structure.Concrete.HighBlock1
+import ThomsonNegative.Structure.Concrete.HighBlock2
+import ThomsonNegative.Structure.Concrete.HighBlock3
+import ThomsonNegative.Structure.Concrete.HighBlock4
+import ThomsonNegative.Structure.Concrete.HighBlock5
+import ThomsonNegative.Structure.Concrete.HighBlock6
+import ThomsonNegative.Structure.Concrete.HighBlock7
+import ThomsonNegative.Certificate.Bridges.All1
+import ThomsonNegative.Structure.Packed.All
+import ThomsonNegative.Structure.Concrete.SymmetryBlock0
+import ThomsonNegative.Structure.Concrete.SymmetryBlock1
+import ThomsonNegative.Structure.Concrete.SymmetryBlock2
+import ThomsonNegative.Structure.Concrete.SymmetryBlock3
+import ThomsonNegative.Structure.Concrete.SymmetryBlock4
+import ThomsonNegative.Structure.Concrete.SymmetryBlock5
+import ThomsonNegative.Structure.Concrete.SymmetryBlock6
+import ThomsonNegative.Structure.Concrete.SymmetryBlock7
+import ThomsonNegative.Structure.Factored.HighData
+import ThomsonNegative.Certificate.Correction.SourceLayout
+import ThomsonNegative.Structure.Concrete.BasisBlock0Row00
+import ThomsonNegative.Structure.Concrete.BasisBlock0Row01
+import ThomsonNegative.Structure.Concrete.BasisBlock0Row02
+import ThomsonNegative.Structure.Concrete.BasisBlock0Row03
+import ThomsonNegative.Structure.Concrete.BasisBlock0Row04
+import ThomsonNegative.Structure.Concrete.BasisBlock0Row05
+import ThomsonNegative.Structure.Concrete.BasisBlock0Row06
+import ThomsonNegative.Structure.Concrete.BasisBlock1Row00
+import ThomsonNegative.Structure.Concrete.BasisBlock1Row01
+import ThomsonNegative.Structure.Concrete.BasisBlock1Row02
+import ThomsonNegative.Structure.Concrete.BasisBlock1Row03
+import ThomsonNegative.Structure.Concrete.BasisBlock1Row04
+import ThomsonNegative.Structure.Concrete.BasisBlock1Row05
+import ThomsonNegative.Structure.Concrete.BasisBlock2Row00
+import ThomsonNegative.Structure.Concrete.BasisBlock2Row01
+import ThomsonNegative.Structure.Concrete.BasisBlock2Row02
+import ThomsonNegative.Structure.Concrete.BasisBlock2Row03
+import ThomsonNegative.Structure.Concrete.BasisBlock2Row04
+import ThomsonNegative.Structure.Concrete.BasisBlock3Row00
+import ThomsonNegative.Structure.Concrete.BasisBlock3Row01
+import ThomsonNegative.Structure.Concrete.BasisBlock3Row02
+import ThomsonNegative.Structure.Concrete.BasisBlock3Row03
+import ThomsonNegative.Structure.Concrete.BasisBlock4Row00
+import ThomsonNegative.Structure.Concrete.BasisBlock4Row01
+import ThomsonNegative.Structure.Concrete.BasisBlock4Row02
+import ThomsonNegative.Structure.Concrete.BasisBlock5Row00
+import ThomsonNegative.Structure.Concrete.BasisBlock5Row01
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row00
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row01
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row02
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row03
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row04
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row05
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row06
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row07
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row08
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row09
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row10
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row11
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row12
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row13
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row14
+import ThomsonNegative.Structure.Concrete.BasisBlock6Row15
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row00
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row01
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row02
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row03
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row04
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row05
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row06
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row07
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row08
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row09
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row10
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row11
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row12
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row13
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row14
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row15
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row16
+import ThomsonNegative.Structure.Concrete.BasisBlock7Row17
+import ThomsonNegative.Structure.Concrete.BasisDen.Regular
+import ThomsonNegative.Structure.Concrete.MapCol00Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol00Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol00Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol00Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol00Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol00Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol00Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol00Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol00Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol01Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol01Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol01Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol01Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol01Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol01Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol01Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol01Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol01Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol02Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol02Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol02Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol02Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol02Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol02Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol02Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol02Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol02Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol03Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol03Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol03Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol03Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol03Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol03Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol03Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol03Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol03Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol04Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol04Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol04Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol04Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol04Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol04Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol04Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol04Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol04Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol05Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol05Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol05Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol05Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol05Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol05Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol05Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol05Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol05Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol06Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol06Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol06Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol06Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol06Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol06Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol06Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol06Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol06Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol07Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol07Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol07Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol07Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol07Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol07Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol07Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol07Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol07Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol08Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol08Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol08Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol08Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol08Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol08Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol08Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol08Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol08Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol09Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol09Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol09Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol09Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol09Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol09Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol09Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol09Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol09Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol10Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol10Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol10Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol10Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol10Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol10Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol10Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol10Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol10Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol11Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol11Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol11Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol11Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol11Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol11Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol11Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol11Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol11Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol12Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol12Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol12Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol12Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol12Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol12Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol12Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol12Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol12Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol13Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol13Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol13Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol13Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol13Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol13Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol13Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol13Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol13Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol14Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol14Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol14Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol14Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol14Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol14Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol14Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol14Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol14Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol15Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol15Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol15Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol15Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol15Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol15Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol15Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol15Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol15Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol16Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol16Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol16Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol16Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol16Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol16Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol16Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol16Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol16Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol17Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol17Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol17Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol17Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol17Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol17Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol17Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol17Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol17Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol18Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol18Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol18Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol18Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol18Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol18Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol18Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol18Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol18Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol19Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol19Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol19Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol19Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol19Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol19Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol19Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol19Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol19Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol20Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol20Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol20Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol20Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol20Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol20Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol20Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol20Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol20Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol21Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol21Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol21Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol21Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol21Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol21Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol21Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol21Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol21Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol22Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol22Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol22Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol22Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol22Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol22Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol22Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol22Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol22Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol23Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol23Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol23Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol23Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol23Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol23Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol23Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol23Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol23Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol24Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol24Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol24Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol24Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol24Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol24Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol24Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol24Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol24Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol25Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol25Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol25Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol25Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol25Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol25Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol25Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol25Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol25Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol26Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol26Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol26Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol26Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol26Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol26Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol26Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol26Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol26Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol27Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol27Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol27Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol27Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol27Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol27Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol27Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol27Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol27Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol28Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol28Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol28Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol28Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol28Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol28Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol28Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol28Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol28Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol29Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol29Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol29Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol29Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol29Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol29Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol29Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol29Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol29Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol30Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol30Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol30Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol30Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol30Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol30Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol30Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol30Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol30Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol31Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol31Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol31Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol31Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol31Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol31Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol31Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol31Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol31Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol32Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol32Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol32Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol32Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol32Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol32Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol32Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol32Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol32Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol33Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol33Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol33Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol33Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol33Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol33Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol33Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol33Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol33Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol34Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol34Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol34Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol34Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol34Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol34Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol34Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol34Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol34Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol35Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol35Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol35Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol35Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol35Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol35Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol35Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol35Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol35Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol36Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol36Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol36Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol36Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol36Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol36Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol36Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol36Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol36Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol37Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol37Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol37Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol37Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol37Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol37Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol37Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol37Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol37Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol38Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol38Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol38Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol38Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol38Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol38Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol38Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol38Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol38Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol39Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol39Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol39Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol39Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol39Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol39Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol39Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol39Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol39Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol40Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol40Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol40Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol40Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol40Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol40Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol40Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol40Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol40Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol41Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol41Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol41Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol41Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol41Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol41Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol41Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol41Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol41Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol42Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol42Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol42Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol42Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol42Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol42Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol42Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol42Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol42Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol43Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol43Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol43Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol43Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol43Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol43Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol43Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol43Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol43Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol44Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol44Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol44Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol44Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol44Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol44Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol44Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol44Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol44Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol45Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol45Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol45Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol45Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol45Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol45Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol45Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol45Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol45Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol46Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol46Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol46Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol46Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol46Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol46Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol46Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol46Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol46Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol47Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol47Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol47Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol47Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol47Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol47Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol47Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol47Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol47Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol48Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol48Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol48Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol48Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol48Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol48Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol48Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol48Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol48Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol49Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol49Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol49Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol49Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol49Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol49Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol49Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol49Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol49Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol50Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol50Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol50Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol50Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol50Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol50Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol50Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol50Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol50Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol51Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol51Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol51Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol51Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol51Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol51Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol51Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol51Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol51Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol52Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol52Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol52Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol52Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol52Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol52Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol52Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol52Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol52Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol53Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol53Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol53Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol53Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol53Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol53Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol53Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol53Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol53Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol54Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol54Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol54Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol54Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol54Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol54Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol54Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol54Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol54Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol55Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol55Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol55Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol55Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol55Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol55Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol55Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol55Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol55Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol56Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol56Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol56Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol56Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol56Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol56Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol56Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol56Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol56Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol57Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol57Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol57Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol57Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol57Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol57Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol57Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol57Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol57Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol58Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol58Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol58Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol58Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol58Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol58Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol58Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol58Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol58Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol59Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol59Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol59Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol59Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol59Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol59Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol59Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol59Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol59Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol60Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol60Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol60Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol60Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol60Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol60Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol60Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol60Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol60Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol61Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol61Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol61Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol61Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol61Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol61Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol61Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol61Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol61Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol62Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol62Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol62Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol62Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol62Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol62Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol62Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol62Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol62Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol63Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol63Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol63Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol63Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol63Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol63Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol63Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol63Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol63Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol64Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol64Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol64Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol64Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol64Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol64Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol64Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol64Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol64Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol65Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol65Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol65Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol65Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol65Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol65Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol65Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol65Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol65Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol66Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol66Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol66Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol66Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol66Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol66Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol66Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol66Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol66Chunk8
+import ThomsonNegative.Structure.Concrete.MapCol67Chunk0
+import ThomsonNegative.Structure.Concrete.MapCol67Chunk1
+import ThomsonNegative.Structure.Concrete.MapCol67Chunk2
+import ThomsonNegative.Structure.Concrete.MapCol67Chunk3
+import ThomsonNegative.Structure.Concrete.MapCol67Chunk4
+import ThomsonNegative.Structure.Concrete.MapCol67Chunk5
+import ThomsonNegative.Structure.Concrete.MapCol67Chunk6
+import ThomsonNegative.Structure.Concrete.MapCol67Chunk7
+import ThomsonNegative.Structure.Concrete.MapCol67Chunk8
+import ThomsonNegative.Structure.Concrete.MapSquare
+import ThomsonNegative.Structure.Factored.All
+import ThomsonNegative.Structure.Concrete.NullSource0Row00
+import ThomsonNegative.Structure.Concrete.NullSource0Row01
+import ThomsonNegative.Structure.Concrete.NullSource0Row02
+import ThomsonNegative.Structure.Concrete.NullSource0Row03
+import ThomsonNegative.Structure.Concrete.NullSource0Row04
+import ThomsonNegative.Structure.Concrete.NullSource0Row05
+import ThomsonNegative.Structure.Concrete.NullSource0Row06
+import ThomsonNegative.Structure.Concrete.NullBlock0Col00
+import ThomsonNegative.Structure.Concrete.NullBlock0Col01
+import ThomsonNegative.Structure.Concrete.NullBlock0Col02
+import ThomsonNegative.Structure.Concrete.NullBlock0Col03
+import ThomsonNegative.Structure.Concrete.NullBlock0Col04
+import ThomsonNegative.Structure.Concrete.NullBlock0Col05
+import ThomsonNegative.Structure.Concrete.NullSource1Row00
+import ThomsonNegative.Structure.Concrete.NullSource1Row01
+import ThomsonNegative.Structure.Concrete.NullSource1Row02
+import ThomsonNegative.Structure.Concrete.NullSource1Row03
+import ThomsonNegative.Structure.Concrete.NullSource1Row04
+import ThomsonNegative.Structure.Concrete.NullSource1Row05
+import ThomsonNegative.Structure.Concrete.NullBlock1Col00
+import ThomsonNegative.Structure.Concrete.NullBlock1Col01
+import ThomsonNegative.Structure.Concrete.NullBlock1Col02
+import ThomsonNegative.Structure.Concrete.NullBlock1Col03
+import ThomsonNegative.Structure.Concrete.NullBlock1Col04
+import ThomsonNegative.Structure.Concrete.NullSource2Row00
+import ThomsonNegative.Structure.Concrete.NullSource2Row01
+import ThomsonNegative.Structure.Concrete.NullSource2Row02
+import ThomsonNegative.Structure.Concrete.NullSource2Row03
+import ThomsonNegative.Structure.Concrete.NullSource2Row04
+import ThomsonNegative.Structure.Concrete.NullBlock2Col00
+import ThomsonNegative.Structure.Concrete.NullBlock2Col01
+import ThomsonNegative.Structure.Concrete.NullBlock2Col02
+import ThomsonNegative.Structure.Concrete.NullBlock2Col03
+import ThomsonNegative.Structure.Concrete.NullSource3Row00
+import ThomsonNegative.Structure.Concrete.NullSource3Row01
+import ThomsonNegative.Structure.Concrete.NullSource3Row02
+import ThomsonNegative.Structure.Concrete.NullSource3Row03
+import ThomsonNegative.Structure.Concrete.NullBlock3Col00
+import ThomsonNegative.Structure.Concrete.NullBlock3Col01
+import ThomsonNegative.Structure.Concrete.NullBlock3Col02
+import ThomsonNegative.Structure.Concrete.NullSource4Row00
+import ThomsonNegative.Structure.Concrete.NullSource4Row01
+import ThomsonNegative.Structure.Concrete.NullSource4Row02
+import ThomsonNegative.Structure.Concrete.NullBlock4Col00
+import ThomsonNegative.Structure.Concrete.NullBlock4Col01
+import ThomsonNegative.Structure.Concrete.NullSource5Row00
+import ThomsonNegative.Structure.Concrete.NullSource5Row01
+import ThomsonNegative.Structure.Concrete.NullBlock5Col00
+import ThomsonNegative.Structure.Concrete.NullSource6Row00
+import ThomsonNegative.Structure.Concrete.NullSource6Row01
+import ThomsonNegative.Structure.Concrete.NullSource6Row02
+import ThomsonNegative.Structure.Concrete.NullSource6Row03
+import ThomsonNegative.Structure.Concrete.NullSource6Row04
+import ThomsonNegative.Structure.Concrete.NullSource6Row05
+import ThomsonNegative.Structure.Concrete.NullSource6Row06
+import ThomsonNegative.Structure.Concrete.NullSource6Row07
+import ThomsonNegative.Structure.Concrete.NullSource6Row08
+import ThomsonNegative.Structure.Concrete.NullSource6Row09
+import ThomsonNegative.Structure.Concrete.NullSource6Row10
+import ThomsonNegative.Structure.Concrete.NullSource6Row11
+import ThomsonNegative.Structure.Concrete.NullSource6Row12
+import ThomsonNegative.Structure.Concrete.NullSource6Row13
+import ThomsonNegative.Structure.Concrete.NullSource6Row14
+import ThomsonNegative.Structure.Concrete.NullSource6Row15
+import ThomsonNegative.Structure.Concrete.NullBlock6Col00
+import ThomsonNegative.Structure.Concrete.NullBlock6Col01
+import ThomsonNegative.Structure.Concrete.NullBlock6Col02
+import ThomsonNegative.Structure.Concrete.NullBlock6Col03
+import ThomsonNegative.Structure.Concrete.NullBlock6Col04
+import ThomsonNegative.Structure.Concrete.NullBlock6Col05
+import ThomsonNegative.Structure.Concrete.NullBlock6Col06
+import ThomsonNegative.Structure.Concrete.NullBlock6Col07
+import ThomsonNegative.Structure.Concrete.NullBlock6Col08
+import ThomsonNegative.Structure.Concrete.NullBlock6Col09
+import ThomsonNegative.Structure.Concrete.NullBlock6Col10
+import ThomsonNegative.Structure.Concrete.NullSource7Row00
+import ThomsonNegative.Structure.Concrete.NullSource7Row01
+import ThomsonNegative.Structure.Concrete.NullSource7Row02
+import ThomsonNegative.Structure.Concrete.NullSource7Row03
+import ThomsonNegative.Structure.Concrete.NullSource7Row04
+import ThomsonNegative.Structure.Concrete.NullSource7Row05
+import ThomsonNegative.Structure.Concrete.NullSource7Row06
+import ThomsonNegative.Structure.Concrete.NullSource7Row07
+import ThomsonNegative.Structure.Concrete.NullSource7Row08
+import ThomsonNegative.Structure.Concrete.NullSource7Row09
+import ThomsonNegative.Structure.Concrete.NullSource7Row10
+import ThomsonNegative.Structure.Concrete.NullSource7Row11
+import ThomsonNegative.Structure.Concrete.NullSource7Row12
+import ThomsonNegative.Structure.Concrete.NullSource7Row13
+import ThomsonNegative.Structure.Concrete.NullSource7Row14
+import ThomsonNegative.Structure.Concrete.NullSource7Row15
+import ThomsonNegative.Structure.Concrete.NullSource7Row16
+import ThomsonNegative.Structure.Concrete.NullSource7Row17
+import ThomsonNegative.Structure.Concrete.NullBlock7Col00
+import ThomsonNegative.Structure.Concrete.NullBlock7Col01
+import ThomsonNegative.Structure.Concrete.NullBlock7Col02
+import ThomsonNegative.Structure.Concrete.NullBlock7Col03
+import ThomsonNegative.Structure.Concrete.NullBlock7Col04
+import ThomsonNegative.Structure.Concrete.NullBlock7Col05
+import ThomsonNegative.Structure.Concrete.NullBlock7Col06
+import ThomsonNegative.Structure.Concrete.NullBlock7Col07
+import ThomsonNegative.Structure.Concrete.NullBlock7Col08
+import ThomsonNegative.Structure.Concrete.NullBlock7Col09
+import ThomsonNegative.Structure.Concrete.NullBlock7Col10
+import ThomsonNegative.Certificate.Bridges.All7
+import ThomsonNegative.Certificate.Bridges.All5
+
+/-! Amalgamation (`tools/pilot/merge.py`) of 6 modules, in this order:
+  ThomsonNegative.Structure.Concrete.HighImage
+  ThomsonNegative.Structure.Concrete.Symmetry
+  ThomsonNegative.Structure.Concrete.RepairLayout
+  ThomsonNegative.Structure.Concrete.BasisSound
+  ThomsonNegative.Structure.Concrete.MapSound
+  ThomsonNegative.Structure.Concrete.NullSound
+-/
+
+-- ===================== ThomsonNegative.Structure.Concrete.HighImage =====================
+section
+
+
+noncomputable section
+open scoped BigOperators
+namespace ThomsonNegative.Structure.Concrete
+open ThomsonNegative.Certificate.Bridges ThomsonNegative.Structure.Exact
+
+local instance highFactorsDecidable (h : Fin 35) (j : Fin 3) :
+    Decidable ((HighKernel.positive h.val j.val : ℚ)-HighKernel.negative h.val j.val=
+      highReconstruction h j) := inferInstance
+
+theorem high_factors : ∀ (h : Fin 35) (j : Fin 3),
+    (HighKernel.positive h.val j.val : ℚ)-HighKernel.negative h.val j.val =
+      highReconstruction h j := by decide +kernel
+
+theorem raw_size_agrees : ∀ b : Block, RawData.size b.val=rawSize b := by decide +kernel
+
+theorem all_high_blocks (b : Block) : HighKernel.blockCheck b.val=true := by
+  fin_cases b
+  · exact HighKernel.block0
+  · exact HighKernel.block1
+  · exact HighKernel.block2
+  · exact HighKernel.block3
+  · exact HighKernel.block4
+  · exact HighKernel.block5
+  · exact HighKernel.block6
+  · exact HighKernel.block7
+
+theorem high_entry_check (b : Block) (h : Fin 35) (r s : Fin (rawSize b)) :
+    HighKernel.entryCheck b.val h.val r.val s.val=true := by
+  have hh := allBelow_spec _ _ (all_high_blocks b) h.val h.isLt
+  have hr : r.val<RawData.size b.val := by rw [raw_size_agrees];exact r.isLt
+  have hs : s.val<RawData.size b.val := by rw [raw_size_agrees];exact s.isLt
+  exact allBelow_spec _ _ (allBelow_spec _ _ hh r.val hr) s.val hs
+
+theorem raw_high_numerator (b : Block) (h : Fin 35) (r s : Fin (rawSize b)) :
+    (RawData.coefficient b.val (highIndex h).val r.val s.val : ℝ)=
+      ∑ j : Fin 3, (highReconstruction h j:ℝ)*
+        (RawData.coefficient b.val (highIndex (highPivot j)).val r.val s.val:ℝ) := by
+  have he := Nat.eq_of_beq_eq_true (high_entry_check b h r s)
+  have heR := congrArg (Nat.cast : ℕ → ℝ) he
+  have factors (j : Fin 3) : (highReconstruction h j:ℝ)=
+      (HighKernel.positive h.val j.val:ℝ)-HighKernel.negative h.val j.val := by
+    have hh := congrArg (Rat.castHom ℝ) (high_factors h j)
+    simpa using hh.symm
+  simp only [HighKernel.positiveTerm,HighKernel.negativeTerm,nat_add,nat_mul,Nat.cast_add,Nat.cast_mul] at heR
+  simp_rw [factors]
+  simp only [Fin.sum_univ_succ,Fin.val_zero,Fin.val_succ,highIndex,highPivot,
+    Matrix.cons_val_zero,Matrix.cons_val_succ,RawData.coefficient,Int.cast_sub,Int.cast_natCast]
+  change (_:ℝ)=_
+  change (_:ℝ)=_ at heR
+  norm_num [HighKernel.pivot] at heR ⊢
+  linear_combination heR
+
+theorem raw_high (b : Block) (r s : Fin (rawSize b)) :
+    HighCompatible (rawCoefficientVector b r s) := by
+  intro h
+  change (RawData.coefficient b.val (highIndex h).val r.val s.val:ℝ)/
+    (RawData.denominator b.val:ℝ)=
+    ∑ j, (highReconstruction h j:ℝ)*
+      ((RawData.coefficient b.val (highIndex (highPivot j)).val r.val s.val:ℝ)/
+        (RawData.denominator b.val:ℝ))
+  rw [raw_high_numerator,Finset.sum_div]
+  apply Finset.sum_congr rfl
+  intro j hj
+  ring
+
+def highDefect : FullSpace →ₗ[ℝ] (Fin 35 → ℝ) where
+  toFun v h := v (highIndex h)-highRebuild (highCoordinates v) h
+  map_add' v w := by
+    funext h
+    simp [highRebuild,highCoordinates,mul_add,Finset.sum_add_distrib]
+    ring
+  map_smul' c v := by
+    funext h
+    simp only [highRebuild,highCoordinates,Pi.smul_apply,smul_eq_mul,RingHom.id_apply]
+    rw [mul_sub,Finset.mul_sum]
+    congr 1
+    apply Finset.sum_congr rfl
+    intro j hj
+    ring
+
+lemma highDefect_zero_iff (v : FullSpace) : highDefect v=0 ↔ HighCompatible v := by
+  constructor
+  · intro hv h
+    exact sub_eq_zero.mp (congrFun hv h)
+  · intro hv
+    funext h
+    exact sub_eq_zero.mpr (hv h)
+
+lemma highDefect_raw (b : Block) (r s : Fin (rawSize b)) :
+    highDefect (rawCoefficientVector b r s)=0 :=
+  (highDefect_zero_iff _).mpr (raw_high b r s)
+
+theorem coefficientMap_high_image (a : ℝ) (W : GramFamily) :
+    HighCompatible (coefficientMap a W) := by
+  apply (highDefect_zero_iff _).mp
+  simp only [coefficientMap,LinearMap.coe_mk,AddHom.coe_mk,mixedCoefficient,
+    map_sum,map_smul,highDefect_raw,smul_zero,Finset.sum_const_zero]
+
+#print axioms coefficientMap_high_image
+end ThomsonNegative.Structure.Concrete
+end
+end
+
+-- ===================== ThomsonNegative.Structure.Concrete.Symmetry =====================
+section
+
+noncomputable section
+open scoped BigOperators
+namespace ThomsonNegative.Structure.Concrete
+open ThomsonNegative.Structure.Exact ThomsonNegative.Certificate.Bridges
+lemma all_symmetry_blocks (b : Block) : SymmetryKernel.blockCheck b.val=true := by
+  fin_cases b
+  · exact SymmetryKernel.block0
+  · exact SymmetryKernel.block1
+  · exact SymmetryKernel.block2
+  · exact SymmetryKernel.block3
+  · exact SymmetryKernel.block4
+  · exact SymmetryKernel.block5
+  · exact SymmetryKernel.block6
+  · exact SymmetryKernel.block7
+
+theorem rawCoefficient_symm (b : Block) (l : Fin 102) (r s : Fin (rawSize b)) :
+    rawCoefficient b l r s=rawCoefficient b l s r := by
+  have hl := allBelow_spec _ _ (all_symmetry_blocks b) l.val l.isLt
+  have hr : r.val<RawData.size b.val := by rw [raw_size_agrees];exact r.isLt
+  have hs : s.val<RawData.size b.val := by rw [raw_size_agrees];exact s.isLt
+  have hh := allBelow_spec _ _ (allBelow_spec _ _ hl r.val hr) s.val hs
+  have hh' : RawData.positiveSlot b.val l.val r.val s.val=RawData.positiveSlot b.val l.val s.val r.val ∧
+      RawData.negativeSlot b.val l.val r.val s.val=RawData.negativeSlot b.val l.val s.val r.val := by
+    have hpair : Nat.beq (RawData.positiveSlot b.val l.val r.val s.val)
+        (RawData.positiveSlot b.val l.val s.val r.val)=true ∧
+        Nat.beq (RawData.negativeSlot b.val l.val r.val s.val)
+        (RawData.negativeSlot b.val l.val s.val r.val)=true := by
+      simpa only [SymmetryKernel.entryCheck,Bool.and_eq_true] using hh
+    exact ⟨Nat.eq_of_beq_eq_true hpair.1,Nat.eq_of_beq_eq_true hpair.2⟩
+  simp only [rawCoefficient,RawData.coefficient,hh'.1,hh'.2]
+
+theorem mixedCoefficient_symm (B : CanonicalBasis) (b : Block) (i j : Fin (blockSize b)) :
+    mixedCoefficient B b i j=mixedCoefficient B b j i := by
+  funext l
+  simp only [mixedCoefficient,Finset.sum_apply,Pi.smul_apply,smul_eq_mul,rawCoefficientVector]
+  rw [Finset.sum_comm]
+  apply Finset.sum_congr rfl
+  intro r hr
+  apply Finset.sum_congr rfl
+  intro s hs
+  rw [rawCoefficient_symm b l s r]
+  ring
+end ThomsonNegative.Structure.Concrete
+end
+end
+
+-- ===================== ThomsonNegative.Structure.Concrete.RepairLayout =====================
+section
+
+
+noncomputable section
+open scoped BigOperators
+namespace ThomsonNegative.Structure.Concrete
+open ThomsonNegative.Certificate.Bridges
+
+def repairBlock : Fin 68 → Block := ![0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7]
+
+def repairRow : Fin 68 → Nat := ![0,0,0,0,0,0,1,1,1,1,1,4,5,0,1,2,2,4,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,2,2,2,2,2,3,3,3,3,3,4,4,6,6,6,6,6,7,7,7,8,8,9,10,0,0,0,1,3,4]
+
+def repairCol : Fin 68 → Nat := ![0,1,2,3,4,5,1,2,3,4,5,5,5,0,2,2,3,4,0,1,2,3,4,5,6,7,8,9,10,1,2,3,4,5,6,7,8,9,2,3,5,6,7,3,6,7,8,9,6,8,6,7,8,9,10,7,9,10,8,10,10,10,0,7,8,8,3,8]
+
+theorem repairRow_lt : ∀ k : Fin 68, repairRow k<blockSize (repairBlock k) := by decide +kernel
+theorem repairCol_lt : ∀ k : Fin 68, repairCol k<blockSize (repairBlock k) := by decide +kernel
+def repairRowFin (k : Fin 68) : Fin (blockSize (repairBlock k)) := ⟨repairRow k,repairRow_lt k⟩
+def repairColFin (k : Fin 68) : Fin (blockSize (repairBlock k)) := ⟨repairCol k,repairCol_lt k⟩
+
+theorem repairCoordinate_agrees : ∀ k : Fin 68,
+    Factored.HighData.repairCoordinate k.val=((repairBlock k).val,repairRow k,repairCol k) := by decide +kernel
+
+
+
+
+
+def gramUnit (b : Block) (i j : Fin (blockSize b)) : GramFamily :=
+  Pi.single b (Matrix.single i j 1)
+
+theorem coefficientMap_gramUnit (a : ℝ) (b : Block) (i j : Fin (blockSize b)) :
+    coefficientMap a (gramUnit b i j)=mixedCoefficient (sourceBasis.eval a) b i j := by
+  classical
+  change (∑ b', ∑ r, ∑ s, gramUnit b i j b' r s •
+    mixedCoefficient (sourceBasis.eval a) b' r s)=_
+  rw [Finset.sum_eq_single b]
+  · simp [gramUnit,Matrix.single_apply,ite_and,eq_comm]
+  · intro b' hb' hne
+    have hz : gramUnit b i j b'=0 := Pi.single_eq_of_ne hne _
+    simp only [hz,Matrix.zero_apply,zero_smul,Finset.sum_const_zero]
+  · simp
+
+theorem gramUnit_entry (b : Block) (i j : Fin (blockSize b))
+    (b' : Block) (r s : Fin (blockSize b')) :
+    gramUnit b i j b' r s=if b'=b ∧ r.val=i.val ∧ s.val=j.val then 1 else 0 := by
+  classical
+  by_cases hb : b'=b
+  · subst b'
+    simp [gramUnit,Matrix.single_apply,Fin.ext_iff,eq_comm,and_comm]
+  · simp [gramUnit,Pi.single_apply,hb]
+
+def repairUnit (k : Fin 68) : GramFamily :=
+  gramUnit (repairBlock k) (repairRowFin k) (repairColFin k)+
+    if repairRow k=repairCol k then 0 else
+      gramUnit (repairBlock k) (repairColFin k) (repairRowFin k)
+
+def repairMultiplicity (k : Fin 68) : ℝ := if repairRow k=repairCol k then 1 else 2
+
+theorem coefficientMap_repairUnit (a : ℝ) (k : Fin 68) :
+    coefficientMap a (repairUnit k)=repairMultiplicity k •
+      mixedCoefficient (sourceBasis.eval a) (repairBlock k) (repairRowFin k) (repairColFin k) := by
+  rw [repairUnit,map_add,coefficientMap_gramUnit]
+  by_cases h : repairRow k=repairCol k
+  · simp [h,repairMultiplicity]
+  · simp only [h,if_false,coefficientMap_gramUnit,mixedCoefficient_symm,
+      repairMultiplicity,two_smul]
+
+def unitMask (k : Fin 68) (b : Block) (i j : Fin (blockSize b)) : Nat :=
+  if b=repairBlock k ∧ ((i.val=repairRow k ∧ j.val=repairCol k) ∨
+      (i.val=repairCol k ∧ j.val=repairRow k)) then 1 else 0
+
+theorem repairUnit_entry (k : Fin 68) (b : Block) (i j : Fin (blockSize b)) :
+    repairUnit k b i j=(unitMask k b i j:ℝ) := by
+  simp only [repairUnit,Pi.add_apply,Matrix.add_apply,gramUnit_entry,repairRowFin,repairColFin,unitMask]
+  simp only [apply_ite,Pi.zero_apply,Matrix.zero_apply,gramUnit_entry,repairRowFin,repairColFin]
+  split_ifs <;> simp_all [gramUnit_entry] <;> aesop
+
+theorem unitMask_source : ∀ (k : Fin 68) (b : Block) (i j : Fin (blockSize b)),
+    unitMask k b i j=
+      if ThomsonNegative.Certificate.Correction.Source.blockIndex b.val i.val j.val=k.val then 1 else 0 := by
+  decide +kernel
+
+def insertRepair : ChartSpace →ₗ[ℝ] GramFamily where
+  toFun x := ∑ k, x k • repairUnit k
+  map_add' x y := by simp only [Pi.add_apply,add_smul,Finset.sum_add_distrib]
+  map_smul' c x := by simp only [Pi.smul_apply,smul_eq_mul,mul_smul,Finset.smul_sum,RingHom.id_apply]
+
+theorem insertRepair_entry (x : ChartSpace) (b : Block) (i j : Fin (blockSize b)) :
+    insertRepair x b i j=
+      if h : ThomsonNegative.Certificate.Correction.Source.blockIndex b.val i.val j.val<68 then
+        x ⟨_,h⟩ else 0 := by
+  classical
+  change (∑ k, x k • repairUnit k) b i j=_
+  simp only [Finset.sum_apply,Matrix.sum_apply,Pi.smul_apply,Matrix.smul_apply,smul_eq_mul,
+    repairUnit_entry,unitMask_source,Nat.cast_ite,Nat.cast_one,Nat.cast_zero,mul_ite,mul_one,mul_zero]
+  by_cases h : ThomsonNegative.Certificate.Correction.Source.blockIndex b.val i.val j.val<68
+  · rw [dif_pos h]
+    have he (k : Fin 68) :
+        (ThomsonNegative.Certificate.Correction.Source.blockIndex b.val i.val j.val=k.val) ↔
+          k=⟨_,h⟩ := by simp [Fin.ext_iff,eq_comm]
+    simp_rw [he]
+    simp
+  · rw [dif_neg h]
+    apply Finset.sum_eq_zero
+    intro k hk
+    rw [if_neg (by intro he;have hi:=k.isLt;omega)]
+
+#print axioms insertRepair_entry
+end ThomsonNegative.Structure.Concrete
+end
+end
+
+-- ===================== ThomsonNegative.Structure.Concrete.BasisSound =====================
+section
+
+noncomputable section
+open scoped BigOperators
+namespace ThomsonNegative.Structure.Concrete
+open ThomsonNegative.Structure.Exact ThomsonNegative.Structure.Packed
+open ThomsonNegative.Certificate.Bridges
+theorem basis_source_numerator : ∀i : Fin 149,
+    recCoeffs (BasisData.sourceNumerator i.val)=(SourceBasis.record i.val).numerator := by decide +kernel
+
+theorem basis_source_denominator : ∀i : Fin 149,
+    recCoeffs (BasisData.sourceDenominator i.val)=(SourceBasis.record i.val).denominator := by decide +kernel
+
+theorem basis_source_index_bound : ∀(b : Block)(r : Fin (rawSize b))(i : Fin (blockSize b)),
+    ThomsonNegative.Certificate.BasisLayout.index b.val r.val i.val<149 := by decide +kernel
+
+theorem basis_row_accepted (b : Block) (r : Fin (rawSize b)) :
+    BasisKernel.rowCheck b.val r.val (blockSize b)=true := by
+  fin_cases b
+  · fin_cases r
+    · exact BasisKernel.block0_row0
+    · exact BasisKernel.block0_row1
+    · exact BasisKernel.block0_row2
+    · exact BasisKernel.block0_row3
+    · exact BasisKernel.block0_row4
+    · exact BasisKernel.block0_row5
+    · exact BasisKernel.block0_row6
+  · fin_cases r
+    · exact BasisKernel.block1_row0
+    · exact BasisKernel.block1_row1
+    · exact BasisKernel.block1_row2
+    · exact BasisKernel.block1_row3
+    · exact BasisKernel.block1_row4
+    · exact BasisKernel.block1_row5
+  · fin_cases r
+    · exact BasisKernel.block2_row0
+    · exact BasisKernel.block2_row1
+    · exact BasisKernel.block2_row2
+    · exact BasisKernel.block2_row3
+    · exact BasisKernel.block2_row4
+  · fin_cases r
+    · exact BasisKernel.block3_row0
+    · exact BasisKernel.block3_row1
+    · exact BasisKernel.block3_row2
+    · exact BasisKernel.block3_row3
+  · fin_cases r
+    · exact BasisKernel.block4_row0
+    · exact BasisKernel.block4_row1
+    · exact BasisKernel.block4_row2
+  · fin_cases r
+    · exact BasisKernel.block5_row0
+    · exact BasisKernel.block5_row1
+  · fin_cases r
+    · exact BasisKernel.block6_row0
+    · exact BasisKernel.block6_row1
+    · exact BasisKernel.block6_row2
+    · exact BasisKernel.block6_row3
+    · exact BasisKernel.block6_row4
+    · exact BasisKernel.block6_row5
+    · exact BasisKernel.block6_row6
+    · exact BasisKernel.block6_row7
+    · exact BasisKernel.block6_row8
+    · exact BasisKernel.block6_row9
+    · exact BasisKernel.block6_row10
+    · exact BasisKernel.block6_row11
+    · exact BasisKernel.block6_row12
+    · exact BasisKernel.block6_row13
+    · exact BasisKernel.block6_row14
+    · exact BasisKernel.block6_row15
+  · fin_cases r
+    · exact BasisKernel.block7_row0
+    · exact BasisKernel.block7_row1
+    · exact BasisKernel.block7_row2
+    · exact BasisKernel.block7_row3
+    · exact BasisKernel.block7_row4
+    · exact BasisKernel.block7_row5
+    · exact BasisKernel.block7_row6
+    · exact BasisKernel.block7_row7
+    · exact BasisKernel.block7_row8
+    · exact BasisKernel.block7_row9
+    · exact BasisKernel.block7_row10
+    · exact BasisKernel.block7_row11
+    · exact BasisKernel.block7_row12
+    · exact BasisKernel.block7_row13
+    · exact BasisKernel.block7_row14
+    · exact BasisKernel.block7_row15
+    · exact BasisKernel.block7_row16
+    · exact BasisKernel.block7_row17
+theorem basis_checks (b : Block) (r : Fin (rawSize b)) (i : Fin (blockSize b)) :
+    (BasisKernel.numeratorEquation b.val r.val i.val).check=true ∧
+      (BasisKernel.denominatorEquation b.val r.val i.val).check=true := by
+  have hh := allBelow_spec _ _ (basis_row_accepted b r) i.val i.isLt
+  simpa only [Bool.and_eq_true] using hh
+
+def clearedBasis (a : ℝ) (b : Block) : Matrix (Fin (rawSize b)) (Fin (blockSize b)) ℝ :=
+  fun r i => evalZ (recCoeffs (BasisData.numerator b.val r.val i.val)) a
+
+def basisDenominator (a : ℝ) (b : Block) : ℝ :=
+  evalZ (recCoeffs (BasisData.denominator b.val)) a
+
+theorem basisDenominator_ne_zero (a : ℝ) (ha : (5:ℝ)/16≤a) (hb : a<1/3) (b : Block) :
+    basisDenominator a b≠0 := by
+  have hh : BasisDen.DenData.word b.val=BasisData.denominator b.val := by fin_cases b <;> rfl
+  have hn := BasisDen.denominator_nonzero b a ha hb
+  simpa only [hh,basisDenominator] using hn
+
+theorem clearedBasis_source (a : ℝ) (ha : (5:ℝ)/16≤a) (hb : a<1/3)
+    (b : Block) (r : Fin (rawSize b)) (i : Fin (blockSize b)) :
+    blockBasis (sourceBasis.eval a) b r i=clearedBasis a b r i/basisDenominator a b := by
+  have hs := basis_source_index_bound b r i
+  have hn := (BasisKernel.numeratorEquation b.val r.val i.val).sound (basis_checks b r i).1 a
+  have hd := (BasisKernel.denominatorEquation b.val r.val i.val).sound (basis_checks b r i).2 a
+  simp only [BasisKernel.numeratorEquation,BasisKernel.denominatorEquation,
+    Finset.sum_range_succ,Finset.sum_range_zero,zero_add,
+    oneRecord_decode,evalZ,horner,List.map_cons,List.map_nil,Int.cast_one,mul_zero,add_zero,mul_one] at hn hd
+  change evalZ (recCoeffs (BasisData.sourceNumerator _)) a *
+    evalZ (recCoeffs (BasisData.quotient b.val r.val i.val)) a=clearedBasis a b r i at hn
+  change evalZ (recCoeffs (BasisData.sourceDenominator _)) a *
+    evalZ (recCoeffs (BasisData.quotient b.val r.val i.val)) a=basisDenominator a b at hd
+  rw [basis_source_numerator ⟨_,hs⟩] at hn
+  rw [basis_source_denominator ⟨_,hs⟩] at hd
+  have hbD := basisDenominator_ne_zero a ha hb b
+  have hden : evalZ (SourceBasis.record
+      (ThomsonNegative.Certificate.BasisLayout.index b.val r.val i.val)).denominator a≠0 := by
+    intro hz
+    rw [hz,zero_mul] at hd
+    exact hbD hd.symm
+  rw [blockBasis_source_entry,RF.eval]
+  apply (div_eq_div_iff hden hbD).mpr
+  rw [← hd,← hn]
+  ring
+
+theorem evalZ_differentiableAt (p : List ℤ) (a : ℝ) :
+    DifferentiableAt ℝ (fun t => evalZ p t) a := by
+  induction p with
+  | nil => exact differentiableAt_const 0
+  | cons c p ih =>
+    change DifferentiableAt ℝ (fun t => (c:ℝ)+t*evalZ p t) a
+    exact (differentiableAt_const _).add (differentiableAt_id.mul ih)
+
+theorem clearedBasis_differentiableAt (b : Block) (r : Fin (rawSize b))
+    (i : Fin (blockSize b)) (a : ℝ) :
+    DifferentiableAt ℝ (fun t => clearedBasis t b r i) a :=
+  evalZ_differentiableAt _ a
+
+#print axioms clearedBasis_source
+end ThomsonNegative.Structure.Concrete
+end
+end
+
+-- ===================== ThomsonNegative.Structure.Concrete.MapSound =====================
+section
+
+noncomputable section
+open scoped BigOperators
+namespace ThomsonNegative.Structure.Concrete
+open ThomsonNegative.Structure.Exact ThomsonNegative.Structure.Packed
+open ThomsonNegative.Certificate.Bridges
+set_option maxRecDepth 100000
+set_option maxHeartbeats 2000000
+theorem map_col0_accepted (c : Fin 9) : MapKernel.chunkCheck 0 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col0_chunk0
+  · exact MapKernel.col0_chunk1
+  · exact MapKernel.col0_chunk2
+  · exact MapKernel.col0_chunk3
+  · exact MapKernel.col0_chunk4
+  · exact MapKernel.col0_chunk5
+  · exact MapKernel.col0_chunk6
+  · exact MapKernel.col0_chunk7
+  · exact MapKernel.col0_chunk8
+theorem map_col1_accepted (c : Fin 9) : MapKernel.chunkCheck 1 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col1_chunk0
+  · exact MapKernel.col1_chunk1
+  · exact MapKernel.col1_chunk2
+  · exact MapKernel.col1_chunk3
+  · exact MapKernel.col1_chunk4
+  · exact MapKernel.col1_chunk5
+  · exact MapKernel.col1_chunk6
+  · exact MapKernel.col1_chunk7
+  · exact MapKernel.col1_chunk8
+theorem map_col2_accepted (c : Fin 9) : MapKernel.chunkCheck 2 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col2_chunk0
+  · exact MapKernel.col2_chunk1
+  · exact MapKernel.col2_chunk2
+  · exact MapKernel.col2_chunk3
+  · exact MapKernel.col2_chunk4
+  · exact MapKernel.col2_chunk5
+  · exact MapKernel.col2_chunk6
+  · exact MapKernel.col2_chunk7
+  · exact MapKernel.col2_chunk8
+theorem map_col3_accepted (c : Fin 9) : MapKernel.chunkCheck 3 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col3_chunk0
+  · exact MapKernel.col3_chunk1
+  · exact MapKernel.col3_chunk2
+  · exact MapKernel.col3_chunk3
+  · exact MapKernel.col3_chunk4
+  · exact MapKernel.col3_chunk5
+  · exact MapKernel.col3_chunk6
+  · exact MapKernel.col3_chunk7
+  · exact MapKernel.col3_chunk8
+theorem map_col4_accepted (c : Fin 9) : MapKernel.chunkCheck 4 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col4_chunk0
+  · exact MapKernel.col4_chunk1
+  · exact MapKernel.col4_chunk2
+  · exact MapKernel.col4_chunk3
+  · exact MapKernel.col4_chunk4
+  · exact MapKernel.col4_chunk5
+  · exact MapKernel.col4_chunk6
+  · exact MapKernel.col4_chunk7
+  · exact MapKernel.col4_chunk8
+theorem map_col5_accepted (c : Fin 9) : MapKernel.chunkCheck 5 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col5_chunk0
+  · exact MapKernel.col5_chunk1
+  · exact MapKernel.col5_chunk2
+  · exact MapKernel.col5_chunk3
+  · exact MapKernel.col5_chunk4
+  · exact MapKernel.col5_chunk5
+  · exact MapKernel.col5_chunk6
+  · exact MapKernel.col5_chunk7
+  · exact MapKernel.col5_chunk8
+theorem map_col6_accepted (c : Fin 9) : MapKernel.chunkCheck 6 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col6_chunk0
+  · exact MapKernel.col6_chunk1
+  · exact MapKernel.col6_chunk2
+  · exact MapKernel.col6_chunk3
+  · exact MapKernel.col6_chunk4
+  · exact MapKernel.col6_chunk5
+  · exact MapKernel.col6_chunk6
+  · exact MapKernel.col6_chunk7
+  · exact MapKernel.col6_chunk8
+theorem map_col7_accepted (c : Fin 9) : MapKernel.chunkCheck 7 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col7_chunk0
+  · exact MapKernel.col7_chunk1
+  · exact MapKernel.col7_chunk2
+  · exact MapKernel.col7_chunk3
+  · exact MapKernel.col7_chunk4
+  · exact MapKernel.col7_chunk5
+  · exact MapKernel.col7_chunk6
+  · exact MapKernel.col7_chunk7
+  · exact MapKernel.col7_chunk8
+theorem map_col8_accepted (c : Fin 9) : MapKernel.chunkCheck 8 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col8_chunk0
+  · exact MapKernel.col8_chunk1
+  · exact MapKernel.col8_chunk2
+  · exact MapKernel.col8_chunk3
+  · exact MapKernel.col8_chunk4
+  · exact MapKernel.col8_chunk5
+  · exact MapKernel.col8_chunk6
+  · exact MapKernel.col8_chunk7
+  · exact MapKernel.col8_chunk8
+theorem map_col9_accepted (c : Fin 9) : MapKernel.chunkCheck 9 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col9_chunk0
+  · exact MapKernel.col9_chunk1
+  · exact MapKernel.col9_chunk2
+  · exact MapKernel.col9_chunk3
+  · exact MapKernel.col9_chunk4
+  · exact MapKernel.col9_chunk5
+  · exact MapKernel.col9_chunk6
+  · exact MapKernel.col9_chunk7
+  · exact MapKernel.col9_chunk8
+theorem map_col10_accepted (c : Fin 9) : MapKernel.chunkCheck 10 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col10_chunk0
+  · exact MapKernel.col10_chunk1
+  · exact MapKernel.col10_chunk2
+  · exact MapKernel.col10_chunk3
+  · exact MapKernel.col10_chunk4
+  · exact MapKernel.col10_chunk5
+  · exact MapKernel.col10_chunk6
+  · exact MapKernel.col10_chunk7
+  · exact MapKernel.col10_chunk8
+theorem map_col11_accepted (c : Fin 9) : MapKernel.chunkCheck 11 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col11_chunk0
+  · exact MapKernel.col11_chunk1
+  · exact MapKernel.col11_chunk2
+  · exact MapKernel.col11_chunk3
+  · exact MapKernel.col11_chunk4
+  · exact MapKernel.col11_chunk5
+  · exact MapKernel.col11_chunk6
+  · exact MapKernel.col11_chunk7
+  · exact MapKernel.col11_chunk8
+theorem map_col12_accepted (c : Fin 9) : MapKernel.chunkCheck 12 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col12_chunk0
+  · exact MapKernel.col12_chunk1
+  · exact MapKernel.col12_chunk2
+  · exact MapKernel.col12_chunk3
+  · exact MapKernel.col12_chunk4
+  · exact MapKernel.col12_chunk5
+  · exact MapKernel.col12_chunk6
+  · exact MapKernel.col12_chunk7
+  · exact MapKernel.col12_chunk8
+theorem map_col13_accepted (c : Fin 9) : MapKernel.chunkCheck 13 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col13_chunk0
+  · exact MapKernel.col13_chunk1
+  · exact MapKernel.col13_chunk2
+  · exact MapKernel.col13_chunk3
+  · exact MapKernel.col13_chunk4
+  · exact MapKernel.col13_chunk5
+  · exact MapKernel.col13_chunk6
+  · exact MapKernel.col13_chunk7
+  · exact MapKernel.col13_chunk8
+theorem map_col14_accepted (c : Fin 9) : MapKernel.chunkCheck 14 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col14_chunk0
+  · exact MapKernel.col14_chunk1
+  · exact MapKernel.col14_chunk2
+  · exact MapKernel.col14_chunk3
+  · exact MapKernel.col14_chunk4
+  · exact MapKernel.col14_chunk5
+  · exact MapKernel.col14_chunk6
+  · exact MapKernel.col14_chunk7
+  · exact MapKernel.col14_chunk8
+theorem map_col15_accepted (c : Fin 9) : MapKernel.chunkCheck 15 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col15_chunk0
+  · exact MapKernel.col15_chunk1
+  · exact MapKernel.col15_chunk2
+  · exact MapKernel.col15_chunk3
+  · exact MapKernel.col15_chunk4
+  · exact MapKernel.col15_chunk5
+  · exact MapKernel.col15_chunk6
+  · exact MapKernel.col15_chunk7
+  · exact MapKernel.col15_chunk8
+theorem map_col16_accepted (c : Fin 9) : MapKernel.chunkCheck 16 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col16_chunk0
+  · exact MapKernel.col16_chunk1
+  · exact MapKernel.col16_chunk2
+  · exact MapKernel.col16_chunk3
+  · exact MapKernel.col16_chunk4
+  · exact MapKernel.col16_chunk5
+  · exact MapKernel.col16_chunk6
+  · exact MapKernel.col16_chunk7
+  · exact MapKernel.col16_chunk8
+theorem map_col17_accepted (c : Fin 9) : MapKernel.chunkCheck 17 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col17_chunk0
+  · exact MapKernel.col17_chunk1
+  · exact MapKernel.col17_chunk2
+  · exact MapKernel.col17_chunk3
+  · exact MapKernel.col17_chunk4
+  · exact MapKernel.col17_chunk5
+  · exact MapKernel.col17_chunk6
+  · exact MapKernel.col17_chunk7
+  · exact MapKernel.col17_chunk8
+theorem map_col18_accepted (c : Fin 9) : MapKernel.chunkCheck 18 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col18_chunk0
+  · exact MapKernel.col18_chunk1
+  · exact MapKernel.col18_chunk2
+  · exact MapKernel.col18_chunk3
+  · exact MapKernel.col18_chunk4
+  · exact MapKernel.col18_chunk5
+  · exact MapKernel.col18_chunk6
+  · exact MapKernel.col18_chunk7
+  · exact MapKernel.col18_chunk8
+theorem map_col19_accepted (c : Fin 9) : MapKernel.chunkCheck 19 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col19_chunk0
+  · exact MapKernel.col19_chunk1
+  · exact MapKernel.col19_chunk2
+  · exact MapKernel.col19_chunk3
+  · exact MapKernel.col19_chunk4
+  · exact MapKernel.col19_chunk5
+  · exact MapKernel.col19_chunk6
+  · exact MapKernel.col19_chunk7
+  · exact MapKernel.col19_chunk8
+theorem map_col20_accepted (c : Fin 9) : MapKernel.chunkCheck 20 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col20_chunk0
+  · exact MapKernel.col20_chunk1
+  · exact MapKernel.col20_chunk2
+  · exact MapKernel.col20_chunk3
+  · exact MapKernel.col20_chunk4
+  · exact MapKernel.col20_chunk5
+  · exact MapKernel.col20_chunk6
+  · exact MapKernel.col20_chunk7
+  · exact MapKernel.col20_chunk8
+theorem map_col21_accepted (c : Fin 9) : MapKernel.chunkCheck 21 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col21_chunk0
+  · exact MapKernel.col21_chunk1
+  · exact MapKernel.col21_chunk2
+  · exact MapKernel.col21_chunk3
+  · exact MapKernel.col21_chunk4
+  · exact MapKernel.col21_chunk5
+  · exact MapKernel.col21_chunk6
+  · exact MapKernel.col21_chunk7
+  · exact MapKernel.col21_chunk8
+theorem map_col22_accepted (c : Fin 9) : MapKernel.chunkCheck 22 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col22_chunk0
+  · exact MapKernel.col22_chunk1
+  · exact MapKernel.col22_chunk2
+  · exact MapKernel.col22_chunk3
+  · exact MapKernel.col22_chunk4
+  · exact MapKernel.col22_chunk5
+  · exact MapKernel.col22_chunk6
+  · exact MapKernel.col22_chunk7
+  · exact MapKernel.col22_chunk8
+theorem map_col23_accepted (c : Fin 9) : MapKernel.chunkCheck 23 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col23_chunk0
+  · exact MapKernel.col23_chunk1
+  · exact MapKernel.col23_chunk2
+  · exact MapKernel.col23_chunk3
+  · exact MapKernel.col23_chunk4
+  · exact MapKernel.col23_chunk5
+  · exact MapKernel.col23_chunk6
+  · exact MapKernel.col23_chunk7
+  · exact MapKernel.col23_chunk8
+theorem map_col24_accepted (c : Fin 9) : MapKernel.chunkCheck 24 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col24_chunk0
+  · exact MapKernel.col24_chunk1
+  · exact MapKernel.col24_chunk2
+  · exact MapKernel.col24_chunk3
+  · exact MapKernel.col24_chunk4
+  · exact MapKernel.col24_chunk5
+  · exact MapKernel.col24_chunk6
+  · exact MapKernel.col24_chunk7
+  · exact MapKernel.col24_chunk8
+theorem map_col25_accepted (c : Fin 9) : MapKernel.chunkCheck 25 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col25_chunk0
+  · exact MapKernel.col25_chunk1
+  · exact MapKernel.col25_chunk2
+  · exact MapKernel.col25_chunk3
+  · exact MapKernel.col25_chunk4
+  · exact MapKernel.col25_chunk5
+  · exact MapKernel.col25_chunk6
+  · exact MapKernel.col25_chunk7
+  · exact MapKernel.col25_chunk8
+theorem map_col26_accepted (c : Fin 9) : MapKernel.chunkCheck 26 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col26_chunk0
+  · exact MapKernel.col26_chunk1
+  · exact MapKernel.col26_chunk2
+  · exact MapKernel.col26_chunk3
+  · exact MapKernel.col26_chunk4
+  · exact MapKernel.col26_chunk5
+  · exact MapKernel.col26_chunk6
+  · exact MapKernel.col26_chunk7
+  · exact MapKernel.col26_chunk8
+theorem map_col27_accepted (c : Fin 9) : MapKernel.chunkCheck 27 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col27_chunk0
+  · exact MapKernel.col27_chunk1
+  · exact MapKernel.col27_chunk2
+  · exact MapKernel.col27_chunk3
+  · exact MapKernel.col27_chunk4
+  · exact MapKernel.col27_chunk5
+  · exact MapKernel.col27_chunk6
+  · exact MapKernel.col27_chunk7
+  · exact MapKernel.col27_chunk8
+theorem map_col28_accepted (c : Fin 9) : MapKernel.chunkCheck 28 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col28_chunk0
+  · exact MapKernel.col28_chunk1
+  · exact MapKernel.col28_chunk2
+  · exact MapKernel.col28_chunk3
+  · exact MapKernel.col28_chunk4
+  · exact MapKernel.col28_chunk5
+  · exact MapKernel.col28_chunk6
+  · exact MapKernel.col28_chunk7
+  · exact MapKernel.col28_chunk8
+theorem map_col29_accepted (c : Fin 9) : MapKernel.chunkCheck 29 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col29_chunk0
+  · exact MapKernel.col29_chunk1
+  · exact MapKernel.col29_chunk2
+  · exact MapKernel.col29_chunk3
+  · exact MapKernel.col29_chunk4
+  · exact MapKernel.col29_chunk5
+  · exact MapKernel.col29_chunk6
+  · exact MapKernel.col29_chunk7
+  · exact MapKernel.col29_chunk8
+theorem map_col30_accepted (c : Fin 9) : MapKernel.chunkCheck 30 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col30_chunk0
+  · exact MapKernel.col30_chunk1
+  · exact MapKernel.col30_chunk2
+  · exact MapKernel.col30_chunk3
+  · exact MapKernel.col30_chunk4
+  · exact MapKernel.col30_chunk5
+  · exact MapKernel.col30_chunk6
+  · exact MapKernel.col30_chunk7
+  · exact MapKernel.col30_chunk8
+theorem map_col31_accepted (c : Fin 9) : MapKernel.chunkCheck 31 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col31_chunk0
+  · exact MapKernel.col31_chunk1
+  · exact MapKernel.col31_chunk2
+  · exact MapKernel.col31_chunk3
+  · exact MapKernel.col31_chunk4
+  · exact MapKernel.col31_chunk5
+  · exact MapKernel.col31_chunk6
+  · exact MapKernel.col31_chunk7
+  · exact MapKernel.col31_chunk8
+theorem map_col32_accepted (c : Fin 9) : MapKernel.chunkCheck 32 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col32_chunk0
+  · exact MapKernel.col32_chunk1
+  · exact MapKernel.col32_chunk2
+  · exact MapKernel.col32_chunk3
+  · exact MapKernel.col32_chunk4
+  · exact MapKernel.col32_chunk5
+  · exact MapKernel.col32_chunk6
+  · exact MapKernel.col32_chunk7
+  · exact MapKernel.col32_chunk8
+theorem map_col33_accepted (c : Fin 9) : MapKernel.chunkCheck 33 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col33_chunk0
+  · exact MapKernel.col33_chunk1
+  · exact MapKernel.col33_chunk2
+  · exact MapKernel.col33_chunk3
+  · exact MapKernel.col33_chunk4
+  · exact MapKernel.col33_chunk5
+  · exact MapKernel.col33_chunk6
+  · exact MapKernel.col33_chunk7
+  · exact MapKernel.col33_chunk8
+theorem map_col34_accepted (c : Fin 9) : MapKernel.chunkCheck 34 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col34_chunk0
+  · exact MapKernel.col34_chunk1
+  · exact MapKernel.col34_chunk2
+  · exact MapKernel.col34_chunk3
+  · exact MapKernel.col34_chunk4
+  · exact MapKernel.col34_chunk5
+  · exact MapKernel.col34_chunk6
+  · exact MapKernel.col34_chunk7
+  · exact MapKernel.col34_chunk8
+theorem map_col35_accepted (c : Fin 9) : MapKernel.chunkCheck 35 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col35_chunk0
+  · exact MapKernel.col35_chunk1
+  · exact MapKernel.col35_chunk2
+  · exact MapKernel.col35_chunk3
+  · exact MapKernel.col35_chunk4
+  · exact MapKernel.col35_chunk5
+  · exact MapKernel.col35_chunk6
+  · exact MapKernel.col35_chunk7
+  · exact MapKernel.col35_chunk8
+theorem map_col36_accepted (c : Fin 9) : MapKernel.chunkCheck 36 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col36_chunk0
+  · exact MapKernel.col36_chunk1
+  · exact MapKernel.col36_chunk2
+  · exact MapKernel.col36_chunk3
+  · exact MapKernel.col36_chunk4
+  · exact MapKernel.col36_chunk5
+  · exact MapKernel.col36_chunk6
+  · exact MapKernel.col36_chunk7
+  · exact MapKernel.col36_chunk8
+theorem map_col37_accepted (c : Fin 9) : MapKernel.chunkCheck 37 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col37_chunk0
+  · exact MapKernel.col37_chunk1
+  · exact MapKernel.col37_chunk2
+  · exact MapKernel.col37_chunk3
+  · exact MapKernel.col37_chunk4
+  · exact MapKernel.col37_chunk5
+  · exact MapKernel.col37_chunk6
+  · exact MapKernel.col37_chunk7
+  · exact MapKernel.col37_chunk8
+theorem map_col38_accepted (c : Fin 9) : MapKernel.chunkCheck 38 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col38_chunk0
+  · exact MapKernel.col38_chunk1
+  · exact MapKernel.col38_chunk2
+  · exact MapKernel.col38_chunk3
+  · exact MapKernel.col38_chunk4
+  · exact MapKernel.col38_chunk5
+  · exact MapKernel.col38_chunk6
+  · exact MapKernel.col38_chunk7
+  · exact MapKernel.col38_chunk8
+theorem map_col39_accepted (c : Fin 9) : MapKernel.chunkCheck 39 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col39_chunk0
+  · exact MapKernel.col39_chunk1
+  · exact MapKernel.col39_chunk2
+  · exact MapKernel.col39_chunk3
+  · exact MapKernel.col39_chunk4
+  · exact MapKernel.col39_chunk5
+  · exact MapKernel.col39_chunk6
+  · exact MapKernel.col39_chunk7
+  · exact MapKernel.col39_chunk8
+theorem map_col40_accepted (c : Fin 9) : MapKernel.chunkCheck 40 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col40_chunk0
+  · exact MapKernel.col40_chunk1
+  · exact MapKernel.col40_chunk2
+  · exact MapKernel.col40_chunk3
+  · exact MapKernel.col40_chunk4
+  · exact MapKernel.col40_chunk5
+  · exact MapKernel.col40_chunk6
+  · exact MapKernel.col40_chunk7
+  · exact MapKernel.col40_chunk8
+theorem map_col41_accepted (c : Fin 9) : MapKernel.chunkCheck 41 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col41_chunk0
+  · exact MapKernel.col41_chunk1
+  · exact MapKernel.col41_chunk2
+  · exact MapKernel.col41_chunk3
+  · exact MapKernel.col41_chunk4
+  · exact MapKernel.col41_chunk5
+  · exact MapKernel.col41_chunk6
+  · exact MapKernel.col41_chunk7
+  · exact MapKernel.col41_chunk8
+theorem map_col42_accepted (c : Fin 9) : MapKernel.chunkCheck 42 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col42_chunk0
+  · exact MapKernel.col42_chunk1
+  · exact MapKernel.col42_chunk2
+  · exact MapKernel.col42_chunk3
+  · exact MapKernel.col42_chunk4
+  · exact MapKernel.col42_chunk5
+  · exact MapKernel.col42_chunk6
+  · exact MapKernel.col42_chunk7
+  · exact MapKernel.col42_chunk8
+theorem map_col43_accepted (c : Fin 9) : MapKernel.chunkCheck 43 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col43_chunk0
+  · exact MapKernel.col43_chunk1
+  · exact MapKernel.col43_chunk2
+  · exact MapKernel.col43_chunk3
+  · exact MapKernel.col43_chunk4
+  · exact MapKernel.col43_chunk5
+  · exact MapKernel.col43_chunk6
+  · exact MapKernel.col43_chunk7
+  · exact MapKernel.col43_chunk8
+theorem map_col44_accepted (c : Fin 9) : MapKernel.chunkCheck 44 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col44_chunk0
+  · exact MapKernel.col44_chunk1
+  · exact MapKernel.col44_chunk2
+  · exact MapKernel.col44_chunk3
+  · exact MapKernel.col44_chunk4
+  · exact MapKernel.col44_chunk5
+  · exact MapKernel.col44_chunk6
+  · exact MapKernel.col44_chunk7
+  · exact MapKernel.col44_chunk8
+theorem map_col45_accepted (c : Fin 9) : MapKernel.chunkCheck 45 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col45_chunk0
+  · exact MapKernel.col45_chunk1
+  · exact MapKernel.col45_chunk2
+  · exact MapKernel.col45_chunk3
+  · exact MapKernel.col45_chunk4
+  · exact MapKernel.col45_chunk5
+  · exact MapKernel.col45_chunk6
+  · exact MapKernel.col45_chunk7
+  · exact MapKernel.col45_chunk8
+theorem map_col46_accepted (c : Fin 9) : MapKernel.chunkCheck 46 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col46_chunk0
+  · exact MapKernel.col46_chunk1
+  · exact MapKernel.col46_chunk2
+  · exact MapKernel.col46_chunk3
+  · exact MapKernel.col46_chunk4
+  · exact MapKernel.col46_chunk5
+  · exact MapKernel.col46_chunk6
+  · exact MapKernel.col46_chunk7
+  · exact MapKernel.col46_chunk8
+theorem map_col47_accepted (c : Fin 9) : MapKernel.chunkCheck 47 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col47_chunk0
+  · exact MapKernel.col47_chunk1
+  · exact MapKernel.col47_chunk2
+  · exact MapKernel.col47_chunk3
+  · exact MapKernel.col47_chunk4
+  · exact MapKernel.col47_chunk5
+  · exact MapKernel.col47_chunk6
+  · exact MapKernel.col47_chunk7
+  · exact MapKernel.col47_chunk8
+theorem map_col48_accepted (c : Fin 9) : MapKernel.chunkCheck 48 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col48_chunk0
+  · exact MapKernel.col48_chunk1
+  · exact MapKernel.col48_chunk2
+  · exact MapKernel.col48_chunk3
+  · exact MapKernel.col48_chunk4
+  · exact MapKernel.col48_chunk5
+  · exact MapKernel.col48_chunk6
+  · exact MapKernel.col48_chunk7
+  · exact MapKernel.col48_chunk8
+theorem map_col49_accepted (c : Fin 9) : MapKernel.chunkCheck 49 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col49_chunk0
+  · exact MapKernel.col49_chunk1
+  · exact MapKernel.col49_chunk2
+  · exact MapKernel.col49_chunk3
+  · exact MapKernel.col49_chunk4
+  · exact MapKernel.col49_chunk5
+  · exact MapKernel.col49_chunk6
+  · exact MapKernel.col49_chunk7
+  · exact MapKernel.col49_chunk8
+theorem map_col50_accepted (c : Fin 9) : MapKernel.chunkCheck 50 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col50_chunk0
+  · exact MapKernel.col50_chunk1
+  · exact MapKernel.col50_chunk2
+  · exact MapKernel.col50_chunk3
+  · exact MapKernel.col50_chunk4
+  · exact MapKernel.col50_chunk5
+  · exact MapKernel.col50_chunk6
+  · exact MapKernel.col50_chunk7
+  · exact MapKernel.col50_chunk8
+theorem map_col51_accepted (c : Fin 9) : MapKernel.chunkCheck 51 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col51_chunk0
+  · exact MapKernel.col51_chunk1
+  · exact MapKernel.col51_chunk2
+  · exact MapKernel.col51_chunk3
+  · exact MapKernel.col51_chunk4
+  · exact MapKernel.col51_chunk5
+  · exact MapKernel.col51_chunk6
+  · exact MapKernel.col51_chunk7
+  · exact MapKernel.col51_chunk8
+theorem map_col52_accepted (c : Fin 9) : MapKernel.chunkCheck 52 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col52_chunk0
+  · exact MapKernel.col52_chunk1
+  · exact MapKernel.col52_chunk2
+  · exact MapKernel.col52_chunk3
+  · exact MapKernel.col52_chunk4
+  · exact MapKernel.col52_chunk5
+  · exact MapKernel.col52_chunk6
+  · exact MapKernel.col52_chunk7
+  · exact MapKernel.col52_chunk8
+theorem map_col53_accepted (c : Fin 9) : MapKernel.chunkCheck 53 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col53_chunk0
+  · exact MapKernel.col53_chunk1
+  · exact MapKernel.col53_chunk2
+  · exact MapKernel.col53_chunk3
+  · exact MapKernel.col53_chunk4
+  · exact MapKernel.col53_chunk5
+  · exact MapKernel.col53_chunk6
+  · exact MapKernel.col53_chunk7
+  · exact MapKernel.col53_chunk8
+theorem map_col54_accepted (c : Fin 9) : MapKernel.chunkCheck 54 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col54_chunk0
+  · exact MapKernel.col54_chunk1
+  · exact MapKernel.col54_chunk2
+  · exact MapKernel.col54_chunk3
+  · exact MapKernel.col54_chunk4
+  · exact MapKernel.col54_chunk5
+  · exact MapKernel.col54_chunk6
+  · exact MapKernel.col54_chunk7
+  · exact MapKernel.col54_chunk8
+theorem map_col55_accepted (c : Fin 9) : MapKernel.chunkCheck 55 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col55_chunk0
+  · exact MapKernel.col55_chunk1
+  · exact MapKernel.col55_chunk2
+  · exact MapKernel.col55_chunk3
+  · exact MapKernel.col55_chunk4
+  · exact MapKernel.col55_chunk5
+  · exact MapKernel.col55_chunk6
+  · exact MapKernel.col55_chunk7
+  · exact MapKernel.col55_chunk8
+theorem map_col56_accepted (c : Fin 9) : MapKernel.chunkCheck 56 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col56_chunk0
+  · exact MapKernel.col56_chunk1
+  · exact MapKernel.col56_chunk2
+  · exact MapKernel.col56_chunk3
+  · exact MapKernel.col56_chunk4
+  · exact MapKernel.col56_chunk5
+  · exact MapKernel.col56_chunk6
+  · exact MapKernel.col56_chunk7
+  · exact MapKernel.col56_chunk8
+theorem map_col57_accepted (c : Fin 9) : MapKernel.chunkCheck 57 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col57_chunk0
+  · exact MapKernel.col57_chunk1
+  · exact MapKernel.col57_chunk2
+  · exact MapKernel.col57_chunk3
+  · exact MapKernel.col57_chunk4
+  · exact MapKernel.col57_chunk5
+  · exact MapKernel.col57_chunk6
+  · exact MapKernel.col57_chunk7
+  · exact MapKernel.col57_chunk8
+theorem map_col58_accepted (c : Fin 9) : MapKernel.chunkCheck 58 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col58_chunk0
+  · exact MapKernel.col58_chunk1
+  · exact MapKernel.col58_chunk2
+  · exact MapKernel.col58_chunk3
+  · exact MapKernel.col58_chunk4
+  · exact MapKernel.col58_chunk5
+  · exact MapKernel.col58_chunk6
+  · exact MapKernel.col58_chunk7
+  · exact MapKernel.col58_chunk8
+theorem map_col59_accepted (c : Fin 9) : MapKernel.chunkCheck 59 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col59_chunk0
+  · exact MapKernel.col59_chunk1
+  · exact MapKernel.col59_chunk2
+  · exact MapKernel.col59_chunk3
+  · exact MapKernel.col59_chunk4
+  · exact MapKernel.col59_chunk5
+  · exact MapKernel.col59_chunk6
+  · exact MapKernel.col59_chunk7
+  · exact MapKernel.col59_chunk8
+theorem map_col60_accepted (c : Fin 9) : MapKernel.chunkCheck 60 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col60_chunk0
+  · exact MapKernel.col60_chunk1
+  · exact MapKernel.col60_chunk2
+  · exact MapKernel.col60_chunk3
+  · exact MapKernel.col60_chunk4
+  · exact MapKernel.col60_chunk5
+  · exact MapKernel.col60_chunk6
+  · exact MapKernel.col60_chunk7
+  · exact MapKernel.col60_chunk8
+theorem map_col61_accepted (c : Fin 9) : MapKernel.chunkCheck 61 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col61_chunk0
+  · exact MapKernel.col61_chunk1
+  · exact MapKernel.col61_chunk2
+  · exact MapKernel.col61_chunk3
+  · exact MapKernel.col61_chunk4
+  · exact MapKernel.col61_chunk5
+  · exact MapKernel.col61_chunk6
+  · exact MapKernel.col61_chunk7
+  · exact MapKernel.col61_chunk8
+theorem map_col62_accepted (c : Fin 9) : MapKernel.chunkCheck 62 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col62_chunk0
+  · exact MapKernel.col62_chunk1
+  · exact MapKernel.col62_chunk2
+  · exact MapKernel.col62_chunk3
+  · exact MapKernel.col62_chunk4
+  · exact MapKernel.col62_chunk5
+  · exact MapKernel.col62_chunk6
+  · exact MapKernel.col62_chunk7
+  · exact MapKernel.col62_chunk8
+theorem map_col63_accepted (c : Fin 9) : MapKernel.chunkCheck 63 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col63_chunk0
+  · exact MapKernel.col63_chunk1
+  · exact MapKernel.col63_chunk2
+  · exact MapKernel.col63_chunk3
+  · exact MapKernel.col63_chunk4
+  · exact MapKernel.col63_chunk5
+  · exact MapKernel.col63_chunk6
+  · exact MapKernel.col63_chunk7
+  · exact MapKernel.col63_chunk8
+theorem map_col64_accepted (c : Fin 9) : MapKernel.chunkCheck 64 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col64_chunk0
+  · exact MapKernel.col64_chunk1
+  · exact MapKernel.col64_chunk2
+  · exact MapKernel.col64_chunk3
+  · exact MapKernel.col64_chunk4
+  · exact MapKernel.col64_chunk5
+  · exact MapKernel.col64_chunk6
+  · exact MapKernel.col64_chunk7
+  · exact MapKernel.col64_chunk8
+theorem map_col65_accepted (c : Fin 9) : MapKernel.chunkCheck 65 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col65_chunk0
+  · exact MapKernel.col65_chunk1
+  · exact MapKernel.col65_chunk2
+  · exact MapKernel.col65_chunk3
+  · exact MapKernel.col65_chunk4
+  · exact MapKernel.col65_chunk5
+  · exact MapKernel.col65_chunk6
+  · exact MapKernel.col65_chunk7
+  · exact MapKernel.col65_chunk8
+theorem map_col66_accepted (c : Fin 9) : MapKernel.chunkCheck 66 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col66_chunk0
+  · exact MapKernel.col66_chunk1
+  · exact MapKernel.col66_chunk2
+  · exact MapKernel.col66_chunk3
+  · exact MapKernel.col66_chunk4
+  · exact MapKernel.col66_chunk5
+  · exact MapKernel.col66_chunk6
+  · exact MapKernel.col66_chunk7
+  · exact MapKernel.col66_chunk8
+theorem map_col67_accepted (c : Fin 9) : MapKernel.chunkCheck 67 c.val=true := by
+  fin_cases c
+  · exact MapKernel.col67_chunk0
+  · exact MapKernel.col67_chunk1
+  · exact MapKernel.col67_chunk2
+  · exact MapKernel.col67_chunk3
+  · exact MapKernel.col67_chunk4
+  · exact MapKernel.col67_chunk5
+  · exact MapKernel.col67_chunk6
+  · exact MapKernel.col67_chunk7
+  · exact MapKernel.col67_chunk8
+theorem all_map_chunks (r : Fin 68) (c : Fin 9) : MapKernel.chunkCheck r.val c.val=true := by
+  fin_cases r
+  · exact map_col0_accepted c
+  · exact map_col1_accepted c
+  · exact map_col2_accepted c
+  · exact map_col3_accepted c
+  · exact map_col4_accepted c
+  · exact map_col5_accepted c
+  · exact map_col6_accepted c
+  · exact map_col7_accepted c
+  · exact map_col8_accepted c
+  · exact map_col9_accepted c
+  · exact map_col10_accepted c
+  · exact map_col11_accepted c
+  · exact map_col12_accepted c
+  · exact map_col13_accepted c
+  · exact map_col14_accepted c
+  · exact map_col15_accepted c
+  · exact map_col16_accepted c
+  · exact map_col17_accepted c
+  · exact map_col18_accepted c
+  · exact map_col19_accepted c
+  · exact map_col20_accepted c
+  · exact map_col21_accepted c
+  · exact map_col22_accepted c
+  · exact map_col23_accepted c
+  · exact map_col24_accepted c
+  · exact map_col25_accepted c
+  · exact map_col26_accepted c
+  · exact map_col27_accepted c
+  · exact map_col28_accepted c
+  · exact map_col29_accepted c
+  · exact map_col30_accepted c
+  · exact map_col31_accepted c
+  · exact map_col32_accepted c
+  · exact map_col33_accepted c
+  · exact map_col34_accepted c
+  · exact map_col35_accepted c
+  · exact map_col36_accepted c
+  · exact map_col37_accepted c
+  · exact map_col38_accepted c
+  · exact map_col39_accepted c
+  · exact map_col40_accepted c
+  · exact map_col41_accepted c
+  · exact map_col42_accepted c
+  · exact map_col43_accepted c
+  · exact map_col44_accepted c
+  · exact map_col45_accepted c
+  · exact map_col46_accepted c
+  · exact map_col47_accepted c
+  · exact map_col48_accepted c
+  · exact map_col49_accepted c
+  · exact map_col50_accepted c
+  · exact map_col51_accepted c
+  · exact map_col52_accepted c
+  · exact map_col53_accepted c
+  · exact map_col54_accepted c
+  · exact map_col55_accepted c
+  · exact map_col56_accepted c
+  · exact map_col57_accepted c
+  · exact map_col58_accepted c
+  · exact map_col59_accepted c
+  · exact map_col60_accepted c
+  · exact map_col61_accepted c
+  · exact map_col62_accepted c
+  · exact map_col63_accepted c
+  · exact map_col64_accepted c
+  · exact map_col65_accepted c
+  · exact map_col66_accepted c
+  · exact map_col67_accepted c
+theorem map_entry_accepted (r c : Fin 68) :
+    (MapKernel.sourceEquation r.val c.val).check=true := by
+  have hk : r.val/8<9 := by omega
+  have hi : r.val%8 < min 8 (68-8*(r.val/8)) := by omega
+  have hh := allBelow_spec _ _ (all_map_chunks c ⟨r.val/8,hk⟩) (r.val%8) hi
+  have he : 8*(r.val/8)+r.val%8=r.val := by omega
+  simpa only [he] using hh
+
+theorem map_fullRow_agrees : ∀i : Fin 68,
+    ThomsonNegative.Certificate.BasisLayout.fullRow i.val=(chartIndex i).val := by decide +kernel
+
+theorem map_repairBlock (i : Fin 68) : MapKernel.repairBlock i.val=(repairBlock i).val := by
+  rw [MapKernel.repairBlock,repairCoordinate_agrees]
+theorem map_repairRow (i : Fin 68) : MapKernel.repairRow i.val=repairRow i := by
+  rw [MapKernel.repairRow,repairCoordinate_agrees]
+theorem map_repairCol (i : Fin 68) : MapKernel.repairCol i.val=repairCol i := by
+  rw [MapKernel.repairCol,repairCoordinate_agrees]
+theorem map_multiplicity (i : Fin 68) : (MapKernel.multiplicity i.val:ℝ)=repairMultiplicity i := by
+  simp only [MapKernel.multiplicity,map_repairRow,map_repairCol,repairMultiplicity]
+  by_cases h : repairRow i=repairCol i <;> simp [h]
+
+theorem map_weight_value (r c : Fin 68) (k : Nat) :
+    (sv (MapKernel.weight r.val c.val k):ℝ)=repairMultiplicity c*
+      (RawData.coefficient (repairBlock c).val (chartIndex r).val
+        (k/rawSize (repairBlock c)) (k%rawSize (repairBlock c)):ℝ) := by
+  simp only [MapKernel.weight,map_repairBlock,raw_size_agrees,sv_sm,nat_mul,
+    Int.cast_sub,Int.cast_natCast,Nat.cast_mul,map_fullRow_agrees,RawData.coefficient]
+  push_cast
+  change (MapKernel.multiplicity c.val:ℝ)*_-(MapKernel.multiplicity c.val:ℝ)*_=_
+  rw [map_multiplicity]
+  ring
+
+theorem square_sum (n : Nat) (f : Nat → Nat → ℝ) :
+    (∑ k∈Finset.range (n*n),f (k/n) (k%n))=∑ r : Fin n,∑ s : Fin n,f r.val s.val := by
+  rw [← Fin.sum_univ_eq_sum_range]
+  have hh := Equiv.sum_comp (finProdFinEquiv.symm : Fin (n*n) ≃ Fin n × Fin n)
+    (fun p => f p.1.val p.2.val)
+  simpa only [Fintype.sum_prod_type,finProdFinEquiv_symm_apply,Fin.divNat,Fin.modNat] using hh
+
+theorem map_square_accepted (b : Block) : (MapSquare.equation b.val).check=true := by
+  fin_cases b
+  · exact MapSquare.block0
+  · exact MapSquare.block1
+  · exact MapSquare.block2
+  · exact MapSquare.block3
+  · exact MapSquare.block4
+  · exact MapSquare.block5
+  · exact MapSquare.block6
+  · exact MapSquare.block7
+theorem map_rawDen_decode : ∀b : Block,
+    recCoeffs (MapSquare.rawDen b.val)=[Int.ofNat (RawData.denominator b.val)] := by decide +kernel
+
+theorem map_square_eval (a : ℝ) (b : Block) :
+    evalZ (recCoeffs (MapKernel.basisSquare b.val)) a=
+      basisDenominator a b*basisDenominator a b*(RawData.denominator b.val:ℝ) := by
+  have h := (MapSquare.equation b.val).sound (map_square_accepted b) a
+  simpa [MapSquare.equation,oneRecord_decode,map_rawDen_decode,evalZ,horner,basisDenominator] using h.symm
+
+theorem source_map_polynomial_identity (a : ℝ) (r c : Fin 68) :
+    (∑ i : Fin (rawSize (repairBlock c)),∑ j : Fin (rawSize (repairBlock c)),
+      repairMultiplicity c*(RawData.coefficient (repairBlock c).val (chartIndex r).val i.val j.val:ℝ)*
+        (clearedBasis a (repairBlock c) i (repairRowFin c)*
+          clearedBasis a (repairBlock c) j (repairColFin c)))*
+      evalZ (recCoeffs Factored.HighData.A.denominator) a=
+    evalZ (recCoeffs (Factored.HighData.A.numerator r.val c.val)) a*
+      (basisDenominator a (repairBlock c)*basisDenominator a (repairBlock c)*
+        (RawData.denominator (repairBlock c).val:ℝ)) := by
+  have h := (MapKernel.sourceEquation r.val c.val).sound (map_entry_accepted r c) a
+  simp only [MapKernel.sourceEquation,map_repairBlock,map_repairRow,map_repairCol,
+    raw_size_agrees,nat_mul,oneRecord_decode,evalZ,horner,List.map_cons,List.map_nil,
+    Int.cast_one,mul_zero,add_zero,mul_one] at h
+  change (∑ k∈Finset.range (rawSize (repairBlock c)*rawSize (repairBlock c)),
+    (sv (MapKernel.weight r.val c.val k):ℝ)*
+      (evalZ (recCoeffs (BasisData.numerator (repairBlock c).val
+        (k/rawSize (repairBlock c)) (repairRow c))) a*
+       evalZ (recCoeffs (BasisData.numerator (repairBlock c).val
+        (k%rawSize (repairBlock c)) (repairCol c))) a))*
+      evalZ (recCoeffs Factored.HighData.A.denominator) a=
+    evalZ (recCoeffs (Factored.HighData.A.numerator r.val c.val)) a*
+      evalZ (recCoeffs (MapKernel.basisSquare (repairBlock c).val)) a at h
+  simp_rw [map_weight_value] at h
+  rw [square_sum (rawSize (repairBlock c)) (fun i j =>
+    repairMultiplicity c*(RawData.coefficient (repairBlock c).val (chartIndex r).val i j:ℝ)*
+      (evalZ (recCoeffs (BasisData.numerator (repairBlock c).val i (repairRow c))) a*
+       evalZ (recCoeffs (BasisData.numerator (repairBlock c).val j (repairCol c))) a)),
+    map_square_eval] at h
+  exact h
+
+end ThomsonNegative.Structure.Concrete
+end
+end
+
+-- ===================== ThomsonNegative.Structure.Concrete.NullSound =====================
+section
+
+noncomputable section
+open scoped BigOperators
+namespace ThomsonNegative.Structure.Concrete
+open ThomsonNegative.Structure.Exact ThomsonNegative.Structure.Packed
+open ThomsonNegative.Certificate.Bridges
+theorem null_source_row_accepted (b : Block) (r : Fin (rawSize b)) :
+    NullKernel.sourceRowCheck b.val r.val=true := by
+  fin_cases b
+  · fin_cases r
+    · exact NullKernel.source0_row0
+    · exact NullKernel.source0_row1
+    · exact NullKernel.source0_row2
+    · exact NullKernel.source0_row3
+    · exact NullKernel.source0_row4
+    · exact NullKernel.source0_row5
+    · exact NullKernel.source0_row6
+  · fin_cases r
+    · exact NullKernel.source1_row0
+    · exact NullKernel.source1_row1
+    · exact NullKernel.source1_row2
+    · exact NullKernel.source1_row3
+    · exact NullKernel.source1_row4
+    · exact NullKernel.source1_row5
+  · fin_cases r
+    · exact NullKernel.source2_row0
+    · exact NullKernel.source2_row1
+    · exact NullKernel.source2_row2
+    · exact NullKernel.source2_row3
+    · exact NullKernel.source2_row4
+  · fin_cases r
+    · exact NullKernel.source3_row0
+    · exact NullKernel.source3_row1
+    · exact NullKernel.source3_row2
+    · exact NullKernel.source3_row3
+  · fin_cases r
+    · exact NullKernel.source4_row0
+    · exact NullKernel.source4_row1
+    · exact NullKernel.source4_row2
+  · fin_cases r
+    · exact NullKernel.source5_row0
+    · exact NullKernel.source5_row1
+  · fin_cases r
+    · exact NullKernel.source6_row0
+    · exact NullKernel.source6_row1
+    · exact NullKernel.source6_row2
+    · exact NullKernel.source6_row3
+    · exact NullKernel.source6_row4
+    · exact NullKernel.source6_row5
+    · exact NullKernel.source6_row6
+    · exact NullKernel.source6_row7
+    · exact NullKernel.source6_row8
+    · exact NullKernel.source6_row9
+    · exact NullKernel.source6_row10
+    · exact NullKernel.source6_row11
+    · exact NullKernel.source6_row12
+    · exact NullKernel.source6_row13
+    · exact NullKernel.source6_row14
+    · exact NullKernel.source6_row15
+  · fin_cases r
+    · exact NullKernel.source7_row0
+    · exact NullKernel.source7_row1
+    · exact NullKernel.source7_row2
+    · exact NullKernel.source7_row3
+    · exact NullKernel.source7_row4
+    · exact NullKernel.source7_row5
+    · exact NullKernel.source7_row6
+    · exact NullKernel.source7_row7
+    · exact NullKernel.source7_row8
+    · exact NullKernel.source7_row9
+    · exact NullKernel.source7_row10
+    · exact NullKernel.source7_row11
+    · exact NullKernel.source7_row12
+    · exact NullKernel.source7_row13
+    · exact NullKernel.source7_row14
+    · exact NullKernel.source7_row15
+    · exact NullKernel.source7_row16
+    · exact NullKernel.source7_row17
+theorem null_column_accepted (b : Block) (j : Fin (blockSize b)) :
+    NullKernel.nullColumnCheck b.val j.val=true := by
+  fin_cases b
+  · fin_cases j
+    · exact NullKernel.null0_col0
+    · exact NullKernel.null0_col1
+    · exact NullKernel.null0_col2
+    · exact NullKernel.null0_col3
+    · exact NullKernel.null0_col4
+    · exact NullKernel.null0_col5
+  · fin_cases j
+    · exact NullKernel.null1_col0
+    · exact NullKernel.null1_col1
+    · exact NullKernel.null1_col2
+    · exact NullKernel.null1_col3
+    · exact NullKernel.null1_col4
+  · fin_cases j
+    · exact NullKernel.null2_col0
+    · exact NullKernel.null2_col1
+    · exact NullKernel.null2_col2
+    · exact NullKernel.null2_col3
+  · fin_cases j
+    · exact NullKernel.null3_col0
+    · exact NullKernel.null3_col1
+    · exact NullKernel.null3_col2
+  · fin_cases j
+    · exact NullKernel.null4_col0
+    · exact NullKernel.null4_col1
+  · fin_cases j
+    · exact NullKernel.null5_col0
+  · fin_cases j
+    · exact NullKernel.null6_col0
+    · exact NullKernel.null6_col1
+    · exact NullKernel.null6_col2
+    · exact NullKernel.null6_col3
+    · exact NullKernel.null6_col4
+    · exact NullKernel.null6_col5
+    · exact NullKernel.null6_col6
+    · exact NullKernel.null6_col7
+    · exact NullKernel.null6_col8
+    · exact NullKernel.null6_col9
+    · exact NullKernel.null6_col10
+  · fin_cases j
+    · exact NullKernel.null7_col0
+    · exact NullKernel.null7_col1
+    · exact NullKernel.null7_col2
+    · exact NullKernel.null7_col3
+    · exact NullKernel.null7_col4
+    · exact NullKernel.null7_col5
+    · exact NullKernel.null7_col6
+    · exact NullKernel.null7_col7
+    · exact NullKernel.null7_col8
+    · exact NullKernel.null7_col9
+    · exact NullKernel.null7_col10
+theorem functional_denominator_pos : ∀i : Fin 102,0<Factored.FunctionalData.denominator i.val := by decide +kernel
+theorem functional_scale_product : ∀i : Fin 102,
+    (4/Factored.FunctionalData.denominator i.val)*Factored.FunctionalData.denominator i.val=4 := by decide +kernel
+theorem raw_denominator_pos : ∀b : Block,0<RawData.denominator b.val := by decide +kernel
+theorem null_denominator_decode : ∀b : Block,
+    recCoeffs (NullData.denominator b.val)=[Int.ofNat (4*RawData.denominator b.val)] := by decide +kernel
+theorem null_numerator_symm : ∀(b : Block)(r s : Fin (rawSize b)),
+    NullData.numerator b.val r.val s.val=NullData.numerator b.val s.val r.val := by decide +kernel
+
+theorem functional_scale (i : Fin 102) :
+    ((4/Factored.FunctionalData.denominator i.val:Nat):ℝ)=
+      4/(Factored.FunctionalData.denominator i.val:ℝ) := by
+  have h := congrArg (Nat.cast : ℕ → ℝ) (functional_scale_product i)
+  have hn : (Factored.FunctionalData.denominator i.val:ℝ)≠0 := by
+    exact_mod_cast ne_of_gt (functional_denominator_pos i)
+  apply (eq_div_iff hn).mpr
+  simpa using h
+
+theorem null_weight_value (b : Block) (r s : Fin (rawSize b)) (i : Fin 102) :
+    (sv (NullKernel.rowWeight b.val r.val s.val i.val):ℝ)=
+      (RawData.coefficient b.val i.val r.val s.val:ℝ)*
+        (4/(Factored.FunctionalData.denominator i.val:ℝ)) := by
+  simp only [NullKernel.rowWeight,sv_sm,nat_mul,Int.cast_sub,Int.cast_natCast,Nat.cast_mul,
+    RawData.coefficient]
+  push_cast
+  change (RawData.positiveSlot b.val i.val r.val s.val:ℝ)*
+    ((4/Factored.FunctionalData.denominator i.val:Nat):ℝ)-
+    (RawData.negativeSlot b.val i.val r.val s.val:ℝ)*
+    ((4/Factored.FunctionalData.denominator i.val:Nat):ℝ)=_
+  rw [functional_scale]
+  ring
+
+def rawValueMatrix (a : ℝ) (b : Block) : Matrix (Fin (rawSize b)) (Fin (rawSize b)) ℝ :=
+  fun r s => coefficientEll0 a (rawCoefficientVector b r s)
+
+def rawSlopeMatrix (a : ℝ) (b : Block) : Matrix (Fin (rawSize b)) (Fin (rawSize b)) ℝ :=
+  fun r s => coefficientEll1 a (rawCoefficientVector b r s)
+
+theorem rawValueMatrix_entry (a : ℝ) (b : Block) (r s : Fin (rawSize b)) :
+    rawValueMatrix a b r s=
+      evalZ (recCoeffs (NullData.numerator b.val r.val s.val)) a/
+        evalZ (recCoeffs (NullData.denominator b.val)) a := by
+  have hs : s.val<RawData.size b.val := by rw [raw_size_agrees];exact s.isLt
+  have hc := allBelow_spec _ _ (null_source_row_accepted b r) s.val hs
+  have he := (NullKernel.sourceEquation b.val r.val s.val).sound hc a
+  change (∑ i∈Finset.range 102,(sv (NullKernel.rowWeight b.val r.val s.val i):ℝ)*
+      (evalZ (recCoeffs (Factored.FunctionalData.numerator i)) a*evalZ (recCoeffs oneRecord) a))*
+      evalZ (recCoeffs oneRecord) a=
+    evalZ (recCoeffs (NullData.numerator b.val r.val s.val)) a*
+      evalZ (recCoeffs oneRecord) a*evalZ (recCoeffs oneRecord) a at he
+  simp only [oneRecord_decode,evalZ,horner,List.map_cons,List.map_nil,Int.cast_one,
+    mul_zero,add_zero,mul_one] at he
+  change (∑ i∈Finset.range 102,(sv (NullKernel.rowWeight b.val r.val s.val i):ℝ)*
+    evalZ (recCoeffs (Factored.FunctionalData.numerator i)) a)=
+      evalZ (recCoeffs (NullData.numerator b.val r.val s.val)) a at he
+  rw [← Fin.sum_univ_eq_sum_range] at he
+  simp_rw [null_weight_value] at he
+  have hd : (RawData.denominator b.val:ℝ)≠0 := by exact_mod_cast ne_of_gt (raw_denominator_pos b)
+  rw [rawValueMatrix,coefficientEll0_rows]
+  simp only [rawCoefficientVector,rawCoefficient]
+  have hterm (i : Fin 102) :
+      ((RawData.coefficient b.val i.val r.val s.val:ℝ)/RawData.denominator b.val)*
+      (evalZ (recCoeffs (Factored.FunctionalData.numerator i.val)) a/
+        Factored.FunctionalData.denominator i.val)=
+      ((RawData.coefficient b.val i.val r.val s.val:ℝ)*(4/Factored.FunctionalData.denominator i.val)*
+        evalZ (recCoeffs (Factored.FunctionalData.numerator i.val)) a)/(4*RawData.denominator b.val) := by
+    have hi : (Factored.FunctionalData.denominator i.val:ℝ)≠0 := by
+      exact_mod_cast ne_of_gt (functional_denominator_pos i)
+    field_simp
+    <;> ring
+  simp_rw [hterm]
+  rw [← Finset.sum_div,he,null_denominator_decode]
+  simp [evalZ,horner]
+
+theorem rawValueMatrix_symm (a : ℝ) (b : Block) : (rawValueMatrix a b).IsSymm := by
+  ext r s
+  simp only [Matrix.transpose_apply,rawValueMatrix_entry,null_numerator_symm b s r]
+
+theorem null_T_eval (a : ℝ) (b : Nat) :
+    (NullData.T b).eval a=(fun r s =>
+      evalZ (recCoeffs (NullData.numerator b r.val s.val)) a/
+        evalZ (recCoeffs (NullData.denominator b)) a) := rfl
+
+theorem null_U_eval (a : ℝ) (b : Nat) :
+    (NullData.U b).eval a=(fun r j =>
+      evalZ (recCoeffs (BasisData.numerator b r.val j.val)) a) := by
+  ext r j
+  simp [EncodedMatrix.eval,NullData.U,oneRecord_decode,evalZ,horner]
+
+theorem rawValueMatrix_null (a : ℝ) (b : Block) :
+    rawValueMatrix a b*clearedBasis a b=0 := by
+  have hT (b : Block) : (NullData.T b.val).RegularAt a := by
+    change evalZ (recCoeffs (NullData.denominator b.val)) a≠0
+    rw [null_denominator_decode]
+    have hz : ((4*RawData.denominator b.val:Nat):ℝ)≠0 := by
+      exact_mod_cast Nat.mul_ne_zero (by decide : (4:Nat)≠0) (ne_of_gt (raw_denominator_pos b))
+    simpa [evalZ,horner] using hz
+  have hU (b : Block) : (NullData.U b.val).RegularAt a := by
+    simp [EncodedMatrix.RegularAt,NullData.U,oneRecord_decode,evalZ,horner]
+  have hn : ∀b : Block,ThomsonNegative.Certificate.BasisLayout.freeOrder b.val=blockSize b := by decide +kernel
+  have hf : ∀ (b : Block) (j : Fin (ThomsonNegative.Certificate.BasisLayout.freeOrder b.val)),
+      NullKernel.nullColumnCheck b.val j.val=true := by
+    intro b j
+    exact null_column_accepted b ⟨j.val,by rw [← hn b];exact j.isLt⟩
+  have hm (b : Block) := product_matrix_sound (NullData.T b.val) (NullData.U b.val)
+    (EncodedMatrix.zero (RawData.size b.val) (ThomsonNegative.Certificate.BasisLayout.freeOrder b.val)) 123 13 31 a
+    (hT b) (hU b) (EncodedMatrix.zero_regular _ _ a) (hf b)
+  have entry (r s : Fin (rawSize b)) := rawValueMatrix_entry a b r s
+  have hmatrix : rawValueMatrix a b=
+      (fun r s => evalZ (recCoeffs (NullData.numerator b.val r.val s.val)) a/
+        evalZ (recCoeffs (NullData.denominator b.val)) a) := by
+    ext r s
+    exact rawValueMatrix_entry a b r s
+  rw [hmatrix]
+  unfold clearedBasis
+  have hh := hm b
+  simp only [null_T_eval,null_U_eval,EncodedMatrix.eval_zero] at hh
+  rw [raw_size_agrees b,hn b] at hh
+  exact hh
+
+theorem rawSlopeMatrix_sandwich (a : ℝ) (b : Block) :
+    (clearedBasis a b).transpose*rawSlopeMatrix a b*clearedBasis a b=0 :=
+  differentiable_matrix_nullspace_derivative (fun t => rawValueMatrix t b)
+    (fun t => clearedBasis t b) (rawSlopeMatrix a b) a (rawValueMatrix_symm a b)
+    (fun r s => coefficientEll_hasDerivAt _ a)
+    (fun r j => clearedBasis_differentiableAt b r j a)
+    (fun t => rawValueMatrix_null t b)
+
+#print axioms rawValueMatrix_null
+#print axioms rawSlopeMatrix_sandwich
+end ThomsonNegative.Structure.Concrete
+end
+end

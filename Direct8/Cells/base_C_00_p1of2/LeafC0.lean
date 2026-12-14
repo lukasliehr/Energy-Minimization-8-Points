@@ -1,0 +1,11 @@
+import Direct8.Cells.base_C_00_p1of2.Rows
+
+
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+
+open Direct8 Direct8.V2 ThomsonCompact.Target in
+/-- The rows 0, …, 62 of the test of the part 1 of 2 of the cell `base_C_00`, by kernel evaluation. -/
+theorem Direct8.Cells.base_C_00_p1of2.leafC0 :
+    checkC Cells.base_C_00_p1of2.c2 Cells.base_C_00_p1of2.cert Cells.base_C_00_p1of2.rows 0 63 = true := by
+  decide +kernel

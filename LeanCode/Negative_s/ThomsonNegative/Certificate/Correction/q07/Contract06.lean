@@ -1,2 +1,0 @@
-import ThomsonNegative.Certificate.Correction.q07.Contract06_0
-import ThomsonNegative.Certificate.Correction.q07.Contract06_1

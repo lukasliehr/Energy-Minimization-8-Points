@@ -1,4 +1,6 @@
-import LeanCode
+import Direct8.Cells.Spec.All
+import ThomsonNegative.Finalization.All
+import LeanCode.Monotonic.Proof
 
 /-!
 # Energy minimization for eight points on the sphere
@@ -8,6 +10,9 @@ The two Lean-verified results of the paper: global optimality for every real
 for completely monotone potentials.
 All definitions needed to read the statements are included here.
 This companion supplies complete proofs of the statements in `Showcase.lean`.
+
+In this version the case `s ≥ 0` comes from `Direct8.all_s_global_optimality`, a direct
+kernel check of the 30 cells (`Direct8/`); the case `-2 < s < 0` comes from `ThomsonNegative/`.
 -/
 
 noncomputable section
@@ -168,9 +173,9 @@ theorem all_s_global_optimality :
         - 4 * log (1 + 6 * a 0 + a 0 ^ 2) ∧
       E 1 (X (a 1)) = (4 * √2 + 2) / √(1 - a 1)
         + 8 / √(dC (a 1)) + 8 / √(dD (a 1)) := by
-  -- `LeanCode/AllS` proves the case `s ≥ 0`, stated with verbatim copies of the definitions above,
-  -- except that its energy is not divided by `s`.
-  obtain ⟨aPos, hrootPos, ha₀, hminPos⟩ := ThomsonCompact.Statement.all_s_global_optimality
+  -- `Direct8` proves the case `s ≥ 0` (the direct check of the 30 cells), stated with verbatim copies
+  -- of the definitions above, except that its energy is not divided by `s`.
+  obtain ⟨aPos, hrootPos, ha₀, hminPos⟩ := Direct8.all_s_global_optimality
   have hrootPos' : ∀ s ≥ (0 : ℝ), aPos s ∈ Set.Ioo 0 1 ∧
       ∀ b ∈ Set.Ioo (0 : ℝ) 1, F s b = 0 ↔ b = aPos s := hrootPos
   -- For `s > 0` the division by `s` does not change the minimizers.
@@ -181,18 +186,18 @@ theorem all_s_global_optimality :
     obtain ⟨hle, heq⟩ := hmin Y hY
     by_cases h₀ : s = 0
     · subst h₀
-      have hE : ∀ Y, E 0 Y = ThomsonCompact.Statement.E 0 Y := by
+      have hE : ∀ Y, E 0 Y = Blueprint.Thomson.E 0 Y := by
         intro Y
-        simp [E, ThomsonCompact.Statement.E]
+        simp [E, Blueprint.Thomson.E]
       rw [hE, hE]
       exact ⟨hle, heq⟩
     · have hs : 0 < s := lt_of_le_of_ne hs (Ne.symm h₀)
-      have hE : ∀ Y, E s Y = ThomsonCompact.Statement.E s Y / s := by
+      have hE : ∀ Y, E s Y = Blueprint.Thomson.E s Y / s := by
         intro Y
-        simp only [E, ThomsonCompact.Statement.E, if_neg h₀, Finset.sum_div]
+        simp only [E, Blueprint.Thomson.E, if_neg h₀, Finset.sum_div]
       rw [hE, hE, div_left_inj' h₀]
       exact ⟨div_le_div_of_nonneg_right hle hs.le, heq⟩
-  -- `LeanCode/Negative_s` proves the case `-2 < s < 0`, stated with verbatim copies of the
+  -- `ThomsonNegative` proves the case `-2 < s < 0`, stated with verbatim copies of the
   -- definitions above.
   obtain ⟨aNeg, hrootNeg, hminNeg⟩ := ThomsonNegative.Finalization.negative_s_global_optimality
   have hrootNeg' : ∀ s ∈ Set.Ioo (-2 : ℝ) 0, aNeg s ∈ Set.Ioo 0 1 ∧
